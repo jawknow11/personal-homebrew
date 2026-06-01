@@ -1,0 +1,64 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "DrakkA",
+				"abbreviation": "Jono5",
+				"full": "DrakkA",
+				"version": "1.0.0",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"feat": [
+		{
+			"name": "Circle of Danu - Aspirant",
+			"source": "DrakkA",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Affiliation Feat",
+					"entries": [
+						"You gain a +1 bonus to {@skill Nature}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Circle of Danu - Watcher",
+			"source": "DrakkA",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Affiliation Feat",
+					"entries": [
+						"You gain a +1 bonus to Passive Perception, Passive Investigation, and Passive Insight."
+					]
+				}
+			]
+		},
+		{
+			"name": "Circle of Danu - Druid",
+			"source": "DrakkA",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Affiliation Feat",
+					"entries": [
+						"Once per day, you can cast any spell from the Druid list, so long as you have the ability to cast at least one spell of that level, without using a spell slot or components."
+					]
+				}
+			]
+		}
+	],
+	"item": [],
+	"monster": []
+}

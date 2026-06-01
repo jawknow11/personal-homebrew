@@ -1,0 +1,47 @@
+{
+	"siteVersion": "2.28.0",
+	"table": [
+		{
+			"type": "table",
+			"name": "Brachenwald Grove encounter table",
+			"colLabels": [
+				"d100",
+				"Encounter"
+			],
+			"colStyles": [
+				"col-1",
+				"col-4"
+			],
+			"rows": [
+				[
+					"1-39",
+					"2d10 Druids of the Sanguine Rite"
+				],
+				[
+					"40-49",
+					"1d20 Nosferatu (Drakkenheim)"
+				],
+				[
+					"50-58",
+					"1d6 Druids of the Sanguine Rite, 1d4 Crimson Knights"
+				],
+				[
+					"59-66",
+					"1d6 Druids of the Sanguine Rite, 1d4 Dark Confessors"
+				],
+				[
+					"67-76",
+					"1d12 Grim Custodians, 1d8 Druids of the Sanguine Rite"
+				],
+				[
+					"77-93",
+					"1d10 Hazeblood Vampires (Vrykolakas)"
+				],
+				[
+					"94-100",
+					"2d12 Zealots of Morrigan (Vrykolakas), Crypt-Starved Vladimir von Drakken"
+				]
+			]
+		}
+	]
+}

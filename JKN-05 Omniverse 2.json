@@ -1,0 +1,50 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "JKN05-2",
+				"abbreviation": "JKN05-2",
+				"full": "JKN-05 Omniverse 2",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"item": [],
+	"monster": [],
+	"feat": [
+		{
+			"name": "Circle of Danu - Aspirant",
+			"source": "JKN05-2",
+			"page": 18,
+			"entries": [
+				"Affiliation feat. You gain the following benefits.",
+				"You gain a +1 bonus to {@skill Nature}."
+			]
+		},
+		{
+			"name": "Circle of Danu - Watcher",
+			"source": "JKN05-2",
+			"page": 18,
+			"entries": [
+				"Affiliation feat. You gain the following benefits.",
+				"You gain a +1 bonus to Passive Perception, Passive Investigation, and Passive Insight."
+			]
+		},
+		{
+			"name": "Circle of Danu - Druid",
+			"source": "JKN05-2",
+			"page": 18,
+			"entries": [
+				"Affiliation feat. You gain the following benefits.",
+				"Once per day, you can cast any spell from the Druid list, so long as you have the ability to cast at least one spell of that level, without using a spell slot or components."
+			]
+		}
+	],
+	"spell": []
+}

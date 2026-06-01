@@ -1,0 +1,23 @@
+{
+	"siteVersion": "2.28.0",
+	"undefined": [
+		{
+			"itemProperty": [
+				{
+					"abbreviation": "WR",
+					"source": "GrimHollowRaidersGuidetoValika",
+					"page": 159,
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Warmth Rating",
+							"entries": [
+								"At all times, the cold must be kept at bay. People dwell on it day in and day out. Is there enough ﬁrewood? Do I have enough to wear? Enough to eat? Bite is a general measure of how cold conditions are, factoring in all the various elements of weather that can change the temperature. Bite is represented by a number—the higher the Bite, the colder your present surroundings. The GM is free to decide that the Bite of an area has changed whenever it makes sense and is appropriate. Keeping warm isn’t difficult—every piece of clothing you wear that has a Warmth Rating (WR) helps. Each point of WR you have cancels a point of Bite."
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

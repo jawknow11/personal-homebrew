@@ -1,0 +1,115 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "DrakkH",
+				"abbreviation": "Jono4",
+				"full": "DrakkH",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"feat": [],
+	"item": [
+		{
+			"name": "Staff of Corruption",
+			"source": "DrakkH",
+			"page": 1,
+			"referenceSources": [
+				"CM",
+				"PaBTSO",
+				"TTP",
+				"WDH"
+			],
+			"type": "M",
+			"rarity": "rare",
+			"reqAttune": "by a Druid, Ranger, or Nature Domain Cleric",
+			"reqAttuneTags": [
+				{
+					"class": "druid"
+				},
+				{
+					"class": "ranger"
+				},
+				{
+					"class": "cleric"
+				}
+			],
+			"weight": 4,
+			"weaponCategory": "simple",
+			"property": [
+				"V"
+			],
+			"dmg1": "1d6",
+			"dmgType": "B",
+			"dmg2": "1d8",
+			"charges": 8,
+			"staff": true,
+			"entries": [
+				"This {@item staff|PHB} is carved from the contaminated wood of the great Heart Oak at the center of the Queen's Park Garden. The lifeless wood feels anything but, and thrums gently with primal power.",
+				"This magical {@item staff|PHB} acts as a +1 {@item Quarterstaff|PHB} with 8 charges. It regains all charges on a long rest.",
+				{
+					"type": "entries",
+					"name": "Withering Blow",
+					"entries": [
+						"On a hit with this weapon, you may expend 1 charge to deal an extra {@damage 2d10} necrotic damage to the target. The target must succeed on a DC 15 Constitution saving throw or become {@condition Poisoned|XPHB} for 1 minute (save ends at end of turn)."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Shatter Resistance",
+					"entries": [
+						"When casting a spell that affects one hostile target, you may expend one charge to force that target to make a DC 15 Constitution saving throw. On a failure, the target loses any resistance to Necrotic or Poison damage for 1 minute. If it is immune to Necrotic or Poison damage, it is instead Resistance to that damage for 1 minute. The target also loses any immunity to the {@condition Poisoned|XPHB} condition for 1 minute."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Spells",
+					"entries": [
+						"While holding this {@item staff|PHB}, you can use an action to expend 1 or more of its charges to cast the following spells from it, using your spell save DC and spell attack bonus:",
+						"Stinking Cloud (3 charges)",
+						"Vampiric Touch (3 charges)",
+						"Blight (4 charges)",
+						"Corrupting Spores* (4 charges, only requires a Bonus Action)"
+					]
+				}
+			]
+		},
+		{
+			"name": "Crystal of Foresight",
+			"source": "DrakkH",
+			"page": 1,
+			"type": "G",
+			"rarity": "rare",
+			"charges": 3,
+			"entries": [
+				"Lucretia herself anointed this Delerium crystal in the great communal bonfire at St. Selina's. Peering inside, you can see flickering flames and shadows.",
+				"This crystal has 3 charges. You may expend 1 charge as an action and speak the name of a person (living or dead), or a place. Make a Religion check. Based on the roll, you experience a vision, guided by the flickering light of the Sacred Flame, showing you one of that person or place's possible futures or possible pasts.",
+				"The crystal regains 1d3-2 charges each dawn."
+			]
+		},
+		{
+			"name": "Scroll of Divine Rejuvenation",
+			"source": "DrakkH",
+			"page": 1,
+			"type": "SC|DMG",
+			"rarity": "very rare",
+			"entries": [
+				"Using your action over the course of 1 minute, you may read the contents of this divinely inspired scroll penned by the hand of Lucretia Matthias herself. Reading the scroll requires {@status concentration}. If your {@status concentration} is broken while reading the scroll, the divine energy within dissipates and there is no effect.",
+				"Upon completion of reading the scroll, up to six creatures of your choice that you can see within 30 feet immediately gain {@dice 2d8 + 7} hit points.",
+				"Make a DC 20 {@skill Religion} check. If you are sincere in your conviction to the Falling Fire, you automatically succeed on this check. On a success, the creatures also immediately gain the benefits of a short rest (including the ability to roll hit dice).",
+				"The divine energy of the scroll dissipates and the scroll is consumed after use."
+			],
+			"miscTags": [
+				"CNS"
+			]
+		}
+	],
+	"monster": []
+}

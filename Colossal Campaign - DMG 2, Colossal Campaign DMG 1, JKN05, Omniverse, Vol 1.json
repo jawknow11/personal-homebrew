@@ -1,0 +1,3476 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "JKN06",
+				"abbreviation": "JKN06",
+				"full": "Colossal Campaign - DMG 2",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			},
+			{
+				"json": "JKN01",
+				"abbreviation": "JKN01",
+				"full": "Colossal Campaign DMG 1",
+				"version": "2",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			},
+			{
+				"json": "JKN05",
+				"abbreviation": "JKN05",
+				"full": "JKN05",
+				"version": "2026-05-02",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			},
+			{
+				"json": "JKN-02",
+				"abbreviation": "JKN-02",
+				"full": "Omniverse, Vol 1",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"monster": [
+		{
+			"name": "Ominous Quasit",
+			"size": [
+				"T"
+			],
+			"type": "Fiend (Demon)",
+			"source": "JKN05",
+			"alignment": [
+				"E"
+			],
+			"ac": [
+				13
+			],
+			"hp": {
+				"formula": "10d4",
+				"average": 25
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 5,
+			"dex": 17,
+			"con": 10,
+			"int": 7,
+			"wis": 10,
+			"cha": 10,
+			"passive": 10,
+			"cr": "1",
+			"shortName": true,
+			"page": 1,
+			"alignmentPrefix": "Chaotic ",
+			"senses": [
+				"darkvision 120 ft."
+			],
+			"senseTags": [
+				"SD"
+			],
+			"languages": [
+				"Abyssal",
+				"Common"
+			],
+			"languageTags": [
+				"AB",
+				"C"
+			],
+			"skill": {
+				"stealth": "+5"
+			},
+			"resist": [
+				{
+					"resist": [
+						"cold",
+						"fire",
+						"lightning"
+					]
+				},
+				{
+					"resist": [
+						"bludgeoning",
+						"piercing",
+						"slashing"
+					],
+					"preNote": "Nonmagical"
+				}
+			],
+			"immune": [
+				"poison"
+			],
+			"conditionImmune": [
+				"poisoned"
+			],
+			"trait": [
+				{
+					"name": "Shapechanger (Quasit)",
+					"entries": [
+						"The quasit can use its action to polymorph into a beast form that resembles a bat (speed 10 ft. fly 40 ft.), a centipede (40 ft., climb 40 ft.), or a toad (40 ft., swim 40 ft.), or back into its true form. Its statistics are the same in each form, except for the speed changes noted. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+					]
+				},
+				{
+					"name": "Magic Resistance",
+					"entries": [
+						"The quasit has advantage on saving throws against spells and other magical effects."
+					]
+				},
+				{
+					"name": "Familiar",
+					"entries": [
+						"The quasit can serve another creature as a familiar, forming a telepathic bond with its willing master. While the two are bonded, the master can sense what the quasit senses as long as they are within 1 mile of each other. While the quasit is within 10 feet of its master, the master shares the quasit’s Magic Resistance trait."
+					]
+				}
+			],
+			"traitTags": [
+				"Magic Resistance",
+				"Shapechanger"
+			],
+			"action": [
+				{
+					"name": "Claws (Bite in Beast form)",
+					"entries": [
+						"{@atk mw} {@hit -1} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d4}+3) slashing damage, and the target must succeed on a {@dc 10} Constitution saving throw or take 5 ({@damage 2d4}) poison damage and become {@condition Poisoned|XPHB} for one minute."
+					]
+				},
+				{
+					"name": "Scare (Quasit)",
+					"entries": [
+						"One creature of the quasit's choice within 20 feet of it must succeed on a {@dc 10} Wisdom saving throw or be {@condition frightened} for 1 minute. The target can repeat the saving throw at the end of each of its turns, with disadvantage if the quasit is within line of sight, ending the effect on itself on a success."
+					]
+				},
+				{
+					"name": "Invisibility (Quasit)",
+					"entries": [
+						"The quasit magically turns {@condition invisible} until it attacks or uses Scare, or until its {@status concentration} ends (as if {@status concentration||concentrating} on a spell). Any equipment the quasit wears or carries is {@condition invisible} with it."
+					]
+				}
+			],
+			"conditionInflict": [
+				"frightened",
+				"invisible",
+				"poisoned"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://www.dndbeyond.com/avatars/thumbnails/30781/635/1000/1000/638061932141924320.png"
+			},
+			"damageTags": [
+				"I"
+			],
+			"savingThrowForced": [
+				"constitution",
+				"wisdom"
+			]
+		},
+		{
+			"name": "Hazeblood Vampire (Vrykolakas)",
+			"source": "JKN-02",
+			"page": 399,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"ac": [
+				14
+			],
+			"hp": {
+				"formula": "6d8 + 18",
+				"average": 45
+			},
+			"speed": {
+				"walk": 40,
+				"climb": 40
+			},
+			"initiative": {
+				"proficiency": 1
+			},
+			"str": 16,
+			"dex": 15,
+			"con": 16,
+			"int": 8,
+			"wis": 8,
+			"cha": 8,
+			"senses": [
+				"Darkvision 120 ft.",
+				"blindsight 60 ft."
+			],
+			"passive": 9,
+			"resist": [
+				"necrotic",
+				"poison"
+			],
+			"cr": "4",
+			"trait": [
+				{
+					"name": "Fully Contaminated",
+					"entries": [
+						"The vampire is immune to {@condition Contamination|MonstersOfDrakkenheim} and has {@variantrule Advantage|XPHB} on saving throws against contaminated spells. The vampire may cast contaminated spells even though it does not gain {@condition Contamination|MonstersOfDrakkenheim} levels."
+					]
+				},
+				{
+					"name": "Pack Tactics",
+					"entries": [
+						"The vampire has {@variantrule Advantage|XPHB} on attack rolls against a creature if at least one of the vampire's allies is within 5 feet of the creature and the ally doesn't have the {@condition Incapacitated|XPHB} condition."
+					]
+				},
+				{
+					"name": "Spider Climb",
+					"entries": [
+						"The vampire can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+					]
+				},
+				{
+					"name": "Vampire Weaknesses",
+					"entries": [
+						"The vampire has the traits described in the \"Vampire Weaknesses\" sidebar in the Monsters of Drakkenheim."
+					]
+				},
+				{
+					"name": "Bloodthirsty",
+					"entries": [
+						"The vampire has Advantage on attack rolls against targets with the {@status Bloodied|XPHB} or Bleeding conditions."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The vampire makes two attacks. It can replace one attack with a use of Contaminated Bite."
+					]
+				},
+				{
+					"name": "Claws",
+					"entries": [
+						"{@atkr m} {@hit 6}, reach 5 ft. {@h}10 ({@damage 2d4 + 5}) Slashing damage, and if the target is a Medium or smaller creature, it has the {@condition Grappled|XPHB} condition (escape {@dc 14})."
+					]
+				},
+				{
+					"name": "Contaminated Bite",
+					"entries": [
+						"{@actSave con} {@dc 13}, one creature within 5 feet that is willing or has the {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB} condition. {@actSaveFail} 18 ({@damage 4d6 + 3}) Necrotic damage, and the target gains one {@condition Contamination|MonstersOfDrakkenheim} level. {@actSaveSuccess} Half damage only."
+					]
+				},
+				{
+					"name": "Delerium Healing",
+					"entries": [
+						"The vampire touches a delerium shard and regains 10 ({@dice 3d6}) {@variantrule Hit Points|XPHB}. Once the vampire has used a delerium shard in this way, it can't be used in this manner again for 24 hours."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Aggressive",
+					"entries": [
+						"The vampire moves up to its {@variantrule Speed|XPHB} toward a {@variantrule Hostile [Attitude]|XPHB|Hostile} creature it can see."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim-Pop/Hazeblood%20Vampire.webp"
+			},
+			"foundryTokenScale": 1.4,
+			"traitTags": [
+				"Pack Tactics",
+				"Spider Climb",
+				"Sunlight Sensitivity"
+			],
+			"senseTags": [
+				"SD",
+				"B"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"miscTags": [
+				"MA"
+			],
+			"conditionInflict": [
+				"grappled"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"token": {
+				"name": "Hazeblood Vampire",
+				"source": "MonstersOfDrakkenheim"
+			},
+			"shortName": true,
+			"damageTags": [
+				"N",
+				"S"
+			],
+			"savingThrowForced": [
+				"constitution"
+			]
+		},
+		{
+			"name": "Nosferatu (Drakkenheim)",
+			"source": "JKN01",
+			"page": 400,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"formula": "10d8 + 40",
+				"average": 85
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 20,
+			"dex": 18,
+			"con": 21,
+			"int": 10,
+			"wis": 17,
+			"cha": 14,
+			"save": {
+				"dex": "+8",
+				"con": "+9",
+				"wis": "+7"
+			},
+			"skill": {
+				"perception": "+7",
+				"stealth": "+8"
+			},
+			"senses": [
+				"darkvision 120 ft."
+			],
+			"passive": 17,
+			"resist": [
+				"necrotic"
+			],
+			"conditionImmune": [
+				"charmed",
+				"frightened"
+			],
+			"languages": [
+				"the languages it knew in life"
+			],
+			"cr": "10",
+			"trait": [
+				{
+					"name": "Regeneration",
+					"entries": [
+						"The nosferatu regains 10 hit points at the start of each of its turns if it has at least 1 hit point and isn't in sunlight. If the nosferatu takes radiant damage, this trait doesn't function until the start of the nosferatu's next turn."
+					]
+				},
+				{
+					"name": "Spider Climb",
+					"entries": [
+						"The nosferatu can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+					]
+				},
+				{
+					"name": "Cursed by Sunlight",
+					"entries": [
+						"The nosferatu takes 50 Radiant damage when it starts its turn in sunlight. While in sunlight, it has Disadvantage on attacks and ability checks. If the nosferatu is reduced to 0 HP by sunlight, it ignits and disintegrates in a matter of seconds, leaving nothing but a pile of ash."
+					]
+				},
+				{
+					"name": "Unusual Nature",
+					"entries": [
+						"The nosferatu doesn't require air."
+					]
+				},
+				{
+					"name": "Creature of Shadow",
+					"entries": [
+						"The nosferatu is resistant to all non-Radiant damage while it is in darkness."
+					]
+				},
+				{
+					"name": "Forbiddance",
+					"entries": [
+						"The nosferatu cannot enter a residence without being invited in by one of its occupants."
+					]
+				},
+				{
+					"name": "Harmed by Running Water",
+					"entries": [
+						"The nosferatu takes 20 Acid damage when it ends its turn in running water."
+					]
+				},
+				{
+					"name": "Stake to the Heart",
+					"entries": [
+						"If a wooden weapon that deals Piercing damage is driven into the nosferatu’s heart while it is {@condition Incapacitated|XPHB} in its resting place, the nosferatu is {@condition Paralyzed|XPHB} until the stake is removed."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The nosferatu makes two Claw attacks followed by one Bite attack. If both Claw attacks hit the same creature, the Bite attack is made with advantage."
+					]
+				},
+				{
+					"name": "Claw",
+					"entries": [
+						"{@atk mw} {@hit 9} to hit, reach 5 ft., one target. {@h}10 ({@damage 1d8 + 6}) slashing damage."
+					]
+				},
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atk mw} {@hit 9} to hit, reach 5 ft., one creature. {@h}10 ({@damage 1d8 + 6}) piercing damage plus 7 ({@damage 2d6}) necrotic damage. If the target is missing any of its hit points, it instead takes 11 ({@damage 2d10}) necrotic damage.",
+						"The target's hit point maximum is reduced by an amount equal to the necrotic damage taken, and the nosferatu regains hit points equal to that amount. The reduction lasts until the target finishes a long rest. The target dies if its hit point maximum is reduced to 0. A Humanoid slain in this way and then buried in the ground rises as a nosferatu after {@dice 1d10} days."
+					]
+				},
+				{
+					"name": "Blood Disgorge {@recharge 5}",
+					"entries": [
+						"The nosferatu vomits blood in a 15-foot cone. Each creature in that area must make a {@dc 16} Constitution saving throw. On a failed save, a creature takes 22 ({@damage 5d8}) necrotic damage, and it can't regain hit points for 1 minute. On a successful save, the creature takes half as much damage with no additional effects."
+					]
+				}
+			],
+			"traitTags": [
+				"Regeneration",
+				"Spider Climb",
+				"Sunlight Sensitivity",
+				"Unusual Nature"
+			],
+			"senseTags": [
+				"SD"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"LF"
+			],
+			"miscTags": [
+				"MW",
+				"HPR",
+				"AOE"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"token": {
+				"name": "Nosferatu",
+				"source": "VRGR"
+			},
+			"fluff": {
+				"name": "Nosferatu",
+				"source": "VRGR",
+				"entries": [
+					{
+						"type": "entries",
+						"entries": [
+							"Vicious, undead hunters, nosferatu possess the endless thirst of vampires but none of their grace. For them, existence is nothing more than an everlasting string of cold, desperate nights punctuated by crimson splashes of momentary warmth and lucidity. These joys are fleeting, as their blood addiction can never be quelled.",
+							"Nosferatu feed on anything with blood. Heaps of mutilated rats and stables turned into slaughterhouses are typical first signs of a nosferatu's predation. When the sun interrupts their hunts, nosferatu retreat to favored ruins, sewers, or caves, caring nothing for their lair's comfort. Rather than retiring to crypts, they seek filthy or inaccessible fissures, places any living soul would avoid.",
+							"For a few moments after feeding, nosferatu are lucid and capable of considering more than their next meal. In these instants, nosferatu recollect glimpses of what they once were, beings who knew pride, intention, and a world beyond the shadows. They might even momentarily be convinced to converse with other creatures. However, those who talk with nosferatu typically find them selfish, duplicitous creatures whose memories are faded and whose basic respect for life is long dead."
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "bestiary/VRGR/Nosferatu.webp"
+						},
+						"credit": "Shawn Wood",
+						"width": 1190,
+						"height": 1520
+					}
+				]
+			},
+			"shortName": true,
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"headerEntries": [
+						"The nosferatu casts one of the following spells using Charisma as the spellcasting ability."
+					],
+					"displayAs": "action",
+					"will": [
+						"{@spell Minor Illusion|XPHB}"
+					],
+					"daily": {
+						"2e": [
+							"{@spell Disguise Self|XPHB}",
+							"{@spell Suggestion|XPHB}"
+						],
+						"1e": [
+							"{@spell Dominate Person|XPHB}",
+							"{@spell Major Image|XPHB}"
+						]
+					},
+					"ability": "cha",
+					"type": "spellcasting"
+				}
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"damageTags": [
+				"A",
+				"N",
+				"P",
+				"R",
+				"S"
+			],
+			"savingThrowForced": [
+				"constitution"
+			],
+			"savingThrowForcedSpell": [
+				"wisdom"
+			]
+		},
+		{
+			"name": "Zealot of Morrigan (Vrykolakas)",
+			"source": "JKN-02",
+			"page": 401,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 119,
+				"formula": "14d8 + 56"
+			},
+			"speed": {
+				"walk": 50
+			},
+			"initiative": {
+				"proficiency": 1
+			},
+			"str": 20,
+			"dex": 11,
+			"con": 18,
+			"int": 11,
+			"wis": 12,
+			"cha": 12,
+			"save": {
+				"str": "+8",
+				"dex": "+3",
+				"con": "+7"
+			},
+			"skill": {
+				"athletics": "+11",
+				"intimidation": "+4",
+				"perception": "+7",
+				"survival": "+4"
+			},
+			"senses": [
+				"Darkvision 60 ft.",
+				"blindsight 60 ft."
+			],
+			"passive": 17,
+			"resist": [
+				"necrotic"
+			],
+			"conditionImmune": [
+				"charmed",
+				"frightened"
+			],
+			"languages": [
+				"The languages it knew in life"
+			],
+			"cr": "8",
+			"trait": [
+				{
+					"name": "Bloodthirsty",
+					"entries": [
+						"The vampire has {@variantrule Advantage|XPHB} on attack rolls against targets with the {@status Bloodied|XPHB} or Bleeding conditions."
+					]
+				},
+				{
+					"name": "Blood Shield",
+					"entries": [
+						"Whenever the vampire damages a creature that has blood, the vampire gains 15 {@variantrule Temporary Hit Points|XPHB}."
+					]
+				},
+				{
+					"name": "Regeneration",
+					"entries": [
+						"The vampire regains 10 {@variantrule Hit Points|XPHB} at the start of its turn if it has at least 1 {@variantrule Hit Points|XPHB|Hit Point} and isn't in sunlight or running water. If the vampire takes Radiant damage or damage from holy water, this trait doesn't function at the start of the vampire's next turn."
+					]
+				},
+				{
+					"name": "Spider Climb",
+					"entries": [
+						"The vampire can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+					]
+				},
+				{
+					"name": "Sunlight Hypersensitivity",
+					"entries": [
+						"The vampire takes 20 Radiant damage when it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks."
+					]
+				},
+				{
+					"name": "Forbiddance",
+					"entries": [
+						"The vampire cannot enter a residence without being invited in by one of its occupants."
+					]
+				},
+				{
+					"name": "Harmed by Running Water",
+					"entries": [
+						"The vampire takes 20 Acid damage when it ends its turn in running water."
+					]
+				},
+				{
+					"name": "Stake to the Heart",
+					"entries": [
+						"If a wooden weapon that deals Piercing damage is driven into the vampire’s heart while it is {@condition Incapacitated|XPHB} in its resting place, the vampire is {@condition Paralyzed|XPHB} until the stake is removed."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The vampire makes three attacks. It can replace one attack with a use of Bite."
+					]
+				},
+				{
+					"name": "Claws",
+					"entries": [
+						"{@atkr m} {@hit 8}, reach 5 ft. {@h}10 ({@damage 2d4 + 5}) Slashing damage, and if the target is a Medium or smaller creature, it has the {@condition Grappled|XPHB} condition (escape {@dc 21})."
+					]
+				},
+				{
+					"name": "Bite",
+					"entries": [
+						"{@actSave con} {@dc 16}, one creature within 5 feet that is willing or has the {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB} condition. {@actSaveFail} 15 ({@damage 3d6 + 5}) Necrotic damage. The target's {@variantrule Hit Points|XPHB|Hit Point} Maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains {@variantrule Hit Points|XPHB} equal to that amount."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Morrigan's Fury (1/Short Rest)",
+					"entries": [
+						"The vampire howls at the moon, gaining {@variantrule Resistance|XPHB} to all damage except Acid and Radiant damage for 1 minute or until it has the {@condition Incapacitated|XPHB} condition. As part of this {@variantrule Bonus Action|XPHB}, the vampire moves up to half its {@variantrule Speed|XPHB} toward a {@variantrule Hostile [Attitude]|XPHB|Hostile} creature without provoking {@action Opportunity Attack|XPHB} action."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim/Zealot%20of%20Morrigan.webp"
+			},
+			"traitTags": [
+				"Regeneration",
+				"Spider Climb",
+				"Sunlight Sensitivity"
+			],
+			"senseTags": [
+				"D",
+				"B"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"LF"
+			],
+			"miscTags": [
+				"MA",
+				"HPR"
+			],
+			"conditionInflict": [
+				"grappled",
+				"incapacitated"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"token": {
+				"name": "Zealot of Morrigan",
+				"source": "MonstersOfDrakkenheim"
+			},
+			"shortName": true,
+			"damageTags": [
+				"A",
+				"N",
+				"R",
+				"S"
+			],
+			"savingThrowForced": [
+				"constitution"
+			]
+		}
+	],
+	"item": [
+		{
+			"name": "Book of the Galaxy Brain",
+			"source": "JKN01",
+			"page": 0,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Requirements:",
+					"entries": [
+						"12th level",
+						"The wise man bowed his head solemnly and spoke: \"There's actually zero difference between good and bad things. You idiot. You fucking moron.\"",
+						"Unlike others who are swayed by emotions, the Neutral person is enlightened, as if they had a brain the size of the galaxy. The Neutral person knows good things and bad things are the same. That's why this book exists: to be the definitive tome on Exalted Deeds and Vile {@variantrule Darkness|XPHB}. The Book of the Galaxy Brain rarely lingers in one place. As soon as it has been studied, it vanishes to another corner of the multiverse to teach someone else to play devil's advocate in every conversation.",
+						"The book incorporates a lot of material written by Vecna for the {@item Book of Vile Darkness|XDMG}, because Vecna had a lot of good ideas economically. The book actually wouldn't describe itself as Neutral; it's a fiscal Evil and a social Good. It is Lawful in matters pertaining to the poor and indigent, and Chaotic when it means that the book can do something it wants to do. The book has appeared many times on Real Time With Bill Maher.",
+						"Only a creature with a Neutral alignment can gain the benefits of the book. The book will accept Neutral Good and Neutral Evil creatures because those are technically Neutral alignments, and the book is nothing if not respectful of technicalities that shouldn't matter. Anyone without a Neutral alignment can read the book but it will just seem like a bunch of inane equivocation to avoid taking an actual stance it might have to defend, which allows it to claim it has \"won\" any debate.",
+						"Benefits granted by the Book of the Galaxy Brain last only as long as you strive to be a pompous drip. If you fail to perform at least one act of condescension within a span of 10 days, you lose all benefits of the book."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "I Have Depicted Myself as the Chad",
+					"entries": [
+						"After you spend 80 hours reading and studying the book, your Wisdom and Intelligence scores increase by 1. You can't gain this benefit from the book more than once."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "And You as the Soyjack",
+					"entries": [
+						"Once you've read and studied the book, you gain a protective halo. This halo sheds bright light in a 10-ft. radius and dim light for an additional 10 ft. You can dismiss or manifest the halo as a {@variantrule Bonus Action|XPHB}. The halo gives you {@variantrule Advantage|XPHB} on Persuasion checks and {@skill Intimidation|XPHB} checks. In addition, Fiends and Celestials within the halo's bright light make attack rolls against you with {@variantrule Disadvantage|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Just Playing Devil's Advocate",
+					"entries": [
+						"Once you've read and studied the book, a spell slot you expend to cast a Cleric or Paladin spell counts as a slot of one level higher."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Social Liberal",
+					"entries": [
+						"Once you've read and studied the book, any spell slot you expend to cast a Bard, Druid, or Ranger spell counts as a spell slot of one level higher."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Fiscal Conservative",
+					"entries": [
+						"Once you've read and studied the book, you can use an action to cast the {@spell Dominate Monster|XPHB} spell on an evil target (save DC 18). You can't use this property again until the next dawn."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "A Heart Full of Neutrality",
+					"entries": [
+						"Once you've read and studied the book, whenever you make an Intelligence check to recall information about some aspect of good or evil, you do so with {@variantrule Advantage|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "And Yet You Participate In Society",
+					"entries": [
+						"Once you've read and studied the book, you can use an {@variantrule Action|XPHB} to recite words from its pages in a foul language known as Dark Speech. Each time you do so, you take {@damage 1d12} Psychic damage, and each creature without a Neutral alignment within 15 ft. of you takes {@damage 2d6} Psychic damage."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Destroying the Book",
+					"entries": [
+						"It is rumored that the Book of the Galaxy Brain can't be destroyed as long as Ezra Klein exists in the multiverse. If a solar tears the book in two, the book is destroyed for {@dice 1d100} years, after which Matt Yglesias probably writes the exact same thing yet again and people buy it for some reason. If all Evil in the multiverse is wiped out, the book will decry the authoritarianism of the left, but if all Good in the multiverse is wiped out it will say that the left should have run more Neutral adventurers in swing districts."
+					]
+				}
+			],
+			"attachedSpells": {
+				"daily": {
+					"1e": [
+						"dominate monster|xphb"
+					]
+				}
+			}
+		},
+		{
+			"name": "Interdimensional Legal Codex",
+			"source": "JKN01",
+			"page": 0,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Requirements:",
+					"entries": [
+						"10th level",
+						"Stolen from a particularly bureaucratic lich known as Celino N'baerns, this heavy tome is bound in leather and sealed with runes of procedural authority. Its pages shift constantly, keeping up in real time with shifting legal clauses, footnotes referencing new precedents, ever-changing legislative codes, and recently unearthed judgments from long-dead civilizations."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Petition for Retroactive Nullification",
+					"entries": [
+						"Once per {@variantrule Long Rest|XPHB}, when you or a creature within 30 ft. of you fails or succeeds a saving throw, ability check, or attack roll, you may open the codex and file a metaphysical appeal. Clear your throat and speak the command phrase \"Excuse me, that's illegal.\" Then roll {@dice 1d20}:",
+						"1-6Appeal denied. The roll stands and a paper imp slaps you with a psychic fine ({@damage 1d6} Psychic damage).",
+						"7-13Pending review. The roll stands with no fine.",
+						"14-17Request processed. The triggering roll is re-rolled and the new result must be accepted.",
+						"18-19Petition granted. If the triggering roll was a success, it is reversed to a failure. If it was a failure, it is reversed to a success. If it was a critical failure or critical success, it becomes the opposite.",
+						"20Expedited approval. The result of the roll is changed to the precise result of your choice. Your opposing party in the complaint (the creature that forced the saving throw or the target of the ability check or attack roll) suffers mild legal anxiety: it makes all rolls with {@variantrule Disadvantage|XPHB} until the end of its next turn.",
+						"Clause 66B: Bureaucratic Oversight. Each time the codex is used, roll {@dice 1d20}. On a 1, a Cosmic Auditor becomes aware of your reality-altering paperwork. It does not arrive immediately. It sends a sternly-worded letter which hovers ominously near your head until you read it. Additional effects of this audit are up to the DM."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Additional Notes.",
+					"entries": [
+						"The command phrase cannot be spoken silently. The codex only activates if the command phrase is spoken aloud with a tone of smug self-righteousness.",
+						"If set on fire, the codex sues the flame.",
+						"The codex cannot be sold; if you attempt to do so, both you and the person attempting to purchase it receive a cease-and-desist notice from the Sub-Plane of the Committee on Bureaucratic Departments."
+					]
+				}
+			]
+		},
+		{
+			"name": "Arcanist's Notebook",
+			"source": "JKN01",
+			"page": 0,
+			"rarity": "common",
+			"wondrous": true,
+			"entries": [
+				"The notebook of a long-dead arcanist. When you make an {@skill Arcana|XPHB} check, you can spend 1 minute consulting the notebook. You gain a{@dice  + 1d4} bonus to your check."
+			]
+		},
+		{
+			"name": "Aella's Marvelous Guidebook (DM version)",
+			"source": "JKN01",
+			"page": 0,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"Adapted from Redcap Press",
+						"When you find this small guidebook, it contains information about a specific geographical area that is no more than a 50-mile radius. It serves as a rough map and a source of local history and culture, and its margins have mysterious scribbled notes which supply even more useful knowledge.",
+						"You can consult the guidebook to gain a +5 bonus on a Knowledge: Local check, and you can use it to speak local languages, although perhaps not very well.",
+						"If you spend three or more days within the same 5 mile radius, you can choose to reset the book's area to a new 50-mile radius centered on your current location. The book's content magically updates, and new scribbles appear in the margins."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "DM Only:",
+					"entries": [
+						"The guidebook is in fact possessed by Aella herself, a long-dead mage and travel enthusiast who bound her soul to the book so she could continue to live her passions long after her mortal remains perished."
+					]
+				}
+			]
+		},
+		{
+			"name": "Aella's Marvelous Guidebook",
+			"source": "JKN01",
+			"page": 0,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				{
+					"type": "entries",
+					"entries": [
+						"Adapted from Redcap Press",
+						"When you find this small guidebook, it contains information about a specific geographical area that is no more than a 50-mile radius. It serves as a rough map and a source of local history and culture, and its margins have mysterious scribbled notes which supply even more useful knowledge.",
+						"You can consult the guidebook to gain a +5 bonus on a Knowledge: Local check, and you can use it to speak local languages, although perhaps not very well.",
+						"If you spend three or more days within the same 5 mile radius, you can choose to reset the book's area to a new 50-mile radius centered on your current location. The book's content magically updates, and new scribbles appear in the margins."
+					]
+				}
+			]
+		},
+		{
+			"name": "Botanist's Notebook",
+			"source": "JKN01",
+			"page": 0,
+			"rarity": "common",
+			"wondrous": true,
+			"entries": [
+				"The notebook of a long-dead botanist. When you make a {@skill Nature|XPHB} check, you can spend 1 minute consulting the notebook. You gain a{@dice  + 1d4} bonus to your check."
+			]
+		},
+		{
+			"name": "Detective's Notebook",
+			"source": "JKN01",
+			"page": 0,
+			"rarity": "uncommon",
+			"wondrous": true,
+			"entries": [
+				"The notebook is filled with pages of notes and sketches. As a free action you can consult the book to gain a +1 bonus to any {@skill Investigation|XPHB} or {@skill Insight|XPHB} check you make. If you spend at least 10 minutes investigating the subject of the check while taking notes in the notebook, you make the roll with {@variantrule Advantage|XPHB}.",
+				"In addition, you can use an action to cast {@spell Comprehend Languages|XPHB}, {@spell Detect Thoughts|XPHB}, or {@spell Locate Object|XPHB} from the book without using a spell slot. You can do this for free once per day. Each time beyond the first that the book is used in this way before the next dawn, it has a cumulative 5 percent of bursting into flames and being destroyed."
+			],
+			"attachedSpells": [
+				"comprehend languages|xphb"
+			]
+		},
+		{
+			"name": "Herbalist's Handbook",
+			"source": "JKN01",
+			"page": 0,
+			"rarity": "common",
+			"wondrous": true,
+			"entries": [
+				"A beautifully illustrated guidebook on herbs and their uses. If you spend 48 hours studying, you permanently gain a +1 bonus to {@skill Survival|XPHB} and {@skill Nature|XPHB}."
+			]
+		},
+		{
+			"name": "Dimensional Sextant",
+			"source": "JKN01",
+			"page": 6,
+			"rarity": "very rare",
+			"wondrous": true,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Requirements:",
+					"entries": [
+						"Knowledge P&M +2",
+						"This 8-inch sphere with arrows protruding out in all directions is held in both hands. The shimmering arrows lead the user to the nearest planar portal. A Knowledge: Planes and the Multiverse check is required to operate the device. On a 15+, you can locate the nearest portal. On a 17+, you can determine where that portal leads. On a 20+, you can locate the nearest portal to a specific plane of your choice. In all cases, the sextant reveals if the portal is temporary."
+					]
+				}
+			]
+		},
+		{
+			"name": "Dragon's Cigar",
+			"source": "JKN01",
+			"page": 6,
+			"rarity": "rare",
+			"wondrous": true,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Requirements:",
+					"entries": [
+						"3rd level",
+						"This cigar has been enchanted to be nearly everlasting and to allow spellcasters to mimic the breath of a dragon. If you are a spellcaster you can use an {@variantrule Action|XPHB} to light the cigar and an {@variantrule Action|XPHB} to put it out."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Dragon Breath",
+					"entries": [
+						"Once per day, while the cigar is lit, you can use a {@variantrule Bonus Action|XPHB} to exhale the smoke of the cigar. Each creature in a 10-ft. cone in front of you must make a DC 10 Dexterity saving throw or take {@damage 2d6} Fire, Cold, Lightning, Poison, Acid, Force, Psychic, Radiant, Thunder, or Necrotic damage (your choice). A creature takes half damage on a successful save."
+					]
+				}
+			]
+		},
+		{
+			"name": "Ethereal Tapestry",
+			"source": "JKN01",
+			"page": 6,
+			"rarity": "legendary",
+			"wondrous": true,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Requirements:",
+					"entries": [
+						"Any arcane spellcasting subclass",
+						"An ethereal tapestry is a portal gateway to the Ethereal Plane. It appears as a stout oak doorframe, carved with runes, from which hangs a heavy velvet tapestry stitched with metallic thread. When it is assembled and the command word is spoken, the tapestry becomes a shimmering band of colors leading directly to the Ethereal. The portal remains open until another command word is spoken to deactivate it."
+					]
+				}
+			]
+		},
+		{
+			"name": "Historian's Notebook",
+			"source": "JKN01",
+			"page": 6,
+			"rarity": "common",
+			"wondrous": true,
+			"entries": [
+				"The notebook of a long-dead historian. When you make a {@skill History|XPHB} check, you can spend 1 minute consulting the notebook. You gain a{@dice  + 1d4} bonus to your check."
+			]
+		},
+		{
+			"name": "Inspector's Notebook",
+			"source": "JKN01",
+			"page": 6,
+			"rarity": "common",
+			"wondrous": true,
+			"entries": [
+				"The notebook of a long-dead constable. When you make an {@skill Investigation|XPHB} check, you can spend 1 minute consulting the book to gain a{@dice  + 1d4} bonus to your check."
+			]
+		},
+		{
+			"name": "Physician's Notebook",
+			"source": "JKN01",
+			"page": 6,
+			"rarity": "common",
+			"wondrous": true,
+			"entries": [
+				"The notebook of a long-dead physician. When you make a {@skill Medicine|XPHB} check, you can spend 1 minute consulting the notebook. You gain a{@dice  + 1d4} bonus to your check."
+			]
+		},
+		{
+			"name": "Silver Key of Portals",
+			"source": "JKN01",
+			"page": 6,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This item appears to be a regular-sized silver skeleton key. It is, in fact, a minor artifact that was found in an abandoned chapel to Dalt, the lesser god of portals and enclosures. It is conjectured by Mordenkainen that this forgotten god led him to find the key, for he has learned that Dalt is of a chaotic good alignment and gives generously to those whom he favors. When the key is touched to any portal, be it magical or any other, the portal slowly swings open. This key may be used to open four portals per day."
+			]
+		},
+		{
+			"name": "Strange Coin",
+			"source": "JKN01",
+			"page": 6,
+			"rarity": "legendary",
+			"wondrous": true,
+			"entries": [
+				"No one seems able to identify the origin of this coin. The obverse bears a three-quarters bust of some forgotten king whose likeness and name have long since eroded. On the reverse, the coin bears the image of a bearded god-figure seated on a winged and wheeled chariot, bearing a falcon on his arm.",
+				"The coin has a strange, sinister energy. No merchant has ever accepted it. No thief has ever even tried to pilfer it. You don't remember where or when it came into your possession. You don't even remember why you wear the coin on a leather thong around your neck.",
+				"You gain a +1 bonus to {@skill Religion|XPHB} and to all {@skill Intimidation|XPHB} rolls against criminals or involving commerce."
+			]
+		},
+		{
+			"name": "Theologian's Notebook",
+			"source": "JKN01",
+			"page": 6,
+			"rarity": "common",
+			"wondrous": true,
+			"entries": [
+				"The notebook of a long-dead theologian. When you make a {@skill Religion|XPHB} check, you can spend 1 minute consulting the book to gain a{@dice  + 1d4} bonus to your check."
+			]
+		},
+		{
+			"name": "Wildland Ranger's Notebook",
+			"source": "JKN01",
+			"page": 6,
+			"rarity": "common",
+			"wondrous": true,
+			"entries": [
+				"The notebook of a long-dead ranger. When you make a {@skill Survival|XPHB} check, you can spend 1 minute consulting the notebook. You gain a{@dice  + 1d4} bonus to your check."
+			]
+		},
+		{
+			"name": "Death's Head Earring",
+			"source": "JKN01",
+			"page": 5,
+			"rarity": "very rare",
+			"wondrous": true,
+			"entries": [
+				"You learn the {@spell Deathwatch|JKN01} and {@spell Toll the Dead|XPHB} cantrips, and can cast Deathwatch as a free action once a turn."
+			]
+		},
+		{
+			"name": "Hooded Lantern Cloak",
+			"source": "JKN-02",
+			"page": 6,
+			"rarity": "legendary",
+			"wondrous": true,
+			"bonusAc": "+1",
+			"bonusSavingThrow": "+1",
+			"entries": [
+				"While you wear this cloak: {@skill Perception|XPHB} checks against you have {@variantrule Disadvantage|XPHB}; you have {@variantrule Advantage|XPHB} on Stealth checks; you have {@variantrule Resistance|XPHB} to Poison damage; and you gain a +1 bonus to armor class and saving throws."
+			]
+		},
+		{
+			"name": "Ancient Monster Hunter's Grimoire",
+			"source": "JKN-02",
+			"page": 6,
+			"rarity": "legendary",
+			"wondrous": true,
+			"entries": [
+				"Each monster hunter carries with them a grimoire of lore and research about the creatures they hunt. The grimoires take many forms, each one unique to the hunter who carries it. This one is a centuries-old tome with notes in the margins from half a dozen hunters, each one passing it down to the next. You feel a twinge of sadness at the thought that this lineage of hunters has been broken-but also a sense of resolve that you will live up to its legacy.",
+				"Studying the grimoire for a period of hours unlocks various benefits. This time adds up cumulatively. You choose what creatures to study. Each creature you (not a party member, hireling, summon, pet, or similar) kill in the given category counts as an hour of study. Keep track of your studies on the chart on page 260 of the Players' Guide."
+			]
+		}
+	],
+	"spell": [
+		{
+			"name": "Protection from Chaos, Evil, Good, or Law",
+			"source": "JKN01",
+			"page": 16,
+			"level": 1,
+			"school": "A",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"Creatures of the chosen alignment have {@variantrule Disadvantage|XPHB} on attack rolls against the target. The target also can't be {@condition Charmed|XPHB}, {@condition Frightened|XPHB}, or possessed by them.",
+				"If the target is already {@condition Charmed|XPHB}, {@condition Frightened|XPHB}, or possessed by such a creature, the target has {@variantrule Advantage|XPHB} on any new saving throw against the relevant effect or effects, and immediately makes a saving throw against them. The target gets a +2 bonus to AC and saving throws against creatures of the chosen alignment.",
+				"A creature of the chosen alignment cannot initiate contact with the target unless it makes a Wisdom save.",
+				"If you cast this spell with a higher level spell slot, it lasts an additional minute for each level above 1st."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Cleric",
+						"source": "XPHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "XPHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Abjurer",
+							"shortName": "Abjurer",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					}
+				]
+			},
+			"conditionInflict": [
+				"charmed",
+				"frightened"
+			],
+			"miscTags": [
+				"ADV",
+				"MAC"
+			],
+			"optionalfeatures": [
+				{
+					"name": "Book of Ancient Secrets",
+					"source": "PHB",
+					"featureType": [
+						"EI"
+					]
+				},
+				{
+					"name": "Pact of the Tome",
+					"source": "XPHB",
+					"featureType": [
+						"EI"
+					]
+				}
+			],
+			"feats": [
+				{
+					"name": "Aberrant Dragonmark",
+					"source": "EFA"
+				},
+				{
+					"name": "Boon of Siberys",
+					"source": "EFA"
+				},
+				{
+					"name": "Aberrant Dragonmark",
+					"source": "ERLW"
+				},
+				{
+					"name": "Divinely Favored",
+					"source": "DSotDQ"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "PHB"
+				},
+				{
+					"name": "Ritual Caster",
+					"source": "PHB"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "XPHB"
+				},
+				{
+					"name": "Ritual Caster",
+					"source": "XPHB"
+				},
+				{
+					"name": "Quicksmithing",
+					"source": "PSK"
+				},
+				{
+					"name": "Strixhaven Initiate",
+					"source": "SCC"
+				}
+			]
+		},
+		{
+			"name": "Deathwatch",
+			"source": "JKN01",
+			"page": 31,
+			"level": 0,
+			"school": "D",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"Using your powers of divination, you can determine the current HP and AC of all creatures within range."
+			],
+			"optionalfeatures": [
+				{
+					"name": "Blessed Warrior",
+					"source": "TCE",
+					"featureType": [
+						"FS:P"
+					]
+				},
+				{
+					"name": "Druidic Warrior",
+					"source": "TCE",
+					"featureType": [
+						"FS:R"
+					]
+				},
+				{
+					"name": "Pact of the Tome",
+					"source": "PHB",
+					"featureType": [
+						"PB"
+					]
+				},
+				{
+					"name": "Pact of the Tome",
+					"source": "XPHB",
+					"featureType": [
+						"EI"
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "XPHB"
+					},
+					{
+						"name": "Druid",
+						"source": "XPHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "XPHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "XPHB"
+					},
+					{
+						"name": "Bard",
+						"source": "XPHB"
+					},
+					{
+						"name": "Artificer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Artificer",
+						"source": "PHB"
+					},
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Druid",
+						"source": "PHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "PHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of the Moon",
+							"shortName": "Moon",
+							"source": "FRHoF"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Nature Domain",
+							"shortName": "Nature",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcana Domain",
+							"shortName": "Arcana",
+							"source": "SCAG"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Strength Domain (PSA)",
+							"shortName": "Strength (PSA)",
+							"source": "PSA"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Diviner",
+							"shortName": "Diviner",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Nature Domain",
+							"shortName": "Nature",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcana Domain",
+							"shortName": "Arcana",
+							"source": "SCAG"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Strength Domain (PSA)",
+							"shortName": "Strength (PSA)",
+							"source": "PSA"
+						}
+					},
+					{
+						"class": {
+							"name": "Druid",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Circle of the Land",
+							"shortName": "Land",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					}
+				]
+			},
+			"races": [
+				{
+					"name": "Elf",
+					"source": "LFL"
+				},
+				{
+					"name": "Elf (High)",
+					"source": "PHB",
+					"baseName": "Elf",
+					"baseSource": "PHB"
+				},
+				{
+					"name": "Elf",
+					"source": "XPHB"
+				},
+				{
+					"name": "Elf (Kaladesh; Vahadar)",
+					"source": "PSK",
+					"baseName": "Elf (Kaladesh)",
+					"baseSource": "PSK"
+				},
+				{
+					"name": "Half-Elf (Variant; Moon Elf or Sun Elf Descent)",
+					"source": "SCAG",
+					"baseName": "Half-Elf",
+					"baseSource": "PHB"
+				},
+				{
+					"name": "Khoravar",
+					"source": "EFA"
+				},
+				{
+					"name": "Kobold",
+					"source": "MPMM"
+				},
+				{
+					"name": "Merfolk (Ixalan; Blue)",
+					"source": "PSX",
+					"baseName": "Merfolk",
+					"baseSource": "PSZ"
+				},
+				{
+					"name": "Merfolk (Ixalan; Green)",
+					"source": "PSX",
+					"baseName": "Merfolk",
+					"baseSource": "PSZ"
+				},
+				{
+					"name": "Merfolk (Zendikar; Cosi Creed)",
+					"source": "PSZ",
+					"baseName": "Merfolk",
+					"baseSource": "PSZ"
+				},
+				{
+					"name": "Merfolk (Zendikar; Emeria Creed)",
+					"source": "PSZ",
+					"baseName": "Merfolk",
+					"baseSource": "PSZ"
+				},
+				{
+					"name": "Merfolk (Zendikar; Ula Creed)",
+					"source": "PSZ",
+					"baseName": "Merfolk",
+					"baseSource": "PSZ"
+				}
+			],
+			"feats": [
+				{
+					"name": "Aberrant Dragonmark",
+					"source": "EFA"
+				},
+				{
+					"name": "Aberrant Dragonmark",
+					"source": "ERLW"
+				},
+				{
+					"name": "Artificer Initiate",
+					"source": "TCE"
+				},
+				{
+					"name": "Blessed Warrior",
+					"source": "XPHB"
+				},
+				{
+					"name": "Druidic Warrior",
+					"source": "XPHB"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "XPHB"
+				},
+				{
+					"name": "Cold Caster",
+					"source": "FRHoF"
+				},
+				{
+					"name": "Divinely Favored",
+					"source": "DSotDQ"
+				},
+				{
+					"name": "Initiate of High Sorcery",
+					"source": "DSotDQ"
+				},
+				{
+					"name": "Light Bringer",
+					"source": "ABH"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "PHB"
+				},
+				{
+					"name": "Wood Elf Magic",
+					"source": "XGE"
+				}
+			]
+		},
+		{
+			"name": "Portal Sensor",
+			"source": "JKN01",
+			"page": 31,
+			"level": 2,
+			"school": "D",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "a tiny bell"
+			},
+			"duration": [
+				{
+					"type": "permanent"
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"You set a sensor on a portal. The sensor acts as a homing beacon for you and anyone else you choose.It also acts as a motion-activated alarm. Anyone attuned to the sensor will receive a mental alarm when any non-attuned creature passes through the portal, along with a mental image of the creature."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "XPHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Touchstone Divination",
+			"source": "JKN01",
+			"page": 32,
+			"level": 3,
+			"school": "D",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "self"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "special"
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"Choose one of the following:",
+				"You spend 1 minute communing with the essence of the plane you are on, determining the direction and approximate distance (within 100 ft.) to the nearest touchstone on this plane or world. If you have already visited the nearest one, that touchstone is excluded from this effect and you learn the direct and approximate distance to the next closest one.",
+				"You spend 1 round (6 seconds) studying the area around you in a 60-ft. radius, learning the location of any touchstone in the area.",
+				"You spend any number of rounds studying a touchstone. Each round you study the touchstone, make a DC 15 spellcasting ability check. On a failure, you try again the next round. On a successful check, you discover one property of the touchstone, in this order:",
+				"- The touchstone's basic ability.",
+				"- The touchstone's higher-order ability.",
+				"- The number of uses of the touchstone's higher-order ability before recharge.",
+				"- Conditions that must be met to recharge the touchstone's higher-order ability.",
+				"If you have cast Touchstone Divination and divined anything about a particular touchstone (except a touchstone on another plane or world), you can recast the spell at will the rest of the day for purposes of studying that particular touchstone."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "XPHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "XPHB"
+					},
+					{
+						"name": "Druid",
+						"source": "XPHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "XPHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Witch",
+						"source": "VSS"
+					},
+					{
+						"name": "Witch",
+						"source": "WorldsBeyondNumberWitch"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Diviner",
+							"shortName": "Diviner",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					}
+				]
+			},
+			"feats": [
+				{
+					"name": "Boon of Siberys",
+					"source": "EFA"
+				}
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "Using a Higher-Level Spell Slot",
+					"entries": [
+						"You can cast Touchstone Divination as a 4th-level spell or higher. If you do, you can attempt to divine the location of a touchstone on a different plane or world:",
+						"Make a DC 20 spellcasting ability check. Add 2 to your result for each spell level higher than 4th.",
+						"On a successful check, you ascertain the location of a random touchstone on a random plane or world other than your current one.",
+						"If you succeed by 5 or more, you also learn if there is a portal to that plane on your current plane or world.",
+						"If you succeed by 10 or more, you also learn the direction and distance to that portal.",
+						"On a critical success, if there is no portal to that plane or world on your current plane or world, you ascertain the location of a portal to that plane or world on another plane or world. If there is a portal, you ascertain the direction and approximate distance to the touchstone from the other side of the portal."
+					]
+				}
+			]
+		},
+		{
+			"name": "Analyze Portal",
+			"source": "JKN01",
+			"page": 32,
+			"level": 3,
+			"school": "D",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "miles",
+					"amount": 1
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "a crystal lens and a small mirror"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 24
+					},
+					"concentration": true
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"You learn the sizes and locations of any portals within 1 mile of you.",
+				"If you are physically present at a portal, you can study it using an {@variantrule Action|XPHB}. For each round (or 6 seconds) you study a portal, you can attempt to discover one property of the portal with a DC 17 spellcasting ability check. If you fail, you can try again on the next round. You learn the following properties on a success, in this order: requirements to activate the portal special circumstances governing the portal's use whether the portal is one-way or two-way knowledge of the location to which the portal leads a glimpse of the area on the other side of the portal."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Bard",
+						"source": "XPHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "XPHB"
+					},
+					{
+						"name": "Druid",
+						"source": "XPHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "XPHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "XPHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Diviner",
+							"shortName": "Diviner",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					}
+				]
+			},
+			"feats": [
+				{
+					"name": "Boon of Siberys",
+					"source": "EFA"
+				}
+			],
+			"fluff": {
+				"entries": [
+					"Detect Manifest Zone",
+					"When you cast Analyze Portal while on the Prime Material plane of the Eberron multiverse, it takes on the additional properties of Manifest Zone detection:",
+					"You learn the sizes and locations of zones within range. If you are within 150 ft. of a zone, you can study it using an Action, as if it were a portal, learning the following properties on a success, in this order:",
+					"Location: If the location is already visible or known to you, you gain no new information on the first round.",
+					"Age: You gain a general sense of how long the zone has existed. If the zone is going to fade within the next 24 hours, you learn that, too.",
+					"Plane: You learn the associated plane, the zone’s borders and dimensions, and whether or not it is a portal."
+				]
+			}
+		},
+		{
+			"name": "Locate Portal",
+			"source": "JKN01",
+			"page": 31,
+			"level": 4,
+			"school": "D",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "special"
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "a conch shell"
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"You divine the location of the nearest portal on your current plane and world not already known to you."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Bard",
+						"source": "XPHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "XPHB"
+					},
+					{
+						"name": "Druid",
+						"source": "XPHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "XPHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "XPHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Diviner",
+							"shortName": "Diviner",
+							"source": "XPHB"
+						}
+					}
+				]
+			},
+			"feats": [
+				{
+					"name": "Boon of Siberys",
+					"source": "EFA"
+				}
+			]
+		},
+		{
+			"name": "Touchstone Discharge",
+			"source": "JKN06",
+			"page": 33,
+			"level": 5,
+			"school": "V",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 150
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"You expend one use of a higher-order ability from a touchstone to which you are attuned. You channel this planar energy into a ray of extraplanar energy, fired at a target you can see within range. On a successful attack roll, you deal {@damage 10d6} Lightning damage that ignores Resistances and Immunities.",
+				"If you cast this spell as a 7th-level spell, you can expend two uses of a higher-order ability instead of one and fire two extraplanar energy rays instead of one. If you cast this spell as a 9th-level spell, you can expend three uses of a higher-order ability instead of one and fire three extraplanar energy rays instead of one. If you choose one of these options, you can distribute the rays among multiple targets or fire them all at one target, so long as all the targets are visible to you and within range."
+			],
+			"damageInflict": [
+				"lightning"
+			],
+			"miscTags": [
+				"SGT"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "XPHB"
+					},
+					{
+						"name": "Druid",
+						"source": "XPHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Evoker",
+							"shortName": "Evoker",
+							"source": "XPHB"
+						}
+					}
+				]
+			},
+			"feats": [
+				{
+					"name": "Boon of Siberys",
+					"source": "EFA"
+				}
+			]
+		}
+	],
+	"feat": [
+		{
+			"name": "Brachenwald Grove - basic",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability Requirement",
+					"entries": [
+						"To attune to this touchstone you must acquire a piece of delerium, or an object containing delerium, native to the grove."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability",
+					"entries": [
+						"{@variantrule Hostile [Attitude]|XPHB|Hostile} creatures have {@variantrule Disadvantage|XPHB} on Bite attacks against you."
+					]
+				}
+			]
+		},
+		{
+			"name": "Brachenwald Grove - higher-order (mageborn)",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Either willingly allow a vampire of the grove to bite you or drink of the blood of a vampire of the grove you have slain."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Effect",
+					"entries": [
+						"Although you are not undead or fully vampiric, you are considered to be a kind of vampire by those who are knowledgeable in such matters. You gain the Bite attack of a Vampire Spawn, you can use it as a Bonus Action, and the target need not be Grappled, Incapacitated, or Restrained. You also gain the following traits and cannot gain other Higher-Order effects regardless of which vampire you are exposed to."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Spider Climb",
+					"entries": [
+						"You can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Forbiddance",
+					"entries": [
+						"You can't enter a residence without an invitation."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Harmed by Running Water",
+					"entries": [
+						"You take 20 {@item Acid|XPHB} damage if you end your turn in running water."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Stake to the Heart",
+					"entries": [
+						"If your heart is pierced by a wooden weapon capable of dealing Piercing damage while you are {@condition Incapacitated|XPHB} in your resting place, you are {@condition Paralyzed|XPHB} until the stake is removed."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Arcane Denial",
+					"entries": [
+						"When a creature you can see within 60 ft. casts a spell of 3rd-level or lower, you can use your {@variantrule Reaction|XPHB} to force the creature to succeed on a Constitution saving throw or the spell fails (but any resource expended to cast it is not wasted). You can use this ability 5 times."
+					]
+				}
+			]
+		},
+		{
+			"name": "Brachenwald Grove - higher-order (Sanguine Rite)",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Either willingly allow a Druid of the Sanguine Rite to bite you in the grove, or drink of the blood of a Druid of the Sanguine Rite you have slain in the grove."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Effect",
+					"entries": [
+						"Although you are not undead or fully vampiric, you are considered to be a kind of vampire by those who are knowledgeable in such matters. You gain the Bite attack of a Vampire Spawn, you can use it as a {@variantrule Bonus Action|XPHB}, and the target need not be {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Forbiddance",
+					"entries": [
+						"You can't enter a residence without an invitation."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Harmed by Running Water",
+					"entries": [
+						"You take 20 {@item Acid|XPHB} damage if you end your turn in running water."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Stake to the Heart",
+					"entries": [
+						"If your heart is pierced by a wooden weapon capable of dealing Piercing damage while you are {@condition Incapacitated|XPHB} in your resting place, you are {@condition Paralyzed|XPHB} until the stake is removed."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Plasma Absorption",
+					"entries": [
+						"Each time a creature takes damage from the Bleeding condition while within 30 feet of you, you regains {@variantrule Hit Points|XPHB} equal to the damage dealt."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Languages",
+					"entries": [
+						"You can read, write, and speak Druidic."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Draining Bite",
+					"entries": [
+						"As an {@variantrule Action|XPHB}, you force a willing creature, or an unwilling creature that has the {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB} condition, to make a Constitution saving throw. On a failure, the creature takes {@damage 3d6} Necrotic damage, plus an additional amount of Necrotic damage equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, and has the Weakened condition. The creature can attempt the saving throw again at the end of each of its turns, ending the condition on a success. You can use this ability 6 times."
+					]
+				}
+			]
+		},
+		{
+			"name": "Brachenwald Grove - higher-order (Crimson Knight)",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Either willingly allow a Crimson Knight to bite you in the grove, or drink of the blood of a Crimson Knight you have slain in the grove."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Effect",
+					"entries": [
+						"Although you are not undead or fully vampiric, you are considered to be a kind of vampire by those who are knowledgeable in such matters. You gain the Bite attack of a Vampire Spawn, you can use it as a {@variantrule Bonus Action|XPHB}, and the target need not be {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Forbiddance",
+					"entries": [
+						"You can't enter a residence without an invitation."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Harmed by Running Water",
+					"entries": [
+						"You take 20 {@item Acid|XPHB} damage if you end your turn in running water."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Stake to the Heart",
+					"entries": [
+						"If your heart is pierced by a wooden weapon capable of dealing Piercing damage while you are {@condition Incapacitated|XPHB} in your resting place, you are {@condition Paralyzed|XPHB} until the stake is removed."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Spider Climb",
+					"entries": [
+						"You can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Crackling Smite",
+					"entries": [
+						"When you successfully hit with a melee weapon attack, you can force the target to make a Strength saving throw or take {@damage 3d6} Thunder damage and have the Shocked condition until the end of its next turn. You can use this ability 3 times."
+					]
+				}
+			]
+		},
+		{
+			"name": "Brachenwald Grove - higher-order (Dark Confessor)",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Either willingly allow a Dark Confessor to bite you in the grove, or drink of the blood of a Dark Confessor you have slain in the grove."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Effect",
+					"entries": [
+						"Although you are not undead or fully vampiric, you are considered to be a kind of vampire by those who are knowledgeable in such matters. You gain the Bite attack of a Vampire Spawn, you can use it as a {@variantrule Bonus Action|XPHB}, and the target need not be {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Forbiddance",
+					"entries": [
+						"You can't enter a residence without an invitation."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Harmed by Running Water",
+					"entries": [
+						"You take 20 {@item Acid|XPHB} damage if you end your turn in running water."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Stake to the Heart",
+					"entries": [
+						"If your heart is pierced by a wooden weapon capable of dealing Piercing damage while you are {@condition Incapacitated|XPHB} in your resting place, you are {@condition Paralyzed|XPHB} until the stake is removed."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Darkvision",
+					"entries": [
+						"You gain {@spell Darkvision|XPHB} to a distance of 30 feet. If you already have {@spell Darkvision|XPHB}, it is extended by 15 feet."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Blood Rebuke",
+					"entries": [
+						"When a creature you can see within 60 ft. deals damage to you, you can use a {@variantrule Reaction|XPHB} to force it to succeed on a Constitution saving throw or take {@damage 4d8} Necrotic damage and receive the Bleeding condition ({@dice 4d4}). The creature takes half damage only on a success. You can use this ability 3 times."
+					]
+				}
+			]
+		},
+		{
+			"name": "Brachenwald Grove - higher-order (Grim Custodian)",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Either willingly allow a Grim Custodian to bite you in the grove, or drink of the blood of a Grim Custodian you have slain in the grove."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Effect",
+					"entries": [
+						"Although you are not undead or fully vampiric, you are considered to be a kind of vampire by those who are knowledgeable in such matters. You gain the Bite attack of a Vampire Spawn, you can use it as a {@variantrule Bonus Action|XPHB}, and the target need not be {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Forbiddance",
+					"entries": [
+						"You can't enter a residence without an invitation."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Harmed by Running Water",
+					"entries": [
+						"You take 20 {@item Acid|XPHB} damage if you end your turn in running water."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Stake to the Heart",
+					"entries": [
+						"If your heart is pierced by a wooden weapon capable of dealing Piercing damage while you are {@condition Incapacitated|XPHB} in your resting place, you are {@condition Paralyzed|XPHB} until the stake is removed."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Awareness",
+					"entries": [
+						"You gain a +1 bonus to {@variantrule Passive Perception|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Shadow Step",
+					"entries": [
+						"As a {@variantrule Bonus Action|XPHB}, you teleport to an unoccupied space you can see within 60 feet. You can use this ability 3 times."
+					]
+				}
+			]
+		},
+		{
+			"name": "Brachenwald Grove - higher-order (Hazeblood)",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Either willingly allow a Hazeblood Vampire to bite you in the grove, or drink of the blood of a Hazeblood Vampire you have slain in the grove."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Effect",
+					"entries": [
+						"Although you are not undead or fully vampiric, you are considered to be a kind of vampire by those who are knowledgeable in such matters. You gain the Bite attack of a Vampire Spawn, you can use it as a {@variantrule Bonus Action|XPHB}, and the target need not be {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Forbiddance",
+					"entries": [
+						"You can't enter a residence without an invitation."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Harmed by Running Water",
+					"entries": [
+						"You take 20 {@item Acid|XPHB} damage if you end your turn in running water."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Stake to the Heart",
+					"entries": [
+						"If your heart is pierced by a wooden weapon capable of dealing Piercing damage while you are {@condition Incapacitated|XPHB} in your resting place, you are {@condition Paralyzed|XPHB} until the stake is removed."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Hazeblood",
+					"entries": [
+						"Your Contamination level is never lower than 1. When you suffer a mutation, you choose the mutation."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Delerium Healing (1/Short rest)",
+					"entries": [
+						"You can use an {@variantrule Action|XPHB} to touch a delerium shard and regain {@dice 3d6} HP."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Contaminated Bite",
+					"entries": [
+						"As a {@variantrule Bonus Action|XPHB}, you force a willing creature, or a creature that is {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB}, to make a Constitution saving throw. On a failure, the creature takes {@damage 4d6} Necrotic damage, an additional amount of Necrotic damage equal to your Constitution modifier, and a level of Contamination. You can use this ability 3 times."
+					]
+				}
+			]
+		},
+		{
+			"name": "Brachenwald Grove - higher-order (Zealot)",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Either willingly allow a Zealot of Morrigan to bite you in the grove, or drink of the blood of a Zealot of Morrigan you have slain in the grove."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Effect",
+					"entries": [
+						"Although you are not undead or fully vampiric, you are considered to be a kind of vampire by those who are knowledgeable in such matters. You gain the Bite attack of a Vampire Spawn, you can use it as a {@variantrule Bonus Action|XPHB}, and the target need not be {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Forbiddance",
+					"entries": [
+						"You can't enter a residence without an invitation."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Harmed by Running Water",
+					"entries": [
+						"You take 20 {@item Acid|XPHB} damage if you end your turn in running water."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Stake to the Heart",
+					"entries": [
+						"If your heart is pierced by a wooden weapon capable of dealing Piercing damage while you are {@condition Incapacitated|XPHB} in your resting place, you are {@condition Paralyzed|XPHB} until the stake is removed."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Blood Frenzy",
+					"entries": [
+						"You have {@variantrule Advantage|XPHB} on melee attack rolls against a creature with the {@status Bloodied|XPHB} condition."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Morrigan's Fury",
+					"entries": [
+						"You howl at the moon, gaining {@variantrule Resistance|XPHB} to all damage except Acid and Radiant damage for 1 minute or until you have the {@condition Incapacitated|XPHB} condition. As part of this {@variantrule Bonus Action|XPHB}, you move up to half your {@variantrule Speed|XPHB} toward a {@variantrule Hostile [Attitude]|XPHB|Hostile} creature without provoking {@action Opportunity Attack|XPHB} action. You can use this ability 1 time."
+					]
+				}
+			]
+		},
+		{
+			"name": "Brachenwald Grove - higher-order (von Drakken)",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Either willingly allow Vladimir von Drakken to bite you in the grove, or drink of the blood of Vladimir von Drakken after you have slain him in the grove."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Effect",
+					"entries": [
+						"Although you are not undead or fully vampiric, you are considered to be a kind of vampire by those who are knowledgeable in such matters. You gain the Bite attack of a Vampire Spawn, you can use it as a {@variantrule Bonus Action|XPHB}, and the target need not be {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Forbiddance",
+					"entries": [
+						"You can't enter a residence without an invitation."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Harmed by Running Water",
+					"entries": [
+						"You take 20 {@item Acid|XPHB} damage if you end your turn in running water."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Stake to the Heart",
+					"entries": [
+						"If your heart is pierced by a wooden weapon capable of dealing Piercing damage while you are {@condition Incapacitated|XPHB} in your resting place, you are {@condition Paralyzed|XPHB} until the stake is removed."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Bite (1/Round)",
+					"entries": [
+						"You can use an {@variantrule Action|XPHB} to force a willing creature or a creature that has the {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB} condition to make a Constitution saving throw or take {@damage 10d6} Necrotic damage, an additional amount of Necrotic damage equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, and a penalty to HP maximum equal to the Necrotic damage taken. You regain HP equal to the same amount. A humanoid killed by this effect and then buried in the ground rises the following night as a Vampire Spawn under your control. You can use this ability 5 times."
+					]
+				}
+			]
+		},
+		{
+			"name": "Brachenwald Grove - higher-order (secret)",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Effect",
+					"entries": [
+						"If a creature charges the Brachenwald Grove higher-order ability by being exposed to each type of vampire at least once, it gains the following benefits (even if it is mageborn)."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Ascendant",
+					"entries": [
+						"You have become an Ascended Vampire. You are now fully vampiric, but not undead. You lose your vampire weakness traits, you gain a {@spell Fly|XPHB} speed and a Climb speed both equal to your {@variantrule Speed|XPHB}, and you gain the following:"
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Aerial Maneuver",
+					"entries": [
+						"As an action, you move up to your {@spell Fly|XPHB} speed without provoking an {@action Opportunity Attack|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Bite (1/Round)",
+					"entries": [
+						"This ability replaces your existing Bite ability. You can use an {@variantrule Action|XPHB} to force a willing creature or a creature that has the {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB} condition to make a Constitution saving throw or take {@damage 20d6} Necrotic damage, an additional amount of Necrotic damage equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, and a penalty to HP maximum equal to the Necrotic damage taken. You regain HP equal to the same amount. A humanoid killed by this effect and then buried in the ground rises the following night as a Vampire Spawn under your control. You can use this ability 5 times."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Blood Rage (1/Day)",
+					"entries": [
+						"When you become {@status Bloodied|XPHB}, you can use a {@variantrule Reaction|XPHB} to remove all conditions and effects of your choice from yourself."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Spider Climb",
+					"entries": [
+						"You can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Shadow Step (1/Day)",
+					"entries": [
+						"As a {@variantrule Bonus Action|XPHB}, you teleport to an unoccupied space you can see within 60 feet. You can use this ability 3 times."
+					]
+				}
+			]
+		},
+		{
+			"name": "Catacombs of the Sacred Flame - basic",
+			"source": "JKN-02",
+			"page": 396,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability Requirement",
+					"entries": [
+						"To attune to this touchstone you must acquire an object native to the cathedral or the catacombs."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability",
+					"entries": [
+						"If you are not a Paladin, you gain the Paladin's Lay on Hands ability, with a pool of 20 HP. If you are a Paladin, you gain a +20 bonus to your Lay on Hands pool."
+					]
+				}
+			]
+		},
+		{
+			"name": "Catacombs of the Sacred Flame - higher-order",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Reconsecrate the cathedral. If already reconsecrated, meditate in the catacombs for 24 hours."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Ability",
+					"entries": [
+						"Once per day, as an {@variantrule Action|XPHB}, cast {@spell Summon Delerium Elemental|guidedrakkenheim} without using a spell slot or components or gaining a Contamination level, but only to summon an Entropic Flame. 3 uses before recharge required."
+					]
+				}
+			]
+		},
+		{
+			"name": "Drakkenheim Cistern - basic",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability Requirement",
+					"entries": [
+						"To attune to this touchstone you must acquire a container of at least eight ounces of contaminated water from Drakkenheim. Once per day, you can take a sip from the container; treat this sip as if you had ingested Aqua Delerium."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability",
+					"entries": [
+						"When you trigger an arcane anomaly as a result of Aqua Delerium, you choose the anomaly."
+					]
+				}
+			]
+		},
+		{
+			"name": "Drakkenheim Cistern - higher-order",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Drink a full eight-ounce glass of contaminated water from the Cistern, in the Cistern. Doing so triggers eight Contamination saving throws as per the Contaminated Water rules, but with the DC increasing by 1 each time."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Ability",
+					"entries": [
+						"Once per day, as an {@variantrule Action|XPHB}, cast {@spell Summon Delerium Elemental|guidedrakkenheim} without using a spell slot or components or gaining a Contamination level, but only to summon an Animated Delerium Sludge. 3 uses before recharge required."
+					]
+				}
+			]
+		},
+		{
+			"name": "Cosmological Clocktower - basic",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability Requirement",
+					"entries": [
+						"To attune to this touchstone you must acquire an object native to Drakkenheim."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability",
+					"entries": [
+						"You make {@dice d20} rolls related to mechanics or clockwork of any kind with {@variantrule Advantage|XPHB}. You gain {@variantrule Proficiency|XPHB} with a toolset of your choice. You have a +1 bonus to {@variantrule Initiative|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Cosmological Clocktower - higher-order",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Attempt to restart the clock. Whether it succeeds or fails, the recharge requirement is satisfied."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Ability",
+					"entries": [
+						"Once per day, as an {@variantrule Action|XPHB}, cast {@spell Siphon Time|guidedrakkenheim} without using a spell slot or components and without gaining a Contamination level. 3 uses before recharge required."
+					]
+				}
+			]
+		},
+		{
+			"name": "Glitter Peak - basic",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability Requirement",
+					"entries": [
+						"To attune to this touchstone you must acquire a Delerium Geode from within Glitter Peak."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability",
+					"entries": [
+						"You have {@variantrule Advantage|XPHB} on saving throws against becoming {@condition Prone|XPHB}. If you are {@condition Prone|XPHB}, you can rise as a {@variantrule Bonus Action|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Glitter Peak - higher-order",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"???"
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Ability",
+					"entries": [
+						"Once per day, as an {@variantrule Action|XPHB}, cast {@spell Summon Delerium Elemental|guidedrakkenheim} without using a spell slot or components and without gaining a Contamination level, but only to summon a Walking Delerium Geode. 3 uses before recharge required."
+					]
+				}
+			]
+		},
+		{
+			"name": "Touchstones",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Feat",
+					"entries": [
+						"You gain the following benefits.",
+						"Your time traveling the multiverse has allowed you to forge links with planar touchstones, extraplanar locations suffused with the power of all existence. Once you are linked to one (or more) of these natural hubs of planar activity, you can tap their power for personal use, gaining abilities that reflect the nature of the specific locations. But gaining power from the planes is not without risk, and those wishing to exploit their planar connections to the utmost must brave the dangers of the touchstones with which they are linked.",
+						"If you have an object native to a given touchstone, you can spend one full day meditating on the object, the touchstone, and the plane. After your next {@variantrule Long Rest|XPHB}, your link to that touchstone is established and you have that touchstone's basic ability. You need not have personally visited the touchstone, but you must have discovered its existence, know which plane and world it is on, and know where, generally, it is located in that plane.",
+						"When you personally visit a touchstone and fulfill that touchstone's recharge requirement, you also gain its higher-order ability.",
+						"You have the ability to cast {@spell Portal Sensor|JKN01}, a 2nd-level spell, at normal use of spell slots.",
+						"You have the ability to cast {@spell Touchstone Divination|JKN01}, a 3rd-level spell, at normal use of spell slots. You can use it to locate touchstones on various planes of existence.",
+						"You have the ability to cast {@spell Analyze Portal|JKN01}, a 3rd-level spell, at normal use of spell slots.",
+						"You have the ability to cast {@spell Locate Portal|JKN01}, a 4th-level spell, at normal use of spell slots.",
+						"You have the ability to cast {@spell Touchstone Discharge|JKN06}, a 5th-level spell, at normal use of spell slots."
+					]
+				}
+			]
+		},
+		{
+			"name": "Inscrutable Tower - basic",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability Requirement",
+					"entries": [
+						"To attune to this touchstone you must acquire a piece of delerium, or an object containing delerium, native to the tower."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability",
+					"entries": [
+						"When you cast a spell requiring delerium to cast, the amount of delerium required is halved. When you cast a spell that requires you to take a level of Contamination, you can attempt a saving throw with your spellcasting ability against your own spell save DC. On a success, you do not take a level of Contamination."
+					]
+				}
+			]
+		},
+		{
+			"name": "Inscrutable Tower - higher-order",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Meditate in the library for 24 hours."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Ability",
+					"entries": [
+						"Once per day, cast {@spell Summon Delerium Elemental|guidedrakkenheim} without using a spell slot or components or gaining a Contamination level, but only to summon a Living Deep Haze. 3 uses before recharge required."
+					]
+				}
+			]
+		},
+		{
+			"name": "Queen's Park - basic",
+			"source": "JKN-02",
+			"page": 398,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability Requirement",
+					"entries": [
+						"To attune to this touchstone you must acquire an eldritch lily, find a way to magically preserve it, and keep the resulting object with you."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Basic Ability",
+					"entries": [
+						"You make saving throws against becoming Contaminated, Diseased, or {@condition Poisoned|XPHB} with {@variantrule Advantage|XPHB}. If you would become subject to one of those conditions without a saving throw, you can choose to make a Constitution saving throw to prevent this (without {@variantrule Advantage|XPHB})."
+					]
+				}
+			]
+		},
+		{
+			"name": "Queen's Park - higher-order",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Touchstone Feat",
+					"entries": [
+						"You gain the following benefits."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Recharge Requirement",
+					"entries": [
+						"Meditate for 24 hours in the park."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Higher-Order Ability",
+					"entries": [
+						"Expend a use of this ability to remove a level of Contamination, a disease, or the {@condition Poisoned|XPHB} condition from yourself or another creature. 10 uses before recharge required."
+					]
+				}
+			]
+		},
+		{
+			"name": "Amethyst Academy - Learned Hand",
+			"source": "JKN-02",
+			"page": 395,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Affiliation Feat",
+					"entries": [
+						"You gain the following benefits.",
+						"Once per day, you can cast {@spell Summon Delerium Elemental|guidedrakkenheim} without using a spell slot or components and without gaining a Contamination level."
+					]
+				}
+			]
+		},
+		{
+			"name": "Hooded Lanterns - Scout Company",
+			"source": "JKN-02",
+			"page": 407,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Affiliation Feat",
+					"entries": [
+						"You gain the following benefits.",
+						"You gain access to the Lanterns' extensive intelligence reports and maps of the city, giving you knowledge of the movements of known monster groups and other factions."
+					]
+				}
+			]
+		},
+		{
+			"name": "Queen's Men - Smuggler",
+			"source": "JKN-02",
+			"page": 407,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Affiliation Feat",
+					"entries": [
+						"You gain the following benefits.",
+						"You gain access to the syndicate's maps of smugglers' passages and sewers, allowing you to move through these areas at twice the normal speed, making random encounter checks in these areas with {@variantrule Advantage|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Mercy of Miklas",
+			"source": "JKN-02",
+			"page": 407,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat",
+					"entries": [
+						"You gain the following benefits.",
+						"Miklas smiles upon you for redeeming Zeragonia rather than killing her. The statue granted you a single use of the {@spell Wish|XPHB} spell, to be used at a time of your choosing."
+					]
+				}
+			]
+		},
+		{
+			"name": "Ebon Syndicate - Contractor",
+			"source": "JKN-02",
+			"page": 407,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat",
+					"entries": [
+						"You gain the following benefits.",
+						"You gain access to the Syndicate's maps of smugglers' routes, sewer systems, and secret passages all across the continent, allowing you to move through these areas at twice the normal speed, making random encounter checks in these areas with {@variantrule Advantage|XPHB}."
+					]
+				}
+			]
+		}
+	]
+}

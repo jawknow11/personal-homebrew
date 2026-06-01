@@ -1,0 +1,7188 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "GHTAEBD",
+				"abbreviation": "GHTAEBD",
+				"full": "Grim Hollow Transformed - Adventures in Etharis - Bubbling Duchess",
+				"version": "1",
+				"authors": [
+					"Ghostfire Gaming"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"item": [
+		{
+			"name": "Weapon of the Heart's Desire",
+			"type": "GV|XPHB",
+			"requires": [
+				{
+					"type": "M"
+				},
+				{
+					"type": "M|XPHB"
+				}
+			],
+			"inherits": {
+				"nameSuffix": " of the Heart's Desire",
+				"source": "GHTAEBD",
+				"page": 7,
+				"rarity": "uncommon",
+				"entries": [
+					"Fiends often bestow these elegant weapons on those who  serve them. While they vary in appearance, they possess  décor, materials, and designs relating to the daemon that  created it. For example, a mace given to a follower of Tor mach may be forged of dark iron that is constantly stained  with blood, while a rapier created by Beleth may have a bell  that hangs from its pommel or sharp barbs along the guard. While you are Attuned to this weapon, you have Advan tage on Wisdom (Insight) and Charisma (Deception) checks."
+				],
+				"classFeatures": [
+					"replicate magic item|artificer|efa|2|efa"
+				]
+			},
+			"source": "GHTAEBD",
+			"page": 7,
+			"rarity": "uncommon",
+			"classFeatures": [
+				"replicate magic item|artificer|efa|2|efa"
+			],
+			"entries": [
+				"Fiends often bestow these elegant weapons on those who  serve them. While they vary in appearance, they possess  décor, materials, and designs relating to the daemon that  created it. For example, a mace given to a follower of Tor mach may be forged of dark iron that is constantly stained  with blood, while a rapier created by Beleth may have a bell  that hangs from its pommel or sharp barbs along the guard. While you are Attuned to this weapon, you have Advan tage on Wisdom (Insight) and Charisma (Deception) checks."
+			],
+			"variants": [
+				{
+					"base": {
+						"name": "+1 Acid Fighting Chain",
+						"source": "GHMG",
+						"page": 77,
+						"rarity": "unknown (magic)",
+						"dmg2": "1d6",
+						"bonusWeapon": "+1",
+						"entries": [
+							"{@note This item has been created from Salvage text in the book; it may not be exactly as the author envisioned, some information is assumed.}",
+							"Instead, the chains can be used to make a magic chain weapon {@homebrew |(see Grim Hollow Player's Guide)}. Such a weapon offers a +1 bonus to attack rolls and damage rolls, and when the wielder hits with an attack using such a weapon, it deals {@damage 1d6} extra acid damage. Each of these rare items requires 10 days and additional materials worth 1,000 gp to make."
+						],
+						"type": "M",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DIS",
+							"ADV_DBL",
+							"ADV_ENT",
+							"F",
+							"ADV_MON",
+							"R",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true
+					},
+					"specificVariant": {
+						"name": "+1 Acid Fighting Chain of the Heart's Desire",
+						"source": "GHTAEBD",
+						"rarity": "uncommon",
+						"dmg2": "1d6",
+						"entries": [
+							"{@note This item has been created from Salvage text in the book; it may not be exactly as the author envisioned, some information is assumed.}",
+							"Instead, the chains can be used to make a magic chain weapon {@homebrew |(see Grim Hollow Player's Guide)}. Such a weapon offers a +1 bonus to attack rolls and damage rolls, and when the wielder hits with an attack using such a weapon, it deals {@damage 1d6} extra acid damage. Each of these rare items requires 10 days and additional materials worth 1,000 gp to make."
+						],
+						"type": "M",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DIS",
+							"ADV_DBL",
+							"ADV_ENT",
+							"F",
+							"ADV_MON",
+							"R",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"baseItem": "+1 acid fighting chain|ghmg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Axe",
+						"source": "TLotRR",
+						"page": 73,
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50,
+						"currencyConversion": "M-E",
+						"weaponCategory": "simple",
+						"property": [
+							"V"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"dmg2": "1d8",
+						"axe": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Axe of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"currencyConversion": "M-E",
+						"weaponCategory": "simple",
+						"property": [
+							"V"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"dmg2": "1d8",
+						"axe": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "axe|tlotrr",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Battle Axe",
+						"source": "TLotRR",
+						"page": 73,
+						"type": "M",
+						"rarity": "none",
+						"weight": 4,
+						"value": 100,
+						"currencyConversion": "M-E",
+						"weaponCategory": "martial",
+						"property": [
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"axe": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Battle Axe of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 4,
+						"currencyConversion": "M-E",
+						"weaponCategory": "martial",
+						"property": [
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"axe": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "battle axe|tlotrr",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Battleaxe",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 4,
+						"value": 1000,
+						"weaponCategory": "martial",
+						"property": [
+							"V|XPHB"
+						],
+						"mastery": [
+							"Topple|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"axe": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Battleaxe of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 4,
+						"weaponCategory": "martial",
+						"property": [
+							"V|XPHB"
+						],
+						"mastery": [
+							"Topple|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"axe": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "battleaxe|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Bellow Flute",
+						"source": "ObojimaTallGrass",
+						"page": 159,
+						"type": "M",
+						"rarity": "none",
+						"weight": 1,
+						"value": 100,
+						"weaponCategory": "martial",
+						"property": [
+							"F"
+						],
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [
+							"The traditional Obojiman instrument has gotten a second life as a swift club-like weapon commonly used by traveling performers. It is crafted from a special coral found all across the shallows, which naturally forms with dozens of tiny holes that run throughout the body of the instrumental weapon. When swung it emits a beautiful harmonic sound."
+						]
+					},
+					"specificVariant": {
+						"name": "Bellow Flute of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "martial",
+						"property": [
+							"F"
+						],
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [
+							"The traditional Obojiman instrument has gotten a second life as a swift club-like weapon commonly used by traveling performers. It is crafted from a special coral found all across the shallows, which naturally forms with dozens of tiny holes that run throughout the body of the instrumental weapon. When swung it emits a beautiful harmonic sound."
+						],
+						"baseItem": "bellow flute|obojimatallgrass",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Boarding Axe",
+						"source": "HumblewoodTales",
+						"page": 144,
+						"edition": "classic",
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 800,
+						"weaponCategory": "martial",
+						"property": [
+							"S"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d8",
+						"axe": true,
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"This one-handed axe has a pick on the opposite end of the blade. You can choose to deal either slashing damage or piercing damage, depending on which end you use to attack. If you are proficient with axes, you can add your proficiency bonus on any checks made to climb a vertical surface when wielding it."
+								]
+							}
+						]
+					},
+					"specificVariant": {
+						"name": "Boarding Axe of the Heart's Desire",
+						"source": "DMG",
+						"edition": "classic",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "martial",
+						"property": [
+							"S"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d8",
+						"axe": true,
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"This one-handed axe has a pick on the opposite end of the blade. You can choose to deal either slashing damage or piercing damage, depending on which end you use to attack. If you are proficient with axes, you can add your proficiency bonus on any checks made to climb a vertical surface when wielding it."
+								]
+							}
+						],
+						"baseItem": "boarding axe|humblewoodtales",
+						"tier": "major",
+						"bonusWeapon": "+1",
+						"lootTables": [
+							"Magic Item Table F"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "DMG"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Claw",
+						"source": "HelianasGuidetoMonsterHunting",
+						"page": 122,
+						"edition": "classic",
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 0,
+						"weaponCategory": "simple",
+						"property": [
+							"ATT|HelianasGuidetoMonsterHunting",
+							"L"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"entries": [
+							"A claw is a simple, bladed melee weapon worn as a glove"
+						]
+					},
+					"specificVariant": {
+						"name": "Claw of the Heart's Desire",
+						"source": "GHTAEBD",
+						"weight": 3,
+						"weaponCategory": "simple",
+						"property": [
+							"ATT|HelianasGuidetoMonsterHunting",
+							"L"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"entries": [
+							"A claw is a simple, bladed melee weapon worn as a glove"
+						],
+						"baseItem": "claw|helianasguidetomonsterhunting",
+						"page": 133,
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Twinblades",
+						"source": "HelianasGuidetoMonsterHunting",
+						"page": 123,
+						"edition": "classic",
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 7500,
+						"weaponCategory": "martial",
+						"property": [
+							"F",
+							"2H",
+							"Whirl|HelianasGuidetoMonsterHunting"
+						],
+						"dmg1": "2d4",
+						"dmgType": "S",
+						"entries": [
+							"Twinblades are martial melee weapons; double-bladed polearms that rely on the user's dexterity to keep them in constant motion."
+						]
+					},
+					"specificVariant": {
+						"name": "Twinblades of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "classic",
+						"type": "M",
+						"rarity": "unknown (magic)",
+						"weight": 3,
+						"weaponCategory": "martial",
+						"property": [
+							"F",
+							"2H",
+							"Whirl|HelianasGuidetoMonsterHunting"
+						],
+						"dmg1": "2d4",
+						"dmgType": "S",
+						"entries": [
+							"Twinblades are martial melee weapons; double-bladed polearms that rely on the user's dexterity to keep them in constant motion."
+						],
+						"baseItem": "twinblades|helianasguidetomonsterhunting",
+						"page": 134,
+						"bonusWeapon": "+1",
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Wooden Staff",
+						"group": [
+							"Druidic Focus"
+						],
+						"source": "XPHB",
+						"page": 225,
+						"srd52": true,
+						"edition": "one",
+						"type": "SCF|XPHB",
+						"scfType": "druid",
+						"rarity": "none",
+						"weight": 4,
+						"value": 500,
+						"weaponCategory": "simple",
+						"property": [
+							"V"
+						],
+						"mastery": [
+							"Topple|XPHB"
+						],
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"dmg2": "1d8",
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Wooden Staff of the Heart's Desire",
+						"group": [
+							"Druidic Focus"
+						],
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "SCF|XPHB",
+						"scfType": "druid",
+						"rarity": "uncommon",
+						"weight": 4,
+						"weaponCategory": "simple",
+						"property": [
+							"V"
+						],
+						"mastery": [
+							"Topple|XPHB"
+						],
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"dmg2": "1d8",
+						"entries": [],
+						"baseItem": "wooden staff|xphb",
+						"page": 383,
+						"hasFluffImages": true,
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Bloodwood Spear",
+						"source": "GHMG",
+						"page": 38,
+						"edition": "classic",
+						"type": "M",
+						"rarity": "none",
+						"weight": 18,
+						"value": 500,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"R",
+							"2H"
+						],
+						"dmg1": "1d10",
+						"dmgType": "P",
+						"spear": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"The massive bloodwood spears used by these giants are too large to be effectively wielded by Medium or smaller creatures.",
+									"However, individuals proficient in {@item carpenter's tools|PHB} who succeed on a {@dc 12} Dexterity ({@skill Nature}) check can reduce the size of the giant's spear to the equivalent of a {@item pike|PHB} ({@damage 1d10} piercing damage) and which inflicts the {@condition bleeding|GH} condition if targets fail a {@dc 12} Constitution saving throw {@homebrew |(see Grim Hollow Campaign Guide)}."
+								]
+							}
+						]
+					},
+					"specificVariant": {
+						"name": "Bloodwood Spear of the Heart's Desire",
+						"source": "GHMG",
+						"edition": "classic",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 18,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"R",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"spear": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"The massive bloodwood spears used by these giants are too large to be effectively wielded by Medium or smaller creatures.",
+									"However, individuals proficient in {@item carpenter's tools|PHB} who succeed on a {@dc 12} Dexterity ({@skill Nature}) check can reduce the size of the giant's spear to the equivalent of a {@item pike|PHB} ({@damage 1d10} piercing damage) and which inflicts the {@condition bleeding|GH} condition if targets fail a {@dc 12} Constitution saving throw {@homebrew |(see Grim Hollow Campaign Guide)}."
+								]
+							}
+						],
+						"baseItem": "bloodwood spear|ghmg",
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "DMG"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Boat Oar",
+						"source": "ObojimaTallGrass",
+						"page": 158,
+						"type": "M",
+						"rarity": "none",
+						"weight": 8,
+						"value": 80,
+						"weaponCategory": "simple",
+						"property": [
+							"2H"
+						],
+						"dmg1": "1d10",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Boat Oar of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 8,
+						"weaponCategory": "simple",
+						"property": [
+							"2H"
+						],
+						"dmg1": "1d10",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "boat oar|obojimatallgrass",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Brass Knuckles",
+						"source": "Pugilist2024",
+						"page": 0,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 1,
+						"value": 100,
+						"weaponCategory": "simple",
+						"property": [
+							"L|XPHB"
+						],
+						"mastery": [
+							"Push|XPHB"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Brass Knuckles of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "simple",
+						"property": [
+							"L|XPHB"
+						],
+						"mastery": [
+							"Push|XPHB"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "brass knuckles|pugilist2024",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Butterfly Staff",
+						"source": "ObojimaTallGrass",
+						"page": 158,
+						"type": "M",
+						"rarity": "none",
+						"weight": 1,
+						"value": 4,
+						"weaponCategory": "simple",
+						"property": [
+							"F",
+							"V",
+							"S"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"dmg2": "1d6",
+						"weapon": true,
+						"entries": [
+							"Although it can be used as a weapon, the butterfly staff is more commonly used as a tool to catch small spirits and critters. Its tall haft is capped with a well-woven net, which is often made from sheep dragon wool.",
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"When you make a grapple check while holding the butterfly staff, you can use the staff to target a Small or smaller creature that is up to 10 feet away from you. When you do so, you use your attack modifier for the weapon in place of your Strength ({@skill Athletics}) check. While grappling a creature in this way, you can't make another attack with the butterfly staff."
+								]
+							}
+						]
+					},
+					"specificVariant": {
+						"name": "Butterfly Staff of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "simple",
+						"property": [
+							"F",
+							"V",
+							"S"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"dmg2": "1d6",
+						"weapon": true,
+						"entries": [
+							"Although it can be used as a weapon, the butterfly staff is more commonly used as a tool to catch small spirits and critters. Its tall haft is capped with a well-woven net, which is often made from sheep dragon wool.",
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"When you make a grapple check while holding the butterfly staff, you can use the staff to target a Small or smaller creature that is up to 10 feet away from you. When you do so, you use your attack modifier for the weapon in place of your Strength ({@skill Athletics}) check. While grappling a creature in this way, you can't make another attack with the butterfly staff."
+								]
+							}
+						],
+						"baseItem": "butterfly staff|obojimatallgrass",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Candlemaker's Club",
+						"source": "ObojimaTallGrass",
+						"page": 159,
+						"type": "M",
+						"rarity": "none",
+						"weight": 10,
+						"value": 70,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"2H",
+							"S"
+						],
+						"dmg1": "2d6",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [
+							"These heavy honey dipper shaped clubs are traditionally used for mixing the giant vats of wax used by the Courier Brigade to seal packages and craft candles. They're now used by postal knights and adventurers as a useful defensive and offensive tool.",
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"While wielding a candlemaker's club, you can use a bonus action to extinguish a flame within 5 feet of you."
+								]
+							}
+						]
+					},
+					"specificVariant": {
+						"name": "Candlemaker's Club of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 10,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"2H",
+							"S"
+						],
+						"dmg1": "2d6",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [
+							"These heavy honey dipper shaped clubs are traditionally used for mixing the giant vats of wax used by the Courier Brigade to seal packages and craft candles. They're now used by postal knights and adventurers as a useful defensive and offensive tool.",
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"While wielding a candlemaker's club, you can use a bonus action to extinguish a flame within 5 feet of you."
+								]
+							}
+						],
+						"baseItem": "candlemaker's club|obojimatallgrass",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Catchpole",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Catchpole|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 5,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_ENT",
+							"ADV_HFT",
+							"R",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Catchpole of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 5,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_ENT",
+							"ADV_HFT",
+							"R",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "catchpole|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Catchpole",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 5,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"Haft|GrimHollowPG24",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Entangling|GrimHollowPG24"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Catchpole of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 5,
+						"weaponCategory": "advanced",
+						"property": [
+							"Haft|GrimHollowPG24",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Entangling|GrimHollowPG24"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "catchpole|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Cavalry Flail",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Cavalry Flail|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_M",
+							"ADV_SW",
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"dmg2": "1d10",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Cavalry Flail of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_M",
+							"ADV_SW",
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"dmg2": "1d10",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "cavalry flail|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Cavalry Flail",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"Mom|GrimHollowPG24"
+						],
+						"mastery": [
+							"Swift|GrimHollowPG24"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 1d12}"
+						},
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Cavalry Flail of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"Mom|GrimHollowPG24"
+						],
+						"mastery": [
+							"Swift|GrimHollowPG24"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 1d12}"
+						},
+						"entries": [],
+						"baseItem": "cavalry flail|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Cavalry Hammer",
+						"source": "GHPG",
+						"page": 14,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Cavalry Hammer|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"V",
+							"ADV_M",
+							"ADV_AP"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"dmg2": "1d10",
+						"hammer": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Cavalry Hammer of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"V",
+							"ADV_M",
+							"ADV_AP"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"dmg2": "1d10",
+						"hammer": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "cavalry hammer|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Cavalry Hammer",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"AP|GrimHollowPG24",
+							"Mom|GrimHollowPG24"
+						],
+						"mastery": [
+							"Slow|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 1d12}"
+						},
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Cavalry Hammer of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"AP|GrimHollowPG24",
+							"Mom|GrimHollowPG24"
+						],
+						"mastery": [
+							"Slow|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 1d12}"
+						},
+						"entries": [],
+						"baseItem": "cavalry hammer|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Cavalry Pick",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Cavalry Pick|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_AP",
+							"ADV_M",
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"dmg2": "1d10",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Cavalry Pick of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_AP",
+							"ADV_M",
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"dmg2": "1d10",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "cavalry pick|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Cavalry Pick",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"AP|GrimHollowPG24",
+							"Mom|GrimHollowPG24"
+						],
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 1d12}"
+						},
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Cavalry Pick of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"AP|GrimHollowPG24",
+							"Mom|GrimHollowPG24"
+						],
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 1d12}"
+						},
+						"entries": [],
+						"baseItem": "cavalry pick|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Claymore",
+						"source": "GHPG",
+						"page": 14,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Claymore|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 7,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_B",
+							"H",
+							"2H"
+						],
+						"dmg1": "2d6",
+						"dmgType": "S",
+						"sword": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Claymore of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 7,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_B",
+							"H",
+							"2H"
+						],
+						"dmg1": "2d6",
+						"dmgType": "S",
+						"sword": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "claymore|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Claymore",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 7,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"H|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Brutal|GrimHollowPG24"
+						],
+						"dmg1": "2d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Claymore of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 7,
+						"weaponCategory": "advanced",
+						"property": [
+							"H|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Brutal|GrimHollowPG24"
+						],
+						"dmg1": "2d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "claymore|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Cleaver",
+						"source": "SGttEH",
+						"page": 214,
+						"type": "M",
+						"rarity": "none",
+						"weight": 4,
+						"value": 30,
+						"weaponCategory": "martial",
+						"property": [
+							"V",
+							"H"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d12",
+						"dagger": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Cleaver of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 4,
+						"weaponCategory": "martial",
+						"property": [
+							"V",
+							"H"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d12",
+						"dagger": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "cleaver|sgtteh",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Club",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 2,
+						"value": 10,
+						"weaponCategory": "simple",
+						"property": [
+							"L|XPHB"
+						],
+						"mastery": [
+							"Slow|XPHB"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"club": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Club of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "simple",
+						"property": [
+							"L|XPHB"
+						],
+						"mastery": [
+							"Slow|XPHB"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"club": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "club|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Dagger",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"referenceSources": [
+							"DrDe-TFV",
+							"DrDe-TWoO"
+						],
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 1,
+						"value": 200,
+						"weaponCategory": "simple",
+						"property": [
+							"F|XPHB",
+							"L|XPHB",
+							"T|XPHB"
+						],
+						"mastery": [
+							"Nick|XPHB"
+						],
+						"range": "20/60",
+						"dmg1": "1d4",
+						"dmgType": "P",
+						"dagger": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Dagger of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "simple",
+						"property": [
+							"F|XPHB",
+							"L|XPHB",
+							"T|XPHB"
+						],
+						"mastery": [
+							"Nick|XPHB"
+						],
+						"range": "20/60",
+						"dmg1": "1d4",
+						"dmgType": "P",
+						"dagger": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "dagger|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Dandelion Spear",
+						"source": "ObojimaTallGrass",
+						"page": 159,
+						"type": "M",
+						"rarity": "none",
+						"weight": 6,
+						"value": 500,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"R",
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"dmg2": "1d10",
+						"weapon": true,
+						"entries": [
+							"This strange and intimidating weapon was made for fishing in the reefs and crags of the Shallows. Its long haft is tipped with a spherical array of thin sharp barbs, which gave the spear its title, as its silhouette is reminiscent of a blooming dandelion."
+						]
+					},
+					"specificVariant": {
+						"name": "Dandelion Spear of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 6,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"R",
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"dmg2": "1d10",
+						"weapon": true,
+						"entries": [
+							"This strange and intimidating weapon was made for fishing in the reefs and crags of the Shallows. Its long haft is tipped with a spherical array of thin sharp barbs, which gave the spear its title, as its silhouette is reminiscent of a blooming dandelion."
+						],
+						"baseItem": "dandelion spear|obojimatallgrass",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Dire Flail",
+						"source": "KCAA",
+						"page": 132,
+						"type": "M",
+						"rarity": "none",
+						"weight": 16,
+						"value": 9500,
+						"weaponCategory": "martial",
+						"property": [
+							"Double",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Dire Flail of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 16,
+						"weaponCategory": "martial",
+						"property": [
+							"Double",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "dire flail|kcaa",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Dorata",
+						"source": "ArcanumWorldsOdysseyoftheDragonlords",
+						"page": 334,
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 100,
+						"weaponCategory": "simple",
+						"property": [
+							"T",
+							"V"
+						],
+						"range": "20/60",
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"dmg2": "1d8",
+						"spear": true,
+						"weapon": true,
+						"entries": [
+							"Dorata are spears (singular dory) carved from the wood of the ash tree. Warriors typically carry two dorata, in the event that one is thrown or destroyed."
+						]
+					},
+					"specificVariant": {
+						"name": "Dorata of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "simple",
+						"property": [
+							"T",
+							"V"
+						],
+						"range": "20/60",
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"dmg2": "1d8",
+						"spear": true,
+						"weapon": true,
+						"entries": [
+							"Dorata are spears (singular dory) carved from the wood of the ash tree. Warriors typically carry two dorata, in the event that one is thrown or destroyed."
+						],
+						"baseItem": "dorata|arcanumworldsodysseyofthedragonlords",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Double Blade",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Double Blade|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 5,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DBL",
+							"ADV_MON",
+							"ADV_SET",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"sword": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Double Blade of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 5,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DBL",
+							"ADV_MON",
+							"ADV_SET",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"sword": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "double blade|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Double Blade",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 5,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"D|GrimHollowPG24",
+							"Mom|GrimHollowPG24",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Set|GrimHollowPG24"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 1d10}"
+						},
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Double Blade of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 5,
+						"weaponCategory": "advanced",
+						"property": [
+							"D|GrimHollowPG24",
+							"Mom|GrimHollowPG24",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Set|GrimHollowPG24"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 1d10}"
+						},
+						"entries": [],
+						"baseItem": "double blade|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Double Scimitar",
+						"source": "KCAA",
+						"page": 132,
+						"type": "M",
+						"rarity": "none",
+						"weight": 8,
+						"value": 10000,
+						"weaponCategory": "martial",
+						"property": [
+							"Double",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Double Scimitar of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 8,
+						"weaponCategory": "martial",
+						"property": [
+							"Double",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "double scimitar|kcaa",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Double Spear",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Double Spear|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 5,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DBL",
+							"ADV_MON",
+							"ADV_SET",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"spear": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Double Spear of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 5,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DBL",
+							"ADV_MON",
+							"ADV_SET",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"spear": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "double spear|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Double Spear",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 4,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"D|GrimHollowPG24",
+							"Mom|GrimHollowPG24",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Set|GrimHollowPG24"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 1d10}"
+						},
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Double Spear of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 4,
+						"weaponCategory": "advanced",
+						"property": [
+							"D|GrimHollowPG24",
+							"Mom|GrimHollowPG24",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Set|GrimHollowPG24"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 1d10}"
+						},
+						"entries": [],
+						"baseItem": "double spear|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Drive Shaft",
+						"source": "ObojimaTallGrass",
+						"page": 159,
+						"type": "M",
+						"rarity": "none",
+						"weight": 20,
+						"value": 10000,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"2H"
+						],
+						"dmg1": "3d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Drive Shaft of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 20,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"2H"
+						],
+						"dmg1": "3d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "drive shaft|obojimatallgrass",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Elite Rapier",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Elite Rapier|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 2,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"F",
+							"ADV_SW"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"sword": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Elite Rapier of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "advanced",
+						"property": [
+							"F",
+							"ADV_SW"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"sword": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "elite rapier|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Elite Rapier",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 2,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"F|XPHB"
+						],
+						"mastery": [
+							"Swift|GrimHollowPG24"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Elite Rapier of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "advanced",
+						"property": [
+							"F|XPHB"
+						],
+						"mastery": [
+							"Swift|GrimHollowPG24"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "elite rapier|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Fan",
+						"source": "ObojimaTallGrass",
+						"page": 158,
+						"type": "M",
+						"rarity": "none",
+						"weight": 1,
+						"value": 2,
+						"weaponCategory": "simple",
+						"property": [
+							"F",
+							"L",
+							"S"
+						],
+						"dmg1": "1d4",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"When you're hit by a ranged weapon attack, you can use your reaction to reduce the incoming damage of the attack by a number equal to your Dexterity modifier."
+								]
+							}
+						],
+						"fluff": {
+							"images": [
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ObojimaTallGrass/Equipment/fan.webp"
+									},
+									"credit": "Scott Higginbotham",
+									"width": 2381,
+									"height": 2381
+								}
+							]
+						}
+					},
+					"specificVariant": {
+						"name": "Fan of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "simple",
+						"property": [
+							"F",
+							"L",
+							"S"
+						],
+						"dmg1": "1d4",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"When you're hit by a ranged weapon attack, you can use your reaction to reduce the incoming damage of the attack by a number equal to your Dexterity modifier."
+								]
+							}
+						],
+						"fluff": {
+							"images": [
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ObojimaTallGrass/Equipment/fan.webp"
+									},
+									"credit": "Scott Higginbotham",
+									"width": 2381,
+									"height": 2381
+								}
+							]
+						},
+						"baseItem": "fan|obojimatallgrass",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Field Spear",
+						"source": "ObojimaTallGrass",
+						"page": 159,
+						"type": "M",
+						"rarity": "none",
+						"weight": 1,
+						"value": 200,
+						"weaponCategory": "martial",
+						"property": [
+							"F",
+							"T",
+							"V"
+						],
+						"range": "30/90",
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"dmg2": "1d8",
+						"weapon": true,
+						"entries": [
+							"Also known as the merchant's blade, the field spear was proven a useful and sturdy tool by the hundreds of merchants and travelers that use it in their expeditions across the island. Its shorter haft is roughly half the size of a standard spear and its tip is more similar to a wide blade or dagger than the traditional spear tip."
+						]
+					},
+					"specificVariant": {
+						"name": "Field Spear of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "martial",
+						"property": [
+							"F",
+							"T",
+							"V"
+						],
+						"range": "30/90",
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"dmg2": "1d8",
+						"weapon": true,
+						"entries": [
+							"Also known as the merchant's blade, the field spear was proven a useful and sturdy tool by the hundreds of merchants and travelers that use it in their expeditions across the island. Its shorter haft is roughly half the size of a standard spear and its tip is more similar to a wide blade or dagger than the traditional spear tip."
+						],
+						"baseItem": "field spear|obojimatallgrass",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Fighting Chain",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Fighting Chain|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DIS",
+							"ADV_DBL",
+							"ADV_ENT",
+							"F",
+							"ADV_MON",
+							"R",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Fighting Chain of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DIS",
+							"ADV_DBL",
+							"ADV_ENT",
+							"F",
+							"ADV_MON",
+							"R",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "fighting chain|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Fighting Chain",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"D|GrimHollowPG24",
+							"F|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Disarming|GrimHollowPG24"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Fighting Chain of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"D|GrimHollowPG24",
+							"F|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Disarming|GrimHollowPG24"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "fighting chain|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Fighting Chain, Brutal",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 6,
+						"value": 75000,
+						"weaponCategory": "advanced",
+						"property": [
+							"D|GrimHollowPG24",
+							"F|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Brutal|GrimHollowPG24"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Brutal Fighting Chain of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 6,
+						"weaponCategory": "advanced",
+						"property": [
+							"D|GrimHollowPG24",
+							"F|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Brutal|GrimHollowPG24"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "fighting chain, brutal|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Fighting Chain, Hook",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Fighting Chain, Hook|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DMG",
+							"ADV_DIS",
+							"ADV_DBL",
+							"ADV_ENT",
+							"F",
+							"ADV_MON",
+							"R",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Hook Fighting Chain of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DMG",
+							"ADV_DIS",
+							"ADV_DBL",
+							"ADV_ENT",
+							"F",
+							"ADV_MON",
+							"R",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "fighting chain, hook|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Fighting Chain, Hook",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"Dam|GrimHollowPG24",
+							"D|GrimHollowPG24",
+							"F|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Entangling|GrimHollowPG24"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"customProperties": {
+							"Damage": "Piercing"
+						},
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Hook Fighting Chain of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"Dam|GrimHollowPG24",
+							"D|GrimHollowPG24",
+							"F|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Entangling|GrimHollowPG24"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"customProperties": {
+							"Damage": "Piercing"
+						},
+						"entries": [],
+						"baseItem": "fighting chain, hook|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Fighting Chain, Sickle",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Fighting Chain, Sickle|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DMG",
+							"ADV_DIS",
+							"ADV_DBL",
+							"ADV_ENT",
+							"F",
+							"ADV_MON",
+							"R",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Sickle Fighting Chain of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DMG",
+							"ADV_DIS",
+							"ADV_DBL",
+							"ADV_ENT",
+							"F",
+							"ADV_MON",
+							"R",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "fighting chain, sickle|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Fighting Chain, Sickle",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 3,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"Dam|GrimHollowPG24",
+							"D|GrimHollowPG24",
+							"F|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Entangling|GrimHollowPG24"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"customProperties": {
+							"Damage": "Slashing"
+						},
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Sickle Fighting Chain of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"Dam|GrimHollowPG24",
+							"D|GrimHollowPG24",
+							"F|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Entangling|GrimHollowPG24"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"customProperties": {
+							"Damage": "Slashing"
+						},
+						"entries": [],
+						"baseItem": "fighting chain, sickle|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Fighting Chain, Two-Handed",
+						"source": "GHPG",
+						"page": 131,
+						"type": "M",
+						"rarity": "none",
+						"weight": 6,
+						"value": 75000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_B",
+							"ADV_DIS",
+							"ADV_DBL",
+							"ADV_ENT",
+							"F",
+							"ADV_MON",
+							"R",
+							"ADV_TRIP"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Two-Handed Fighting Chain of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 6,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_B",
+							"ADV_DIS",
+							"ADV_DBL",
+							"ADV_ENT",
+							"F",
+							"ADV_MON",
+							"R",
+							"ADV_TRIP"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "fighting chain, two-handed|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Flail",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 2,
+						"value": 1000,
+						"weaponCategory": "martial",
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Flail of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "martial",
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "flail|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Glaive",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 6,
+						"value": 2000,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Graze|XPHB"
+						],
+						"dmg1": "1d10",
+						"dmgType": "S",
+						"polearm": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Glaive of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 6,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Graze|XPHB"
+						],
+						"dmg1": "1d10",
+						"dmgType": "S",
+						"polearm": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "glaive|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Greataxe",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 7,
+						"value": 3000,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Cleave|XPHB"
+						],
+						"dmg1": "1d12",
+						"dmgType": "S",
+						"axe": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Greataxe of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 7,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Cleave|XPHB"
+						],
+						"dmg1": "1d12",
+						"dmgType": "S",
+						"axe": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "greataxe|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Greatclub",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"referenceSources": [
+							"DrDe-BD"
+						],
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 10,
+						"value": 20,
+						"weaponCategory": "simple",
+						"property": [
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Push|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"club": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Greatclub of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 10,
+						"weaponCategory": "simple",
+						"property": [
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Push|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"club": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "greatclub|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Greatsword",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 6,
+						"value": 5000,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Graze|XPHB"
+						],
+						"dmg1": "2d6",
+						"dmgType": "S",
+						"sword": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Greatsword of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 6,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Graze|XPHB"
+						],
+						"dmg1": "2d6",
+						"dmgType": "S",
+						"sword": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "greatsword|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Guardian Poleaxe",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Guardian Poleaxe|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 9,
+						"value": 75000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DMG",
+							"ADV_G",
+							"ADV_HFT",
+							"H",
+							"R",
+							"ADV_SET",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "1d10",
+						"dmgType": "S",
+						"axe": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Guardian Poleaxe of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 9,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DMG",
+							"ADV_G",
+							"ADV_HFT",
+							"H",
+							"R",
+							"ADV_SET",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "1d10",
+						"dmgType": "S",
+						"axe": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "guardian poleaxe|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Guardian Poleaxe",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 9,
+						"value": 75000,
+						"weaponCategory": "advanced",
+						"property": [
+							"Dam|GrimHollowPG24",
+							"Haft|GrimHollowPG24",
+							"H|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Set|GrimHollowPG24"
+						],
+						"dmg1": "1d10",
+						"dmgType": "S",
+						"weapon": true,
+						"customProperties": {
+							"Damage": "Piercing"
+						},
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Guardian Poleaxe of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 9,
+						"weaponCategory": "advanced",
+						"property": [
+							"Dam|GrimHollowPG24",
+							"Haft|GrimHollowPG24",
+							"H|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Set|GrimHollowPG24"
+						],
+						"dmg1": "1d10",
+						"dmgType": "S",
+						"weapon": true,
+						"customProperties": {
+							"Damage": "Piercing"
+						},
+						"entries": [],
+						"baseItem": "guardian poleaxe|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Halberd",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 6,
+						"value": 2000,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Cleave|XPHB"
+						],
+						"dmg1": "1d10",
+						"dmgType": "S",
+						"polearm": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Halberd of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 6,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Cleave|XPHB"
+						],
+						"dmg1": "1d10",
+						"dmgType": "S",
+						"polearm": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "halberd|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Hammer",
+						"source": "TLotRR",
+						"page": 73,
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 20,
+						"currencyConversion": "M-E",
+						"weaponCategory": "simple",
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"hammer": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Hammer of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"currencyConversion": "M-E",
+						"weaponCategory": "simple",
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"hammer": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "hammer|tlotrr",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Handaxe",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 2,
+						"value": 500,
+						"weaponCategory": "simple",
+						"property": [
+							"L|XPHB",
+							"T|XPHB"
+						],
+						"mastery": [
+							"Vex|XPHB"
+						],
+						"range": "20/60",
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"axe": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Handaxe of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "simple",
+						"property": [
+							"L|XPHB",
+							"T|XPHB"
+						],
+						"mastery": [
+							"Vex|XPHB"
+						],
+						"range": "20/60",
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"axe": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "handaxe|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Heavy Hammer",
+						"source": "TLotRR",
+						"page": 73,
+						"type": "M",
+						"rarity": "none",
+						"weight": 4,
+						"value": 100,
+						"currencyConversion": "M-E",
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"dmg2": "1d10",
+						"hammer": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Heavy Hammer of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 4,
+						"currencyConversion": "M-E",
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"dmg2": "1d10",
+						"hammer": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "heavy hammer|tlotrr",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Hooked Shortspear",
+						"source": "OotA",
+						"page": 224,
+						"type": "M",
+						"rarity": "unknown",
+						"weight": 2,
+						"weaponCategory": "martial",
+						"property": [
+							"L"
+						],
+						"dmg1": "1d4",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [
+							"On a hit with this weapon, the wielder can forgo dealing damage and attempt to trip the target, in which case the target must succeed on a Strength saving throw or fall {@condition prone}. The DC is 8 + the wielder's Strength modifier + the wielder's proficiency bonus."
+						]
+					},
+					"specificVariant": {
+						"name": "Hooked Shortspear of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "martial",
+						"property": [
+							"L"
+						],
+						"dmg1": "1d4",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [
+							"On a hit with this weapon, the wielder can forgo dealing damage and attempt to trip the target, in which case the target must succeed on a Strength saving throw or fall {@condition prone}. The DC is 8 + the wielder's Strength modifier + the wielder's proficiency bonus."
+						],
+						"baseItem": "hooked shortspear|oota",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Kesh'dar Club (Nunchaku)",
+						"source": "KCAA",
+						"page": 132,
+						"type": "M",
+						"rarity": "none",
+						"weight": 1,
+						"value": 100,
+						"weaponCategory": "simple",
+						"property": [
+							"F",
+							"L"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Kesh'dar Club of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "simple",
+						"property": [
+							"F",
+							"L"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "kesh'dar club (nunchaku)|kcaa",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Knightly Lance",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Knightly Lance|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 6,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_M",
+							"R",
+							"2H"
+						],
+						"dmg1": "2d6",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Knightly Lance of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 6,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_M",
+							"R",
+							"2H"
+						],
+						"dmg1": "2d6",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "knightly lance|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Knightly Lance",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 6,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"Mom|GrimHollowPG24",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Set|GrimHollowPG24"
+						],
+						"dmg1": "2d6",
+						"dmgType": "P",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 2d10}"
+						},
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Knightly Lance of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 6,
+						"weaponCategory": "advanced",
+						"property": [
+							"Mom|GrimHollowPG24",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Set|GrimHollowPG24"
+						],
+						"dmg1": "2d6",
+						"dmgType": "P",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 2d10}"
+						},
+						"entries": [],
+						"baseItem": "knightly lance|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Knightly Sword",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Knightly Sword|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 75000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_G",
+							"ADV_DEF",
+							"ADV_PRC",
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"sword": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Knightly Sword of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_G",
+							"ADV_DEF",
+							"ADV_PRC",
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"sword": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "knightly sword|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Knightly Sword",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 3,
+						"value": 75000,
+						"weaponCategory": "advanced",
+						"property": [
+							"V|XPHB"
+						],
+						"mastery": [
+							"Defending|GrimHollowPG24"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Knightly Sword of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "advanced",
+						"property": [
+							"V|XPHB"
+						],
+						"mastery": [
+							"Defending|GrimHollowPG24"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "knightly sword|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Kopis",
+						"source": "ArcanumWorldsOdysseyoftheDragonlords",
+						"page": 334,
+						"type": "M",
+						"rarity": "none",
+						"weight": 2,
+						"value": 1000,
+						"weaponCategory": "martial",
+						"property": [
+							"F",
+							"L"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"sword": true,
+						"weapon": true,
+						"entries": [
+							"This forward-curving shortsword is heavier along the end of the blade. This gives it significantly more cutting power than a typical shortsword, allowing it to be used like an axe."
+						]
+					},
+					"specificVariant": {
+						"name": "Kopis of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "martial",
+						"property": [
+							"F",
+							"L"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"sword": true,
+						"weapon": true,
+						"entries": [
+							"This forward-curving shortsword is heavier along the end of the blade. This gives it significantly more cutting power than a typical shortsword, allowing it to be used like an axe."
+						],
+						"baseItem": "kopis|arcanumworldsodysseyofthedragonlords",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Lance",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 6,
+						"value": 1000,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"R|XPHB",
+							{
+								"uid": "2H|XPHB",
+								"note": "unless mounted"
+							}
+						],
+						"mastery": [
+							"Topple|XPHB"
+						],
+						"dmg1": "1d10",
+						"dmgType": "P",
+						"lance": true,
+						"weapon": true,
+						"entries": [
+							"A Lance requires two hands to wield when you aren't mounted."
+						],
+						"hasFluffImages": true
+					},
+					"specificVariant": {
+						"name": "Lance of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 6,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"R|XPHB",
+							{
+								"uid": "2H|XPHB",
+								"note": "unless mounted"
+							}
+						],
+						"mastery": [
+							"Topple|XPHB"
+						],
+						"dmg1": "1d10",
+						"dmgType": "P",
+						"lance": true,
+						"weapon": true,
+						"entries": [
+							"A Lance requires two hands to wield when you aren't mounted."
+						],
+						"baseItem": "lance|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Light Hammer",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 2,
+						"value": 200,
+						"weaponCategory": "simple",
+						"property": [
+							"L|XPHB",
+							"T|XPHB"
+						],
+						"mastery": [
+							"Nick|XPHB"
+						],
+						"range": "20/60",
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"hammer": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Light Hammer of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "simple",
+						"property": [
+							"L|XPHB",
+							"T|XPHB"
+						],
+						"mastery": [
+							"Nick|XPHB"
+						],
+						"range": "20/60",
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"hammer": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "light hammer|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Lom Lom Dagger",
+						"source": "ObojimaTallGrass",
+						"page": 159,
+						"type": "M",
+						"rarity": "none",
+						"weight": 1,
+						"value": 1500,
+						"weaponCategory": "martial",
+						"property": [
+							"F",
+							"L",
+							"T"
+						],
+						"range": "20/60",
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [
+							"The short and angular blade of a lom lom dagger was designed for cleaving and quickly became a staple in most of Obojima's kitchens. Over time, the blade length grew longer and longer, and eventually the lom lom dagger made its way out of the kitchen and into the hands of adventurers, who favored it for its balance and accuracy when thrown."
+						]
+					},
+					"specificVariant": {
+						"name": "Lom Lom Dagger of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "martial",
+						"property": [
+							"F",
+							"L",
+							"T"
+						],
+						"range": "20/60",
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [
+							"The short and angular blade of a lom lom dagger was designed for cleaving and quickly became a staple in most of Obojima's kitchens. Over time, the blade length grew longer and longer, and eventually the lom lom dagger made its way out of the kitchen and into the hands of adventurers, who favored it for its balance and accuracy when thrown."
+						],
+						"baseItem": "lom lom dagger|obojimatallgrass",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Long Sword",
+						"source": "TLotRR",
+						"page": 73,
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 200,
+						"currencyConversion": "M-E",
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"sword": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Long Sword of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"currencyConversion": "M-E",
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"sword": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "long sword|tlotrr",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Longsword",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"referenceSources": [
+							"HotB"
+						],
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 3,
+						"value": 1500,
+						"weaponCategory": "martial",
+						"property": [
+							"V|XPHB"
+						],
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"sword": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Longsword of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "martial",
+						"property": [
+							"V|XPHB"
+						],
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"sword": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "longsword|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Mace",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 4,
+						"value": 500,
+						"weaponCategory": "simple",
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"mace": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Mace of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 4,
+						"weaponCategory": "simple",
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"mace": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "mace|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Makihara",
+						"source": "ArcanumWorldsOdysseyoftheDragonlords",
+						"page": 334,
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 1500,
+						"weaponCategory": "martial",
+						"property": [
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"sword": true,
+						"weapon": true,
+						"entries": [
+							"This longsword has a single curved blade with a flat edge along the top. It is heavier than most longswords, making it more effective when used by mounted combatants."
+						]
+					},
+					"specificVariant": {
+						"name": "Makihara of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "martial",
+						"property": [
+							"V"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"dmg2": "1d10",
+						"sword": true,
+						"weapon": true,
+						"entries": [
+							"This longsword has a single curved blade with a flat edge along the top. It is heavier than most longswords, making it more effective when used by mounted combatants."
+						],
+						"baseItem": "makihara|arcanumworldsodysseyofthedragonlords",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Mattock",
+						"source": "TLotRR",
+						"page": 73,
+						"type": "M",
+						"rarity": "none",
+						"weight": 10,
+						"value": 100,
+						"currencyConversion": "M-E",
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"2H"
+						],
+						"dmg1": "1d12",
+						"dmgType": "P",
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Mattock of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 10,
+						"currencyConversion": "M-E",
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"2H"
+						],
+						"dmg1": "1d12",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "mattock|tlotrr",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Maul",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"referenceSources": [
+							"HotB"
+						],
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 10,
+						"value": 1000,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Topple|XPHB"
+						],
+						"dmg1": "2d6",
+						"dmgType": "B",
+						"hammer": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Maul of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 10,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Topple|XPHB"
+						],
+						"dmg1": "2d6",
+						"dmgType": "B",
+						"hammer": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "maul|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Mighty Flail",
+						"source": "KCAA",
+						"page": 132,
+						"type": "M",
+						"rarity": "none",
+						"weight": 12,
+						"value": 3500,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"2H"
+						],
+						"dmg1": "3d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Mighty Flail of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 12,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"2H"
+						],
+						"dmg1": "3d4",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "mighty flail|kcaa",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Military Fork",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Military Fork|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 8,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_HFT",
+							"H",
+							"R",
+							"ADV_SET",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "2d6",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Military Fork of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 8,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_HFT",
+							"H",
+							"R",
+							"ADV_SET",
+							"ADV_TRIP",
+							"2H"
+						],
+						"dmg1": "2d6",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "military fork|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Military Fork",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 8,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"Haft|GrimHollowPG24",
+							"H|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Disarming|GrimHollowPG24"
+						],
+						"dmg1": "2d6",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Military Fork of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 8,
+						"weaponCategory": "advanced",
+						"property": [
+							"Haft|GrimHollowPG24",
+							"H|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Disarming|GrimHollowPG24"
+						],
+						"dmg1": "2d6",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "military fork|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Morningstar",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 4,
+						"value": 1500,
+						"weaponCategory": "martial",
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"mace": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Morningstar of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 4,
+						"weaponCategory": "martial",
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"mace": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "morningstar|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Myrnaxe",
+						"source": "KCAA",
+						"page": 132,
+						"type": "M",
+						"rarity": "none",
+						"weight": 8,
+						"value": 12000,
+						"weaponCategory": "martial",
+						"property": [
+							"Double",
+							"S",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"The myrnaxe is the signature weapon of the gnolls of the Znir Pact. It is a large hatchet-like axe mounted on the end of a long, curved handle, with a metal spike designed for thrusting mounted on the other end. The Znir gnolls do not sell myrnaxes, so they are exceptionally rare to see on the market.",
+									"Whenever you make an attack roll with a myrnaxe, you may choose which end to strike with, dealing either slashing or piercing damage with the attack if you hit. If you have multiple attacks in a turn, at least one attack must be made with each end."
+								]
+							}
+						]
+					},
+					"specificVariant": {
+						"name": "Myrnaxe of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 8,
+						"weaponCategory": "martial",
+						"property": [
+							"Double",
+							"S",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"The myrnaxe is the signature weapon of the gnolls of the Znir Pact. It is a large hatchet-like axe mounted on the end of a long, curved handle, with a metal spike designed for thrusting mounted on the other end. The Znir gnolls do not sell myrnaxes, so they are exceptionally rare to see on the market.",
+									"Whenever you make an attack roll with a myrnaxe, you may choose which end to strike with, dealing either slashing or piercing damage with the attack if you hit. If you have multiple attacks in a turn, at least one attack must be made with each end."
+								]
+							}
+						],
+						"baseItem": "myrnaxe|kcaa",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Orc Double Axe",
+						"source": "KCAA",
+						"page": 132,
+						"type": "M",
+						"rarity": "none",
+						"weight": 10,
+						"value": 15000,
+						"weaponCategory": "martial",
+						"property": [
+							"Double",
+							"H",
+							"S",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmg2": "1d10",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"The orc double axe was created by the Ghaash'kala orcs of the Demon Wastes. It is such a rarity to see them in the markets of Khorvaire that even a mundane double axe made from steel will fetch a higher price than some magic items. An orc double axe may be wielded as either a double weapon that deals {@damage 1d6} slashing damage, or a heavy weapon that deals {@damage d10} slashing damage. A wielder may switch from one way to the other as an object interaction on their turn, before any attack rolls are made."
+								]
+							}
+						]
+					},
+					"specificVariant": {
+						"name": "Orc Double Axe of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 10,
+						"weaponCategory": "martial",
+						"property": [
+							"Double",
+							"H",
+							"S",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmg2": "1d10",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"The orc double axe was created by the Ghaash'kala orcs of the Demon Wastes. It is such a rarity to see them in the markets of Khorvaire that even a mundane double axe made from steel will fetch a higher price than some magic items. An orc double axe may be wielded as either a double weapon that deals {@damage 1d6} slashing damage, or a heavy weapon that deals {@damage d10} slashing damage. A wielder may switch from one way to the other as an object interaction on their turn, before any attack rolls are made."
+								]
+							}
+						],
+						"baseItem": "orc double axe|kcaa",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Parrying Dagger",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Parrying Dagger|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 1,
+						"value": 35000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DIS",
+							"ADV_DEF",
+							"F",
+							"L",
+							"T"
+						],
+						"dmg1": "1d4",
+						"dmgType": "P",
+						"dagger": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Parrying Dagger of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_DIS",
+							"ADV_DEF",
+							"F",
+							"L",
+							"T"
+						],
+						"dmg1": "1d4",
+						"dmgType": "P",
+						"dagger": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "parrying dagger|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Parrying Dagger",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 1,
+						"value": 35000,
+						"weaponCategory": "advanced",
+						"property": [
+							"F|XPHB",
+							"L|XPHB",
+							"T|XPHB"
+						],
+						"mastery": [
+							"Disarming|GrimHollowPG24"
+						],
+						"range": "20/60",
+						"dmg1": "1d4",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Parrying Dagger of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "advanced",
+						"property": [
+							"F|XPHB",
+							"L|XPHB",
+							"T|XPHB"
+						],
+						"mastery": [
+							"Disarming|GrimHollowPG24"
+						],
+						"range": "20/60",
+						"dmg1": "1d4",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "parrying dagger|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Pike",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 18,
+						"value": 500,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Push|XPHB"
+						],
+						"dmg1": "1d10",
+						"dmgType": "P",
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Pike of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 18,
+						"weaponCategory": "martial",
+						"property": [
+							"H|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Push|XPHB"
+						],
+						"dmg1": "1d10",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "pike|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Polearm",
+						"source": "GHPG",
+						"page": 14,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Polearm|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 6,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_G",
+							"H",
+							"R",
+							"2H"
+						],
+						"dmg1": "1d12",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Polearm of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 6,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_G",
+							"H",
+							"R",
+							"2H"
+						],
+						"dmg1": "1d12",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "polearm|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Polearm",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 12,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"Haft|GrimHollowPG24",
+							"H|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Set|GrimHollowPG24"
+						],
+						"dmg1": "1d12",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Polearm of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 12,
+						"weaponCategory": "advanced",
+						"property": [
+							"Haft|GrimHollowPG24",
+							"H|XPHB",
+							"R|XPHB",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Set|GrimHollowPG24"
+						],
+						"dmg1": "1d12",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "polearm|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Quarterstaff",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 4,
+						"value": 20,
+						"weaponCategory": "simple",
+						"property": [
+							"V|XPHB"
+						],
+						"mastery": [
+							"Topple|XPHB"
+						],
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"dmg2": "1d8",
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Quarterstaff of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 4,
+						"weaponCategory": "simple",
+						"property": [
+							"V|XPHB"
+						],
+						"mastery": [
+							"Topple|XPHB"
+						],
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"dmg2": "1d8",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "quarterstaff|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Rapier",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"referenceSources": [
+							"HotB"
+						],
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 2,
+						"value": 2500,
+						"weaponCategory": "martial",
+						"property": [
+							"F|XPHB"
+						],
+						"mastery": [
+							"Vex|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"rapier": true,
+						"sword": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Rapier of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "martial",
+						"property": [
+							"F|XPHB"
+						],
+						"mastery": [
+							"Vex|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"rapier": true,
+						"sword": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "rapier|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Sabre",
+						"source": "GHPG",
+						"page": 14,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Sabre|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 2,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_SW",
+							"F"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"sword": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Sabre of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_SW",
+							"F"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"sword": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "sabre|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Sabre",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 2,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"F|XPHB"
+						],
+						"mastery": [
+							"Swift|GrimHollowPG24"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Sabre of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "advanced",
+						"property": [
+							"F|XPHB"
+						],
+						"mastery": [
+							"Swift|GrimHollowPG24"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "sabre|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Scimitar",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"referenceSources": [
+							"DrDe-DaS"
+						],
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 3,
+						"value": 2500,
+						"weaponCategory": "martial",
+						"property": [
+							"F|XPHB",
+							"L|XPHB"
+						],
+						"mastery": [
+							"Nick|XPHB"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"sword": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Scimitar of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "martial",
+						"property": [
+							"F|XPHB",
+							"L|XPHB"
+						],
+						"mastery": [
+							"Nick|XPHB"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"sword": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "scimitar|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Secret Stone Sword",
+						"source": "ObojimaTallGrass",
+						"page": 159,
+						"type": "M",
+						"rarity": "none",
+						"weight": 1,
+						"value": 3000,
+						"weaponCategory": "martial",
+						"property": [
+							"L",
+							"V"
+						],
+						"range": "20/60",
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"dmg2": "1d8",
+						"weapon": true,
+						"entries": [
+							"Although it's not much of a secret nowadays, the magical stone known as feather rock, which is used to craft these stone swords, was once coveted and kept hidden by the Nakudama. Even though feather rock is now commonly used by potion brewers, and the craft of making one of these swords is fairly common, the name has stayed the same."
+						],
+						"fluff": {
+							"images": [
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ObojimaTallGrass/Equipment/secret-stone-sword.webp"
+									},
+									"credit": "A.J. Bondio",
+									"width": 2455,
+									"height": 2455
+								}
+							]
+						}
+					},
+					"specificVariant": {
+						"name": "Secret Stone Sword of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "martial",
+						"property": [
+							"L",
+							"V"
+						],
+						"range": "20/60",
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"dmg2": "1d8",
+						"weapon": true,
+						"entries": [
+							"Although it's not much of a secret nowadays, the magical stone known as feather rock, which is used to craft these stone swords, was once coveted and kept hidden by the Nakudama. Even though feather rock is now commonly used by potion brewers, and the craft of making one of these swords is fairly common, the name has stayed the same."
+						],
+						"fluff": {
+							"images": [
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ObojimaTallGrass/Equipment/secret-stone-sword.webp"
+									},
+									"credit": "A.J. Bondio",
+									"width": 2455,
+									"height": 2455
+								}
+							]
+						},
+						"baseItem": "secret stone sword|obojimatallgrass",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Shortsword",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"referenceSources": [
+							"DrDe-SD",
+							"DrDe-TWoO"
+						],
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 2,
+						"value": 1000,
+						"weaponCategory": "martial",
+						"property": [
+							"F|XPHB",
+							"L|XPHB"
+						],
+						"mastery": [
+							"Vex|XPHB"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"sword": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Shortsword of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "martial",
+						"property": [
+							"F|XPHB",
+							"L|XPHB"
+						],
+						"mastery": [
+							"Vex|XPHB"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"sword": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "shortsword|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Spear",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"referenceSources": [
+							"HotB"
+						],
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 3,
+						"value": 100,
+						"weaponCategory": "simple",
+						"property": [
+							"T|XPHB",
+							"V|XPHB"
+						],
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"range": "20/60",
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"dmg2": "1d8",
+						"spear": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Spear of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "simple",
+						"property": [
+							"T|XPHB",
+							"V|XPHB"
+						],
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"range": "20/60",
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"dmg2": "1d8",
+						"spear": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "spear|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Spiked Chain",
+						"source": "KCAA",
+						"page": 132,
+						"type": "M",
+						"rarity": "none",
+						"weight": 10,
+						"value": 3000,
+						"weaponCategory": "martial",
+						"property": [
+							"R",
+							"S",
+							"2H"
+						],
+						"dmg1": "2d4",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"You have disadvantage when you use a spiked chain to attack a target within 5 feet of you. Spiked chains are notoriously difficult to control, so even proficient wielders must exercise extreme caution when employing spiked chains in close quarters."
+								]
+							}
+						]
+					},
+					"specificVariant": {
+						"name": "Spiked Chain of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 10,
+						"weaponCategory": "martial",
+						"property": [
+							"R",
+							"S",
+							"2H"
+						],
+						"dmg1": "2d4",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"You have disadvantage when you use a spiked chain to attack a target within 5 feet of you. Spiked chains are notoriously difficult to control, so even proficient wielders must exercise extreme caution when employing spiked chains in close quarters."
+								]
+							}
+						],
+						"baseItem": "spiked chain|kcaa",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Staff",
+						"source": "TLotRR",
+						"page": 73,
+						"type": "M",
+						"rarity": "none",
+						"weight": 2,
+						"value": 2,
+						"currencyConversion": "M-E",
+						"weaponCategory": "simple",
+						"property": [
+							"V"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"dmg2": "1d6",
+						"staff": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Staff of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 2,
+						"currencyConversion": "M-E",
+						"weaponCategory": "simple",
+						"property": [
+							"V"
+						],
+						"dmg1": "1d4",
+						"dmgType": "B",
+						"dmg2": "1d6",
+						"staff": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "staff|tlotrr",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Sword",
+						"source": "TLotRR",
+						"page": 73,
+						"type": "M",
+						"rarity": "none",
+						"weight": 2,
+						"value": 150,
+						"currencyConversion": "M-E",
+						"weaponCategory": "martial",
+						"property": [
+							"F",
+							"V"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"dmg2": "1d8",
+						"sword": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Sword of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 2,
+						"currencyConversion": "M-E",
+						"weaponCategory": "martial",
+						"property": [
+							"F",
+							"V"
+						],
+						"dmg1": "1d6",
+						"dmgType": "S",
+						"dmg2": "1d8",
+						"sword": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "sword|tlotrr",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Sword Cane",
+						"source": "KCAA",
+						"page": 132,
+						"type": "M",
+						"rarity": "none",
+						"weight": 2,
+						"value": 3000,
+						"weaponCategory": "simple",
+						"property": [
+							"F",
+							"L",
+							"S"
+						],
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"This weapon is actually a hollow sheath for a rapier or specially-made shortsword. The rapier or special shortsword is not included in the price of the sword cane; rapiers have their listed cost in the Player's Handbook and a specially fitted shortsword costs 20 gp instead of 10 gp but otherwise uses the normal statistics for a shortsword. Each sword cane can only accommodate the weapon it was created for. While sheathed in a sword cane, the weapon is completely hidden and only a DC 20 Intelligence ({@skill Investigation}) check made while holding and inspecting the cane reveals its nature as a sheath. The cane is made of strong hardwood and can be used as a weapon itself, using the listed statistics."
+								]
+							}
+						]
+					},
+					"specificVariant": {
+						"name": "Sword Cane of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "simple",
+						"property": [
+							"F",
+							"L",
+							"S"
+						],
+						"dmg1": "1d6",
+						"dmgType": "B",
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"This weapon is actually a hollow sheath for a rapier or specially-made shortsword. The rapier or special shortsword is not included in the price of the sword cane; rapiers have their listed cost in the Player's Handbook and a specially fitted shortsword costs 20 gp instead of 10 gp but otherwise uses the normal statistics for a shortsword. Each sword cane can only accommodate the weapon it was created for. While sheathed in a sword cane, the weapon is completely hidden and only a DC 20 Intelligence ({@skill Investigation}) check made while holding and inspecting the cane reveals its nature as a sheath. The cane is made of strong hardwood and can be used as a weapon itself, using the listed statistics."
+								]
+							}
+						],
+						"baseItem": "sword cane|kcaa",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Tangat",
+						"source": "KCAA",
+						"page": 132,
+						"type": "M",
+						"rarity": "none",
+						"weight": 4,
+						"value": 1500,
+						"weaponCategory": "martial",
+						"property": [
+							"2H"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Tangat of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 4,
+						"weaponCategory": "martial",
+						"property": [
+							"2H"
+						],
+						"dmg1": "1d8",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "tangat|kcaa",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Tratnyr",
+						"source": "KCAA",
+						"page": 132,
+						"type": "M",
+						"rarity": "none",
+						"weight": 4,
+						"value": 1500,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"2H",
+							"T"
+						],
+						"range": "20/60",
+						"dmg1": "1d10",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Tratnyr of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 4,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"2H",
+							"T"
+						],
+						"range": "20/60",
+						"dmg1": "1d10",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "tratnyr|kcaa",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Trident",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 4,
+						"value": 500,
+						"weaponCategory": "martial",
+						"property": [
+							"T|XPHB",
+							"V|XPHB"
+						],
+						"mastery": [
+							"Topple|XPHB"
+						],
+						"range": "20/60",
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"dmg2": "1d10",
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Trident of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 4,
+						"weaponCategory": "martial",
+						"property": [
+							"T|XPHB",
+							"V|XPHB"
+						],
+						"mastery": [
+							"Topple|XPHB"
+						],
+						"range": "20/60",
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"dmg2": "1d10",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "trident|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Two-Bladed Sword",
+						"source": "KCAA",
+						"page": 132,
+						"type": "M",
+						"rarity": "none",
+						"weight": 8,
+						"value": 12500,
+						"weaponCategory": "martial",
+						"property": [
+							"Double",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Two-Bladed Sword of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 8,
+						"weaponCategory": "martial",
+						"property": [
+							"Double",
+							"2H"
+						],
+						"dmg1": "1d6",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "two-bladed sword|kcaa",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Vaulter's Axe",
+						"source": "ObojimaTallGrass",
+						"page": 159,
+						"type": "M",
+						"rarity": "none",
+						"weight": 15,
+						"value": 500,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"R",
+							"2H",
+							"S"
+						],
+						"dmg1": "1d10",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [
+							"The vaulter's axe was designed by the Rangers of the Greenward Path for exploring the Brackwater Wetlands. Its tall haft allows wielders of the axe to easily check water depths and vault over obstacles. To this day it's a useful tool for anyone exploring the eastern side of the island.",
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"As part of your movement, you can use the vaulter's axe to launch yourself 15 feet over a creature or obstacle. Using your movement in this way ignores nonmagical {@quickref difficult terrain||3}."
+								]
+							}
+						]
+					},
+					"specificVariant": {
+						"name": "Vaulter's Axe of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 15,
+						"weaponCategory": "martial",
+						"property": [
+							"H",
+							"R",
+							"2H",
+							"S"
+						],
+						"dmg1": "1d10",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [
+							"The vaulter's axe was designed by the Rangers of the Greenward Path for exploring the Brackwater Wetlands. Its tall haft allows wielders of the axe to easily check water depths and vault over obstacles. To this day it's a useful tool for anyone exploring the eastern side of the island.",
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"As part of your movement, you can use the vaulter's axe to launch yourself 15 feet over a creature or obstacle. Using your movement in this way ignores nonmagical {@quickref difficult terrain||3}."
+								]
+							}
+						],
+						"baseItem": "vaulter's axe|obojimatallgrass",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Vertebrae Sword",
+						"source": "ObojimaTallGrass",
+						"page": 159,
+						"type": "M",
+						"rarity": "none",
+						"weight": 1,
+						"value": 60,
+						"weaponCategory": "martial",
+						"property": [
+							"S"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [
+							"The jagged vertebrae sword of a fishfolk warrior can barely be called a sword. Locals would say it's better described as a makeshift weapon crafted from a fish skeleton and sea trash. Its poor construction is the reason it's not often a weapon seen on land, though when used by a skilled fighter, it most certainly can be a formidable tool.",
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"When you successfully hit a creature with a vertebrae sword, you can use a bonus action to rake and twist the weapon, breaking off some of the sword's boney barbs and dealing an extra 1d8 piercing damage. The vertebrae sword can only be used in this way 5 times before it becomes unusable as a weapon."
+								]
+							}
+						],
+						"fluff": {
+							"images": [
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ObojimaTallGrass/Equipment/vertebrae-sword.webp"
+									},
+									"credit": "A.J. Bondio",
+									"width": 2943,
+									"height": 2943
+								}
+							]
+						}
+					},
+					"specificVariant": {
+						"name": "Vertebrae Sword of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "martial",
+						"property": [
+							"S"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [
+							"The jagged vertebrae sword of a fishfolk warrior can barely be called a sword. Locals would say it's better described as a makeshift weapon crafted from a fish skeleton and sea trash. Its poor construction is the reason it's not often a weapon seen on land, though when used by a skilled fighter, it most certainly can be a formidable tool.",
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"When you successfully hit a creature with a vertebrae sword, you can use a bonus action to rake and twist the weapon, breaking off some of the sword's boney barbs and dealing an extra 1d8 piercing damage. The vertebrae sword can only be used in this way 5 times before it becomes unusable as a weapon."
+								]
+							}
+						],
+						"fluff": {
+							"images": [
+								{
+									"type": "image",
+									"href": {
+										"type": "external",
+										"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ObojimaTallGrass/Equipment/vertebrae-sword.webp"
+									},
+									"credit": "A.J. Bondio",
+									"width": 2943,
+									"height": 2943
+								}
+							]
+						},
+						"baseItem": "vertebrae sword|obojimatallgrass",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "War Pick",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 2,
+						"value": 500,
+						"weaponCategory": "martial",
+						"property": [
+							"V|XPHB"
+						],
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"dmg2": "1d10",
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "War Pick of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 2,
+						"weaponCategory": "martial",
+						"property": [
+							"V|XPHB"
+						],
+						"mastery": [
+							"Sap|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"dmg2": "1d10",
+						"weapon": true,
+						"entries": [],
+						"baseItem": "war pick|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Warhammer",
+						"source": "XPHB",
+						"page": 215,
+						"srd52": true,
+						"basicRules2024": true,
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 5,
+						"value": 1500,
+						"weaponCategory": "martial",
+						"property": [
+							"V|XPHB"
+						],
+						"mastery": [
+							"Push|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"dmg2": "1d10",
+						"hammer": true,
+						"weapon": true,
+						"hasFluffImages": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Warhammer of the Heart's Desire",
+						"source": "GHTAEBD",
+						"edition": "one",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 5,
+						"weaponCategory": "martial",
+						"property": [
+							"V|XPHB"
+						],
+						"mastery": [
+							"Push|XPHB"
+						],
+						"dmg1": "1d8",
+						"dmgType": "B",
+						"dmg2": "1d10",
+						"hammer": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "warhammer|xphb",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Wrath Axe",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Wrath Axe|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 12,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_B",
+							"ADV_HFT",
+							"H",
+							"ADV_M",
+							"2H"
+						],
+						"dmg1": "2d6",
+						"dmgType": "S",
+						"dmg2": "2d8",
+						"axe": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Wrath Axe of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 12,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_B",
+							"ADV_HFT",
+							"H",
+							"ADV_M",
+							"2H"
+						],
+						"dmg1": "2d6",
+						"dmgType": "S",
+						"dmg2": "2d8",
+						"axe": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "wrath axe|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Wrath Axe",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 12,
+						"value": 75000,
+						"weaponCategory": "advanced",
+						"property": [
+							"Haft|GrimHollowPG24",
+							"H|XPHB",
+							"Mom|GrimHollowPG24",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Brutal|GrimHollowPG24"
+						],
+						"dmg1": "2d6",
+						"dmgType": "S",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 2d8}"
+						},
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Wrath Axe of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 12,
+						"weaponCategory": "advanced",
+						"property": [
+							"Haft|GrimHollowPG24",
+							"H|XPHB",
+							"Mom|GrimHollowPG24",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Brutal|GrimHollowPG24"
+						],
+						"dmg1": "2d6",
+						"dmgType": "S",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 2d8}"
+						},
+						"entries": [],
+						"baseItem": "wrath axe|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Wrath Maul",
+						"source": "GHPG",
+						"page": 131,
+						"reprintedAs": [
+							{
+								"edition": "one",
+								"uid": "Wrath Maul|GrimHollowPG24"
+							}
+						],
+						"type": "M",
+						"rarity": "none",
+						"weight": 12,
+						"value": 50000,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_B",
+							"ADV_HFT",
+							"H",
+							"ADV_M",
+							"2H"
+						],
+						"dmg1": "2d6",
+						"dmgType": "B",
+						"dmg2": "2d8",
+						"hammer": true,
+						"weapon": true,
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Wrath Maul of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 12,
+						"weaponCategory": "advanced",
+						"property": [
+							"ADV_B",
+							"ADV_HFT",
+							"H",
+							"ADV_M",
+							"2H"
+						],
+						"dmg1": "2d6",
+						"dmgType": "B",
+						"dmg2": "2d8",
+						"hammer": true,
+						"weapon": true,
+						"entries": [],
+						"baseItem": "wrath maul|ghpg",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Wrath Maul",
+						"source": "GrimHollowPG24",
+						"page": 128,
+						"type": "M|XPHB",
+						"rarity": "none",
+						"weight": 15,
+						"value": 75000,
+						"weaponCategory": "advanced",
+						"property": [
+							"Haft|GrimHollowPG24",
+							"H|XPHB",
+							"Mom|GrimHollowPG24",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Brutal|GrimHollowPG24"
+						],
+						"dmg1": "2d6",
+						"dmgType": "B",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 2d8}"
+						},
+						"entries": []
+					},
+					"specificVariant": {
+						"name": "Wrath Maul of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M|XPHB",
+						"rarity": "uncommon",
+						"weight": 15,
+						"weaponCategory": "advanced",
+						"property": [
+							"Haft|GrimHollowPG24",
+							"H|XPHB",
+							"Mom|GrimHollowPG24",
+							"2H|XPHB"
+						],
+						"mastery": [
+							"Brutal|GrimHollowPG24"
+						],
+						"dmg1": "2d6",
+						"dmgType": "B",
+						"weapon": true,
+						"customProperties": {
+							"Momentum": "{@dice 2d8}"
+						},
+						"entries": [],
+						"baseItem": "wrath maul|grimhollowpg24",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Xiphos",
+						"source": "ArcanumWorldsOdysseyoftheDragonlords",
+						"page": 334,
+						"type": "M",
+						"rarity": "none",
+						"weight": 1,
+						"value": 200,
+						"weaponCategory": "simple",
+						"property": [
+							"F",
+							"L",
+							"T"
+						],
+						"range": "20/60",
+						"dmg1": "1d4",
+						"dmgType": "P",
+						"dagger": true,
+						"weapon": true,
+						"entries": [
+							"This double-edged dagger is very common among rank-and-file soldiers. Xiphos have straight, leaf-shaped blades, which are excellent for thrusting and piercing."
+						]
+					},
+					"specificVariant": {
+						"name": "Xiphos of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 1,
+						"weaponCategory": "simple",
+						"property": [
+							"F",
+							"L",
+							"T"
+						],
+						"range": "20/60",
+						"dmg1": "1d4",
+						"dmgType": "P",
+						"dagger": true,
+						"weapon": true,
+						"entries": [
+							"This double-edged dagger is very common among rank-and-file soldiers. Xiphos have straight, leaf-shaped blades, which are excellent for thrusting and piercing."
+						],
+						"baseItem": "xiphos|arcanumworldsodysseyofthedragonlords",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Yklwa",
+						"source": "ToA",
+						"page": 32,
+						"type": "M",
+						"rarity": "none",
+						"weight": 3,
+						"value": 100,
+						"weaponCategory": "simple",
+						"property": [
+							"T"
+						],
+						"range": "10/30",
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [
+							"A yklwa (pronounced YICK-ul-wah) is a simple melee weapon that is the traditional weapon of Chultan warriors. A yklwa consists of a 3-foot wooden shaft with a steel or stone blade up to 18 inches long. Although it has the thrown weapon property, the yklwa is not well balanced for throwing."
+						]
+					},
+					"specificVariant": {
+						"name": "Yklwa of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 3,
+						"weaponCategory": "simple",
+						"property": [
+							"T"
+						],
+						"range": "10/30",
+						"dmg1": "1d8",
+						"dmgType": "P",
+						"weapon": true,
+						"entries": [
+							"A yklwa (pronounced YICK-ul-wah) is a simple melee weapon that is the traditional weapon of Chultan warriors. A yklwa consists of a 3-foot wooden shaft with a steel or stone blade up to 18 inches long. Although it has the thrown weapon property, the yklwa is not well balanced for throwing."
+						],
+						"baseItem": "yklwa|toa",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				},
+				{
+					"base": {
+						"name": "Zulaat",
+						"source": "Psions Primer",
+						"page": 132,
+						"type": "M",
+						"rarity": "none",
+						"weight": 10,
+						"value": 15000,
+						"weaponCategory": "martial",
+						"property": [
+							"Double",
+							"R",
+							"2H",
+							"S"
+						],
+						"dmg1": "2d4",
+						"dmg2": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"When wielding a zulaat, at the start of your turn, you must choose for the weapon to have either the Reach or the Double weapon property (see sidebar) until the start of your next turn. While a zulaat has the Reach property, it deals 2d4 slashing damage on a hit, and while it has the Double property, it deals 1d6 slashing damage on a hit."
+								]
+							}
+						],
+						"fluff": {
+							"entries": [
+								{
+									"type": "entries",
+									"entries": [
+										"A zulaat is a martial weapon developed by the Unity of Riedra. These weapons are normally forged of steel, but Chosen and Inspired warriors often carry zulaats created from sentira or crysteel. A zulaat is a double-ended weapon, comprised of a long central haft and a glaive's head at each end, and weights 10 pounds if made from steel or crysteel (or 9 pounds if made from sentira). It has the Two-handed and Special weapon properties.",
+										"Zulaats are supplied to soldiers in Riedra, not sold, and are exceptionally rare in Khorvairian markets—those found are typically contraband snuck outside of Riedra by a band of smugglers known as the Dream Merchants. Such zulaats, typically of the mundane steel variety, might be purchased (where available) for 150 gp."
+									]
+								}
+							]
+						}
+					},
+					"specificVariant": {
+						"name": "Zulaat of the Heart's Desire",
+						"source": "GHTAEBD",
+						"type": "M",
+						"rarity": "uncommon",
+						"weight": 10,
+						"weaponCategory": "martial",
+						"property": [
+							"Double",
+							"R",
+							"2H",
+							"S"
+						],
+						"dmg1": "2d4",
+						"dmg2": "1d6",
+						"dmgType": "S",
+						"weapon": true,
+						"entries": [
+							{
+								"type": "entries",
+								"name": "Special",
+								"entries": [
+									"When wielding a zulaat, at the start of your turn, you must choose for the weapon to have either the Reach or the Double weapon property (see sidebar) until the start of your next turn. While a zulaat has the Reach property, it deals 2d4 slashing damage on a hit, and while it has the Double property, it deals 1d6 slashing damage on a hit."
+								]
+							}
+						],
+						"fluff": {
+							"entries": [
+								{
+									"type": "entries",
+									"entries": [
+										"A zulaat is a martial weapon developed by the Unity of Riedra. These weapons are normally forged of steel, but Chosen and Inspired warriors often carry zulaats created from sentira or crysteel. A zulaat is a double-ended weapon, comprised of a long central haft and a glaive's head at each end, and weights 10 pounds if made from steel or crysteel (or 9 pounds if made from sentira). It has the Two-handed and Special weapon properties.",
+										"Zulaats are supplied to soldiers in Riedra, not sold, and are exceptionally rare in Khorvairian markets—those found are typically contraband snuck outside of Riedra by a band of smugglers known as the Dream Merchants. Such zulaats, typically of the mundane steel variety, might be purchased (where available) for 150 gp."
+									]
+								}
+							]
+						},
+						"baseItem": "zulaat|psions primer",
+						"page": 324,
+						"srd52": true,
+						"basicRules2024": true,
+						"classFeatures": [
+							"replicate magic item|artificer|efa|2|efa"
+						],
+						"lootTables": [
+							"Armaments - Uncommon|GHTAEBD"
+						],
+						"genericVariant": {
+							"name": "Weapon of the Heart's Desire",
+							"source": "GHTAEBD"
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Nightmare Staff",
+			"source": "GHTAEBD",
+			"page": 32,
+			"referenceSources": [
+				"CM",
+				"PaBTSO",
+				"TTP",
+				"WDH"
+			],
+			"type": "M",
+			"rarity": "uncommon",
+			"reqAttune": true,
+			"weight": 4,
+			"weaponCategory": "simple",
+			"property": [
+				"V"
+			],
+			"dmg1": "1d6",
+			"dmgType": "B",
+			"dmg2": "1d8",
+			"recharge": "dusk",
+			"rechargeAmount": 3,
+			"charges": 3,
+			"staff": true,
+			"entries": [
+				"This twisted {@item staff|PHB} is created from the remains of a marra. It has 3 charges and regains its expended charges daily at dusk. When a creature you can see within 60 feet of you damages you while you hold this {@item staff|PHB}, you can take a Reaction to expend 1 of the {@item staff|PHB}'s charges to force the creature to make a DC 13 Intelligence saving throw. On a failure, the creature sees a phantasm that causes it to have the {@condition Frightened|XPHB} condition until the end of its next turn. If the creature is already {@condition Frightened|XPHB}, it also takes {@damage 2d6} Psychic damage."
+			]
+		}
+	],
+	"monster": [
+		{
+			"name": "Strangleshade",
+			"source": "GHTAEBD",
+			"page": 32,
+			"size": [
+				"M"
+			],
+			"type": "fey",
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 33,
+				"formula": "6d6 + 12"
+			},
+			"speed": {
+				"walk": 30,
+				"fly": 30
+			},
+			"str": 8,
+			"dex": 16,
+			"con": 14,
+			"int": 8,
+			"wis": 12,
+			"cha": 8,
+			"save": {
+				"dex": "+2"
+			},
+			"skill": {
+				"stealth": "+5"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 11,
+			"resist": [
+				"necrotic",
+				"poison"
+			],
+			"vulnerable": [
+				"radiant"
+			],
+			"languages": [
+				"Sylvan and one other language"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"name": "Borne of Darkness",
+					"entries": [
+						"When the Strangleshade kills a creature, the body radiates Dim Light in a 10-foot radius for 1 minute. If, at the end of this time, the body is not in a brightly lit area, a Strangleshade emerges from the body's shadow."
+					]
+				},
+				{
+					"name": "Strangling Grapple",
+					"entries": [
+						"A creature {@condition Restrained|XPHB} by the Strangleshade at the start of their turn takes 2 ({@damage 1d4}) Necrotic damage and suffocates, gaining one level of {@condition Exhaustion|XPHB}. The creature can breathe again if they are no longer {@condition Restrained|XPHB} by the Strangleshade."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The Strangleshade makes two Tentacle attacks. If both attacks hit the same target, the target is {@condition Restrained|XPHB} (escape {@dc 13})."
+					]
+				},
+				{
+					"name": "Tentacle",
+					"entries": [
+						"{@atkr m} {@hit 5}, reach 10 ft. {@h}6 ({@damage 1d6 + 3}) Bludgeoning damage plus 2 ({@damage 1d4}) Necrotic damage. The Strangleshade can't use this action while Restraining a creature."
+					]
+				},
+				{
+					"name": "Shadow Bolt",
+					"entries": [
+						"{@atkr r} {@hit 5}, range 60 ft. {@h}8 ({@damage 1d10 + 3}) Necrotic damage."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Quick Hide",
+					"entries": [
+						"The Strangleshade uses the Hide action if in an area of Dim Light or {@spell Darkness|PHB}."
+					]
+				}
+			],
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"Multiattack",
+				"Tentacles"
+			],
+			"languageTags": [
+				"S",
+				"X"
+			],
+			"damageTags": [
+				"B",
+				"N"
+			],
+			"miscTags": [
+				"AOE",
+				"MA",
+				"RA",
+				"RCH"
+			],
+			"conditionInflict": [
+				"exhaustion",
+				"restrained"
+			]
+		}
+	],
+	"feat": [],
+	"spell": []
+}

@@ -1,0 +1,282 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "GHTAEFC",
+				"abbreviation": "GHTAEFC",
+				"full": "Grim Hollow Transformed - Adventures in Etharis - Fires of Castinella",
+				"version": "1",
+				"authors": [
+					"Ghostfire Gaming"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"item": [
+		{
+			"name": "Banner of Valor",
+			"source": "GHTAEFC",
+			"page": 29,
+			"type": "SC|DMG",
+			"rarity": "very rare",
+			"entries": [
+				"At the center of this eight-foot pole is a riveted steel buckler, a means of protection for the inquisition knight who receives it. Affixed to it is a hanging custom banner. The front depicts the knight's unique sigil.",
+				"This honorific belonged to the Gnaardryn, a renowned warrior of the Arcanist Inquisition. On the backdrop of this deep-red banner is an image of a charred hand surrounded in an aura of flame. On its back is an embroidered magical scripture, imbued with the power of the {@spell Haste} spell. Once per day, you can use an Action to cast {@spell Haste} from the banner on an ally you can see within 30 ft."
+			],
+			"attachedSpells": [
+				"haste"
+			],
+			"miscTags": [
+				"CNS"
+			]
+		}
+	],
+	"monster": [
+		{
+			"name": "Arcane Apprentice",
+			"source": "GHTAEFC",
+			"page": 30,
+			"size": [
+				"S",
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"wizard"
+				]
+			},
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				15
+			],
+			"hp": {
+				"average": 49,
+				"formula": "9d8 + 9"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 9,
+			"dex": 14,
+			"con": 12,
+			"int": 16,
+			"wis": 12,
+			"cha": 10,
+			"save": {
+				"int": "+2",
+				"wis": "+2"
+			},
+			"skill": {
+				"arcana": "+5",
+				"perception": "+3"
+			},
+			"passive": 13,
+			"languages": [
+				"Any two languages"
+			],
+			"cr": "2",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"The arcane apprentice casts one of the following spells, using Intelligence as the spellcasting ability (spell save {@dc 13}, {@hit 5} to hit with spell attacks):"
+					],
+					"will": [
+						"{@spell Mage Hand}",
+						"{@spell Prestidigitation}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell Disguise Self}",
+							"{@spell Ice Knife|XGE}",
+							"{@spell Mage Armor} (included in AC)",
+							"{@spell Thunderwave}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"name": "Arcane Burst",
+					"entries": [
+						"{@atkr m,r} {@hit 5}, reach 5 ft. or range 120 ft. {@h}14 ({@damage 2d10 + 3}) Force damage."
+					]
+				}
+			],
+			"damageTags": [
+				"O"
+			],
+			"damageTagsSpell": [
+				"C",
+				"P",
+				"T"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MA",
+				"RA"
+			],
+			"savingThrowForcedSpell": [
+				"constitution",
+				"dexterity"
+			]
+		},
+		{
+			"name": "Gnaardryn of The Red Banner",
+			"source": "GHTAEFC",
+			"page": 34,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"dragonborn"
+				]
+			},
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"{@item chain mail|PHB}",
+						"{@item shield|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 65,
+				"formula": "10d8 + 20"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 11,
+			"con": 14,
+			"int": 12,
+			"wis": 15,
+			"cha": 13,
+			"skill": {
+				"insight": "+4",
+				"investigation": "+3",
+				"perception": "+4"
+			},
+			"passive": 14,
+			"languages": [
+				"any two languages"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"name": "Arcane Academic",
+					"entries": [
+						"Gnaardryn is studied in magecraft and can read texts and scrolls as a level 3 Wizard. "
+					]
+				},
+				{
+					"name": "Brave",
+					"entries": [
+						"Gnaardryn has advantage on saving throws against being {@condition frightened}."
+					]
+				},
+				{
+					"name": "Discerning",
+					"entries": [
+						"Gnaardryn has advantage on saving throws against illusions."
+					]
+				},
+				{
+					"name": "Mark",
+					"entries": [
+						"When Gnaardryn hits a creature with a melee weapon attack, he marks that creature until the end of his next turn. The mark ends early if Gnaardryn becomes {@condition incapacitated} or dies, or someone else marks the same creature. While the marked creature is within Gnaardryn's reach, it has disadvantage on attack rolls against creatures other than Gnaardryn."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Gnaardryn makes two attacks."
+					]
+				},
+				{
+					"name": "Longsword",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3}) slashing damage, or 8 ({@damage 1d10 + 3}) slashing damage if used with two hands to make a melee attack, and Mark."
+					]
+				},
+				{
+					"name": "Javelin",
+					"entries": [
+						"{@atk mw,rw} {@hit 5} to hit, reach 5 ft. or range 30/120 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage and, if used to make a melee attack, and Mark."
+					]
+				},
+				{
+					"name": "Fire Breath",
+					"entries": [
+						" Dexterity Saving Throw: DC 12, each creature in a 15-foot Cone. Failure: 10 (3d6) Fire damage. Success: Half damage."
+					]
+				},
+				{
+					"name": "Banner of Valor",
+					"entries": [
+						"Once per day, Gnaardryn casts Haste on himself. "
+					]
+				},
+				{
+					"name": "Ring of Jumping",
+					"entries": [
+						"Gnaardryn casts Jump on himself. "
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Marked Control",
+					"entries": [
+						"If a creature subjected to Gnaardryn's Mark moves while within 5 feet of Gnaardryn, Gnaardryn can make a melee attack against that creature. On a hit, the creature's speed drops to 0 until the end of their current turn."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/GHMG/Tokens/InquisitorKnight.webp"
+			},
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"X"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RW",
+				"THW"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		}
+	],
+	"feat": [],
+	"spell": []
+}

@@ -1,0 +1,101 @@
+{
+	"siteVersion": "2.28.0",
+	"table": [
+		{
+			"type": "table",
+			"page": 394,
+			"source": "JKN02",
+			"name": "Outer City Locations",
+			"colStyles": [
+				"col-1 text-center",
+				"col-11"
+			],
+			"rows": [
+				[
+					"d20",
+					"Description"
+				],
+				[
+					"1",
+					"Breakaway meteors demolished this area, leaving only broken cobblestones and toppled ruins riddled with small craters"
+				],
+				[
+					"2",
+					"A makeshift encampment. There's a canvas tent, sleeping bags, and a few improvised barricades ordefences. Embers still burn in the campfire"
+				],
+				[
+					"3",
+					"A deserted alleyway filled with trash, access point to the sewers"
+				],
+				[
+					"4",
+					"A devastated street filled with broken wagons, abandoned vendor stalls, and bones"
+				],
+				[
+					"5",
+					"A cluster of ramshackle taverns"
+				],
+				[
+					"6",
+					"Seedy tenement buildings and rundown shacks"
+				],
+				[
+					"7",
+					"Several workshops surrounded by warehouses"
+				],
+				[
+					"8",
+					"Abandoned store, formerly a front for black-market smuggling. The upper story is collapsed, but the cellar has some illicit goods hidden away"
+				],
+				[
+					"9",
+					"Half-burned restaurant. The menu and prices are still readable. Skeletons slumped over the remains of their last meal"
+				],
+				[
+					"10",
+					"Busted-open sewer grate out of which burst bulging vines leaking a purple puss"
+				],
+				[
+					"11",
+					"Damaged and broken carts from vendors. The carts are covered in tiny holes where burning-hot droplets of meteoric iron burned through"
+				],
+				[
+					"12",
+					"Perfectly normal-looking sewer grates have been replaced with illusory sewer grates that lead directly to the hungry sewer denizens below"
+				],
+				[
+					"13",
+					"A sentient house possessed by the soul of its former occupant"
+				],
+				[
+					"14",
+					"A block of mostly-burned slums. The cheaply made homes collapsed from the shockwave, trapping many inside on that cursed day"
+				],
+				[
+					"15",
+					"A block of two-story townhomes made of brick. Many still stand, though windows have shattered. The sturdiest look like they may have been occupied recently"
+				],
+				[
+					"16",
+					"A small shrine to a local saint. The statue is crooked and the face has been defaced with fresh blood"
+				],
+				[
+					"17",
+					"Several dilapidated workshops with collapsed roofs. Inside can be found many crates and barrels. Somemay contain valuables"
+				],
+				[
+					"18",
+					"Open-air market with many carts and wagons arranged chaotically as residents tried to flee in those final moments"
+				],
+				[
+					"19",
+					"Abandoned docks where river traffic would stop to load and unload goods. Moored to one is the wreck of a half-rotted ship"
+				],
+				[
+					"20",
+					"A monument to a hero of Westemar, around which lie several burned skeletons of townsfolk who sought aid in their final moments"
+				]
+			]
+		}
+	]
+}

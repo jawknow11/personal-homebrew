@@ -1,0 +1,44 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "JKN0101",
+				"abbreviation": "JKN0101",
+				"full": "JKN0101",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"item": [
+		{
+			"name": "Warm Fungal Cloak",
+			"source": "JKN0101",
+			"page": 132,
+			"type": "G|XPHB",
+			"rarity": "none",
+			"weight": 20,
+			"value": 3500,
+			"entries": [
+				"This outfit consists of a heavy fur coat or cloak over layers of wool clothing, as well as a fur-lined hat or hood, goggles, and fur-lined leather boots and gloves. One pound of fungus is sewn into a Warm Fungal Cloak. This fungus can be eaten as food. Once all the fungus is consumed, the cloak becomes a mundane set of {@item Traveler's Clothes|XPHB}.",
+				"While wearing a Warm Fungal Cloak, you can take a {@variantrule Bonus Action|XPHB} to furl or unfurl it. When the cloak is unfurled, it sheds {@variantrule Bright Light|XPHB} in a 5-foot radius and {@variantrule Dim Light|XPHB} for an additional 5 feet.",
+				"When you're wearing Warm Fungal Clothing, you automatically succeed on saving throws against the effects of extreme cold."
+			],
+			"light": [
+				{
+					"bright": 5,
+					"dim": 10
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		}
+	],
+	"monster": [],
+	"feat": []
+}

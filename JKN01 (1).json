@@ -1,0 +1,740 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "JKN01",
+				"abbreviation": "JKN01",
+				"full": "JKN01",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+"item": [
+		{
+			"name": "Breastplate of Terror",
+			"source": "JKN01",
+			"page": 7,
+			"baseItem": "plate armor|PHB",
+			"type": "HA",
+			"rarity": "artifact",
+			"bonusAc": "+2",
+			"entries": [
+				"The adamantine breastplate bears an emblem of a wide, staring eye surrounded by raised rays of glittering mithral. You gain an additional +2 bonus to AC while wearing this armor. Once per day, you can use an {@variantrule Action|XPHB} to force a creature to succeed on a DC 20 Wisdom saving throw or be {@condition Frightened|XPHB} for one round.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Armor of the Watching Master|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Gauntlets of Destruction",
+			"source": "JKN01",
+			"page": 7,
+			"rarity": "artifact",
+			"wondrous": true,
+			"ability": {
+				"str": 2
+			},
+			"entries": [
+				"Each of these spiked steel gauntlets has an embossed image of an eye on its back. Each eye has an emerald for a pupil. While wearing them, you gain a +2 bonus to Strength. Once per {@variantrule Short Rest|XPHB}, you can use an {@variantrule Action|XPHB} to allow your next melee attack to ignore bonuses to AC.",
+				"The gauntlets can also be used as a weapon, granting you a Gauntlet melee attack with a +2 bonus to attack, dealing {@damage 1d6 + 2} Bludgeoning damage and {@damage 1d6 + 2} Piercing damage on a hit.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"Armor of the Watching Master"
+					]
+				}
+			]
+		},
+		{
+			"name": "Helm of Wounding Sight",
+			"source": "JKN01",
+			"page": 7,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This steel helmet covers all of the wearer's head but the face. A single huge eye with a crystal pupil is embossed on the helm's forehead.",
+				"Once per {@variantrule Short Rest|XPHB}, you can use a {@variantrule Bonus Action|XPHB} to emit a 60-ft. cone of bright, burning light. Creatures in the cone must make a DC 20 Dexterity saving throw or take {@damage 2d6} Radiant damage and become {@condition Blinded|XPHB} for a number of rounds equal to the Radiant damage taken, or take half damage only on a success.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Armor of the Watching Master|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Mask of Mastery",
+			"source": "JKN01",
+			"page": 7,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This steel half-mask covers only the lower face. Over the wearer's mouth, an emblem depicting a large eye with a crystal for its pupil stares forth.",
+				"You have a +3 bonus to {@skill Intimidation|XPHB}. Once per day, you can use a {@variantrule Bonus Action|XPHB} to cast {@spell Command|XPHB} without expending a spell slot. Unlike a normal use of the {@spell Command|XPHB} spell, this version does not require the target to be able to understand you.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Armor of the Watching Master|JKN01}"
+					]
+				}
+			],
+			"attachedSpells": [
+				"command|xphb"
+			]
+		},
+		{
+			"name": "Bracers of Aerial Combat",
+			"source": "JKN01",
+			"page": 7,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"Each of these fine steel bracers is inlaid with a golden image of a swooping manticore. While wearing them, you gain a +1 bonus to attack rolls if either you or your target is airborne.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Array of the Manticore|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Gloves of Endless Javelins",
+			"source": "JKN01",
+			"page": 7,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This pair of black leather gloves is set with golden studs, each embossed with the image of a manticore's head. When you activate these gloves as a free action, a +1 {@item javelin|XPHB} made of pure force appears in your hand. A {@item javelin|XPHB} created by the gloves lasts until you resolve an attack with it or until the end of your turn, whichever comes first.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Array of the Manticore|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Medallion of Aerial Defense",
+			"source": "JKN01",
+			"page": 7,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This medallion is composed of a manticore's head and wings exquisitely crafted in gold and hung from a black leather band. While wearing it, you have {@variantrule Resistance|XPHB} to ranged attacks so long as either you or your attacker is airborne.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Array of the Manticore|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Winged Vest",
+			"source": "JKN01",
+			"page": 7,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This black leather vest is decorated with fine black scales and has a pair of dragonlike wings folded against its back. Once per {@variantrule Short Rest|XPHB}, you can activate the vest as a {@variantrule Bonus Action|XPHB} to gain a Fly speed of 60 ft. for 30 seconds.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Array of the Manticore|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Claw Gloves",
+			"source": "JKN01",
+			"page": 7,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"These gloves are made from tiger skin and fitted with sharp steel claws on the end of each finger. While wearing them you can make two attacks with them as a {@variantrule Bonus Action|XPHB}. The attack has a +0 bonus to hit and deals {@damage 1d6} Slashing damage on a successful hit. If you make this attack as a normal {@action Attack|XPHB} action, you can make a second attack as a free action.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Garb of the Hunting Cat|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Mantle of the Predator",
+			"source": "JKN01",
+			"page": 9,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This short, flexible cape is made from tiger skin and feels warm to the touch. It grants you a +3 bonus to {@skill Stealth|XPHB}. If you do not have the Sneak Attack ability, this cape grants it to you. If you already have that ability, you deal an additional {@damage 1d6} damage with it.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Garb of the Hunting Cat|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Mask of the Tiger",
+			"source": "JKN01",
+			"page": 9,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This steel mask is covered with tiger skin and fitted with actual tiger teeth. It allows you to make a Bite attack as a {@variantrule Bonus Action|XPHB} or a {@variantrule Reaction|XPHB}. You make this attack with a +0 bonus and deal {@damage 1d6} Piercing damage on a successful hit. In addition, you gain a +2 bonus to {@skill Survival|XPHB} and {@sense Darkvision|XPHB} out to a distance of 60 ft.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Garb of the Hunting Cat|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Ring of the Tiger's Eye",
+			"source": "JKN01",
+			"page": 9,
+			"type": "RG|XDMG",
+			"rarity": "artifact",
+			"entries": [
+				"This brass ring has a stone set into it which appears to have been an actual tiger's eye, enchanted and turned to stone. This is the rumored fourth piece of the set, the one no one has confirmed to exist. Such a small, humble thing. What power could there be in this?",
+				"You gain a +1 bonus to {@skill Perception|XPHB}.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Garb of the Hunting Cat|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Bands of Blood Rage",
+			"source": "JKN01",
+			"page": 10,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"These armbands are made from red gold studded with tiny rubies. Dozens of needlesharp spikes extend slightly from the inside of the bands. While wearing the armbands, you have a -1 penalty to max HP.",
+				"Once per {@variantrule Short Rest|XPHB}, you can activate the Blood Rage ability as a free action. You and any willing ally within 30 ft. can enter a rage for 5 rounds. Unlike a Barbarian's rage, Blood Rage can't be ended except by going {@condition Unconscious|XPHB}, being the target of a {@spell Calm Emotions|XPHB} spell, or exiting combat, and Blood Rage does not prevent you from casting spells or {@status Concentration|XPHB|Concentrating} on them.",
+				"While in a Blood Rage, you gain a +3 damage bonus to melee attacks, but you also take 3 damage at the end of each turn. If you are a Sorcerer or you have draconic blood, you also gain a +3 damage bonus to spell attacks while in a Blood Rage.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Instruments of the Blood Gift|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Barbs of Retribution",
+			"source": "JKN01",
+			"page": 10,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"These barbed chains are forged of reddish metal. While you wear the barbs, you have a -1 penalty to max HP. You can expend a Sorcerer spell slot of 2nd level or higher to force an enemy within 30 ft. to reroll a saving throw that just succeeded, with a penalty equal to the level of the spell slot expended. If you have draconic blood, you can instead sacrifice 5 or more HP to activate this ability. The rerolled save is made with a penalty of -1 for every 5 HP sacrificed (maximum -9).",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Instruments of the Blood Gift|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Blood Claw Choker",
+			"source": "JKN01",
+			"page": 10,
+			"rarity": "artifact",
+			"wondrous": true,
+			"ability": {
+				"con": 2
+			},
+			"entries": [
+				"This unusual device appears to be some sort of amulet worn as a choker necklace. However, sharp barbs point inward, and look capable of shredding muscle and flesh. While you wear the choker, you have a -1 penalty to max HP and a +2 bonus to Constitution.",
+				"Once per {@variantrule Short Rest|XPHB}, take X damage to regain a Sorcerer spell slot of up to 5th level, where X is equal to twice the level of the regained spell slot.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"Array"
+					]
+				}
+			]
+		},
+		{
+			"name": "Belt of the Wide Earth",
+			"source": "JKN01",
+			"page": 11,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"Made of thick leather, this belt is covered in cracks and fissures reminiscent of dry earth and fastened by a large, obsidian buckle. While wearing it, your carrying capacity is doubled. Twice per day, you can expend a spell slot of 5th level or higher to cast {@spell Teleport|XPHB}; if you do so while wearing the full raiment, a pillar of fire appears to strike down from the sky to engulf you and anyone else being transported. When the flame dissipates, you and your fellow travelers are long gone.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Raiment of the Four|JKN01}"
+					]
+				}
+			],
+			"attachedSpells": [
+				"teleport|xphb"
+			]
+		},
+		{
+			"name": "Gloves of the Starry Sky",
+			"source": "JKN01",
+			"page": 11,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"These supple gloves are velvet black. In their darkness, stars seem to swim. While wearing them, you know the {@spell Light|XPHB} cantrip. In addition, once per {@variantrule Short Rest|XPHB} you can expend a spell slot to cast {@spell Magic Missile|XPHB} at a level one higher than the expended spell slot. The missiles of the spell, when cast in this way, appear as tiny falling stars.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Raiment of the Four|JKN01}"
+					]
+				}
+			],
+			"attachedSpells": [
+				"magic missile|xphb"
+			]
+		},
+		{
+			"name": "Goggles of the Golden Sun",
+			"source": "JKN01",
+			"page": 11,
+			"conditionImmune": [
+				"blinded|xphb"
+			],
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"The reflective gold lenses of these goggles are gripped in thick midnight blue steel wrapped in leather. While wearing them, you are immune to being {@condition Blinded|XPHB}. Once per {@variantrule Short Rest|XPHB} you can expend a spell slot of 3rd level or higher to cast {@spell Fireball|XPHB} at a level one higher than the expended spell slot. This version of the spell creates a fireball that appears as a hurtling, exploding comet.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Raiment of the Four|JKN01}"
+					]
+				}
+			],
+			"attachedSpells": [
+				"fireball|xphb"
+			]
+		},
+		{
+			"name": "Periapt of the Sullen Sea",
+			"source": "JKN01",
+			"page": 11,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This sea-blue gem seems to shiver and flow, as a drop of seawater barely able to maintain its shape. While wearing it, you can hold your breath for up to 12 hours. Twice per day, you can expend a spell slot of 4th level or higher to cast {@spell Freedom of Movement|XPHB} at a level on higher than the expended spell slot.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Raiment of the Four|JKN01}"
+					]
+				}
+			],
+			"attachedSpells": [
+				"freedom of movement|xphb"
+			]
+		},
+		{
+			"name": "Bracers of Lightning",
+			"source": "JKN01",
+			"page": 12,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"Your melee attacks deal{@dice  + 1d6} bonus Lightning damage.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Raiment of the Stormwalker|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Cloudwalker Anklets",
+			"source": "JKN01",
+			"page": 12,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"While wearing these anklets, you can tread on air as if on solid ground, with a maximum angle of 45 degrees. Moving upward is treated as {@variantrule Difficult Terrain|XPHB}.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Raiment of the Stormwalker|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Robe of Thunder",
+			"source": "JKN01",
+			"page": 12,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This silk robe roils with the colors of storm clouds, constantly shifting in shade and hue. While wearing it you have {@variantrule Resistance|XPHB} to Force damage.",
+				"If you attempt a save to take half damage from a source that would deal Force damage, you instead take no damage on a success and half damage only on a failure.",
+				"If a creature deals damage to you while within 5 ft., you can use your {@variantrule Reaction|XPHB} to make a melee spell attack on that creature with {@variantrule Advantage|XPHB}. On a successful hit, you deal {@damage 2d6} Force damage.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Raiment of the Stormwalker|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Stormfire Ring",
+			"source": "JKN01",
+			"page": 12,
+			"type": "RG|XDMG",
+			"rarity": "artifact",
+			"entries": [
+				"This ring of faceted clear crystal contains a faint blue-white glow. While wearing it, five times per day, you can cast {@spell Faerie Fire|XPHB} without using a spell slot. Whenever you cast {@spell Faerie Fire|XPHB}, either through this property or otherwise, affected enemies take {@damage 1d6} Lightning damage on each of their turns for the duration.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Raiment of the Stormwalker|JKN01}"
+					]
+				}
+			],
+			"attachedSpells": [
+				"faerie fire|xphb"
+			]
+		},
+		{
+			"name": "Badge of Valor",
+			"source": "JKN01",
+			"page": 12,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"You and your allies make saving throws against becoming {@condition Frightened|XPHB} with {@variantrule Advantage|XPHB}. If you do not have the Bardic Inspiration ability, you gain the ability as if you were a 1st level Bard. If you do have this ability, you gain an additional use of it per day.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Regalia of the Hero|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Helm of Tactics",
+			"source": "JKN01",
+			"page": 12,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"You and allies within 60 ft. gain a +1 bonus on melee attack rolls against creatures who are within 5 ft. of at least one other non-Incapacitated ally of yours.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Regalia of the Hero|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Horn of Resilience",
+			"source": "JKN01",
+			"page": 12,
+			"baseItem": "horn|phb",
+			"type": "INS",
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"Once per day you can blow the horn to give all allies {@variantrule Resistance|XPHB} to damage for 3 rounds, so long as they remain within 30 ft. of you. If you do not have the Bardic Inspiration ability, you gain the ability as if you were a 1st level Bard. If you do have this ability, you gain an additional use of it per day.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Regalia of the Hero|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Crown of Flames",
+			"source": "JKN01",
+			"page": 12,
+			"rarity": "artifact",
+			"wondrous": true,
+			"ability": {
+				"cha": 1
+			},
+			"entries": [
+				"The tines of this gem-encrusted crown are twisted and sharp, like a flames frozen in gold. You gain a +1 bonus to Charisma. Once per day, you can cast {@spell Fire Shield|XPHB} without using a spell slot or material components.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Regalia of the Phoenix|JKN01}"
+					]
+				}
+			],
+			"attachedSpells": [
+				"fire shield|xphb"
+			]
+		},
+		{
+			"name": "Phoenix Cloak",
+			"source": "JKN01",
+			"page": 12,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This cloak is covered in paper-thin feathers of solid gold and strewn with tiny rubies. Despite its material, it feels as light as cloth and flows on the wind like silk. While wearing it, you have a Fly speed equal to your speed.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Regalia of the Phoenix|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Raptor's Mask",
+			"source": "JKN01",
+			"page": 12,
+			"conditionImmune": [
+				"blinded|xphb"
+			],
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This golden half-mask has a large, sharp beak and feathery flanges of gold that sweep away from the eyes. Each eyehole is covered by a large ruby that gleams with an inner light. While wearing it, you gain a +3 bonus to {@skill Perception|XPHB} and are immune to being {@condition Blinded|XPHB}.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Regalia of the Phoenix|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Talon Scepter",
+			"source": "JKN01",
+			"page": 12,
+			"baseItem": "mace|xphb",
+			"type": "M|XPHB",
+			"rarity": "artifact",
+			"weight": 4,
+			"weaponCategory": "simple",
+			"mastery": [
+				"Sap|XPHB"
+			],
+			"dmg1": "1d6",
+			"dmgType": "B",
+			"bonusWeapon": "+3",
+			"entries": [
+				"The head of this golden scepter is wrought in the shape of an eagle's claw. The talons seem to be made of rubies, and a flame motif adorns the entire length of the item. You have a +3 bonus to attack and damage rolls made with this weapon.",
+				{
+					"type": "entries",
+					"name": "Gaze of the Phoenix",
+					"entries": [
+						"You can use an {@variantrule Action|XPHB} to make a ranged spell attack against a target you can see within 30 ft. You make the attack with a +1 bonus. On a hit you deal {@damage 1d6} Fire damage."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Regalia of the Phoenix|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Badge of Glory",
+			"source": "JKN01",
+			"page": 14,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This ornate platinum badge is set with two large cabochon aquamarines. Your melee weapon attacks deal an additional +X Radiant damage to Evil-aligned creatures, where X is half your character level.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Vestments of Divinity|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Cord of Favor",
+			"source": "JKN01",
+			"page": 14,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This silver cord is worn about the body as a belt. You have a +3 bonus to {@skill Insight|XPHB}. Once per {@variantrule Short Rest|XPHB}, you can expend a spell slot to cast {@spell Divine Favor|XPHB}, adding an additional {@damage 1d4} damage to its effect for each level about the first of the expended spell slot. If the target is not Evil-aligned, the spell has no effect.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Vestments of Divinity|JKN01}"
+					]
+				}
+			],
+			"attachedSpells": [
+				"divine favor|xphb"
+			]
+		},
+		{
+			"name": "Ephod of Authority",
+			"source": "JKN01",
+			"page": 14,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"Add 1 to the save DC for your Turn Undead attempts. If you are not a Cleric of 5th level or higher, you gain the ability to Turn Undead as if you were a Cleric of 5th level.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Vestments of Divinity|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Lenses of Revelation",
+			"source": "JKN01",
+			"page": 14,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"These glasses have a translucent silver sheen to them. While wearing them, you see all creatures as if they have a faint aura, colored based on their nature: red for Evil, green for Good, and white for Neutral. Any effect that would prevent a creature's alignment being detected by a spell also masks it from the lenses.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Vestments of Divinity|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Phylactery of Virtue",
+			"source": "JKN01",
+			"page": 14,
+			"resist": [
+				"necrotic"
+			],
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This small black leather box attaches to two leather straps worn around the brow. Inside the box is a parchment of sacred prayers. While wearing it, you are Resistant to Necrotic damage. In addition, you can use a spell slot of 4th level or higher to cast {@spell Death Ward|XPHB}.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Vestments of Divinity|JKN01}"
+					]
+				}
+			],
+			"attachedSpells": [
+				"death ward|xphb"
+			]
+		},
+		{
+			"name": "Choker of Life Protection",
+			"source": "JKN01",
+			"page": 14,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This slim black leather collar is set with three golden stones the size of small grapes. While wearing it you gain a +5 bonus to AC against attacks made by undead.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Wraith’s Woe|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Cloak of Wraith Stalking",
+			"source": "JKN01",
+			"page": 14,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This black cloak bears small golden sun and skull emblems around its collar and hems. While wearing it, you have {@variantrule Advantage|XPHB} on Stealth checks against undead creatures, and undead creatures have {@variantrule Disadvantage|XPHB} on Perception checks against you.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Wraith’s Woe|JKN01}"
+					]
+				}
+			]
+		},
+		{
+			"name": "Gauntlets of Ghost Stalking",
+			"source": "JKN01",
+			"page": 14,
+			"rarity": "artifact",
+			"wondrous": true,
+			"entries": [
+				"This pair of heavy, black leather gloves bears suns and skulls of gold on the knuckles and around each wrist. You make attack rolls against undead creatures with {@variantrule Advantage|XPHB}. Your melee attacks against undead creatures deal an additional {@damage 1d6} damage.",
+				{
+					"type": "entries",
+					"name": "Set:",
+					"entries": [
+						"{@feat Wraith’s Woe|JKN01}"
+					]
+				}
+			]
+		}
+	]
+}

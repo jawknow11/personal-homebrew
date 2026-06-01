@@ -1,0 +1,876 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "JKN02",
+				"abbreviation": "JKN02",
+				"full": "Omniverse",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"feat": [
+		{
+			"name": "Marked Cutter - Communals",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Comrades. You have {@variantrule Advantage|XPHB} on all Knowledge skill checks. If you're in combat in Sigil, on Bytopia, or anywhere that a Comrade is near, the faction will assist you to the best of its ability."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Ring Givers (monk)",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Ring Givers. You gain two Ki points."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Ring Givers (non-monk)",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Ring Givers. Choose one of the Monk abilities Flurry of Blows, Patient Defense, or Step of the Wind. You have one Ki point, replenishing each dawn, which can be spent on that ability."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Sign of One",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Signers. You have {@variantrule Advantage|XPHB} on saving throws against Illusion spells. If an Illusion spell would normally not give you a saving throw, you get one."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Society of Sensation",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Sensates. You have {@spell Darkvision|XPHB} to a distance of 60 ft. You have {@variantrule Proficiency|XPHB} in {@skill Perception|XPHB}. You have {@variantrule Advantage|XPHB} on saving throws against becoming {@condition Poisoned|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Transcendent Order",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Ciphers. You have {@variantrule Advantage|XPHB} and a +1 bonus to {@variantrule Initiative|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Zactars",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Zactars. You have {@variantrule Advantage|XPHB} on saving throws against being moved, including against being moved to another plane (e.g. {@spell Banishment|XPHB}), against your will."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Athar",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Lost. You have {@spell Resistance|PHB} to damage from divine spells and Advantage on saving throws against divine spells."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Believers of the Source",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Godsmen. You have Proficiency in Persuasion."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Xaositects",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Chaosmen. Each dawn, roll {@dice 1d20}. Use the result to determine which other faction's bonus you have for the day."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 1",
+					"entries": [
+						"Athar. You have {@spell Resistance|PHB} to damage from divine spells and Advantage on saving throws against divine spells."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 2",
+					"entries": [
+						"Believers of the Source. You have Proficiency in Persuasion."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 3",
+					"entries": [
+						"Bleak Cabal. You have Advantage on saving throws against mind-affecting spells, effects, and conditions, as well as those which force a certain behavior (such as {@spell Otto's Irresistible Dance|PHB} or {@spell Tasha's Hideous Laughter|PHB})."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 4",
+					"entries": [
+						"Communals. You have Advantage on all Knowledge skill checks. If you're in combat in Sigil, on Bytopia, or anywhere that a Comrade is near, the faction will assist you to the best of its ability."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 5",
+					"entries": [
+						"Doomguard. You have Proficiency with a weapon of your choice. You can change this to a different proficiency each time you level up."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 6",
+					"entries": [
+						"Dustmen. Unintelligent undead ignore you unless you attempt to harm them. Intelligent undead are generally predisposed not to harm you unless you attempt to harm them. This restriction does not apply to your companions."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 7",
+					"entries": [
+						"Fated. You gain Proficiency in one skill of your choice or with two tools of your choice."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 8",
+					"entries": [
+						"Fraternity of Order. You learn three Languages of your choice."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 9",
+					"entries": [
+						"Free League. You have Advantage and +1 bonus on saves against mind-affecting spells, effects, and conditions. If such an effect normally would not have a saving throw, you gain one."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 10",
+					"entries": [
+						"Harmonium. You learn the {@spell Charm Person|PHB} spell and can cast it once per day without using a spell slot or components."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 11",
+					"entries": [
+						"Incanterium. You learn a 1st- or 2nd-level Enchantment spell and can cast it once per day without using a spell slot or components. You can cast *Identify* as a Ritual at will."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 12",
+					"entries": [
+						"Mercykillers. You learn the {@spell Zone of Truth|PHB} spell and can cast it once per day without using a spell slot or components."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 13",
+					"entries": [
+						"Mind's Eye. You have Proficiency in Insight."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 14",
+					"entries": [
+						"Revolutionary League. Choose one of the other factions' bonuses. You have that bonus for the rest of the day."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 15",
+					"entries": [
+						"Ring Giver. If you are a Monk, you have two additional Ki points per day. If you are not a Monk, choose one of the Monk abilities Flurry of Blows, Patient Defense, or Step of the Wind. You have one Ki point, replenishing each dawn, which can be spent on that ability."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 16",
+					"entries": [
+						"Sign of One. You have Advantage on saving throws against Illusion spells. If an Illusion spell would normally not give you a saving throw, you get one."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 17",
+					"entries": [
+						"Society of Sensation. You have {@spell Darkvision|PHB} to a distance of 60 ft. You have Proficiency in perception. You have Advantage on saving throws against becoming {@condition Poisoned|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 18",
+					"entries": [
+						"Transcendent Order. You have Advantage and a +1 bonus to Initiative."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 19",
+					"entries": [
+						"Zactars. You have Advantage on saving throws against being moved, including being moved to another plane (e.g. {@spell Banishment|PHB}), against your will."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 20",
+					"entries": [
+						"Reroll."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Revolutionary League",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Anarchists. Each dawn, choose one of the other factions' bonuses. For the rest of the day, you gain that bonus."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Athar",
+					"entries": [
+						"You have {@spell Resistance|PHB} to damage from divine spells and Advantage on saving throws against divine spells."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Believers of the Source",
+					"entries": [
+						"You have Proficiency in Persuasion."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Bleak Cabal",
+					"entries": [
+						"You have Advantage on saving throws against mind-affecting spells, effects, and conditions, as well as those which force a certain behavior (such as {@spell Otto's Irresistible Dance|PHB} or {@spell Tasha's Hideous Laughter|PHB})."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Communals",
+					"entries": [
+						"You have Advantage on all Knowledge skill checks. If you're in combat in Sigil, on Bytopia, or anywhere that a Comrade is near, the faction will assist you to the best of its ability."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Doomguard",
+					"entries": [
+						"You have Proficiency with a weapon of your choice. You can change this to a different proficiency each time you level up."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Dustmen",
+					"entries": [
+						"Unintelligent undead ignore you unless you attempt to harm them. Intelligent undead are generally predisposed not to harm you unless you attempt to harm them. This restriction does not apply to your companions."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Fated",
+					"entries": [
+						"You gain Proficiency in one skill of your choice or with two tools of your choice."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Fraternity of Order",
+					"entries": [
+						"You learn three Languages of your choice."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Free League",
+					"entries": [
+						"You have Advantage and +1 bonus on saves against mind-affecting spells, effects, and conditions. If such an effect normally would not have a saving throw, you gain one."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Harmonium",
+					"entries": [
+						"You learn the {@spell Charm Person|PHB} spell and can cast it once per day without using a spell slot or components."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Incanterium",
+					"entries": [
+						"You learn a 1st- or 2nd-level Enchantment spell and can cast it once per day without using a spell slot or components. You can cast *Identify* as a Ritual at will."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Mercykillers",
+					"entries": [
+						"You learn the {@spell Zone of Truth|PHB} spell and can cast it once per day without using a spell slot or components."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Mind's Eye",
+					"entries": [
+						"You have Proficiency in Insight."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Ring Giver",
+					"entries": [
+						"If you are a Monk, you have two additional Ki points per day. If you are not a Monk, choose one of the Monk abilities Flurry of Blows, Patient Defense, or Step of the Wind. You have one Ki point, replenishing each dawn, which can be spent on that ability."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Sign of One",
+					"entries": [
+						"You have Advantage on saving throws against Illusion spells. If an Illusion spell would normally not give you a saving throw, you get one."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Society of Sensation",
+					"entries": [
+						"You have {@spell Darkvision|PHB} to a distance of 60 ft. You have Proficiency in perception. You have Advantage on saving throws against becoming {@condition Poisoned|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Transcendent Order",
+					"entries": [
+						"You have Advantage and a +1 bonus to Initiative."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Xaositects",
+					"entries": [
+						"Roll {@dice 1d20}. Use the result to determine which other faction's bonus you have for the day."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Zactars",
+					"entries": [
+						"You have Advantage on saving throws against being moved, including being moved to another plane (e.g. {@spell Banishment|PHB}), against your will."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Mind's Eye",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Seekers. You have Proficiency in Insight."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Mercykillers",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the cops. You learn the {@spell Zone of Truth|PHB} spell and can cast it once per day without using a spell slot or components."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Incanterium",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Incanters. You learn a 1st- or 2nd-level Enchantment spell and can cast it once per day without using a spell slot or components. You can cast the {@spell Identify|PHB} spell as a Ritual at will."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Harmonium",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Hardheads. You learn the {@spell Charm Person|PHB} spell and can cast it once per day without using a spell slot or components."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Free League",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Indeps. You have Advantage and +1 bonus on saves against mind-affecting spells, effects, and conditions. If such an effect normally would not have a saving throw, you gain one."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Fraternity of Order",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Guvners. You learn three Languages of your choice."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Fated",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Takers, because you are an asshole. You gain Proficiency in one skill of your choice or with two tools of your choice."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Dustmen",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Dustmen. Unintelligent undead ignore you unless you attempt to harm them. Intelligent undead are generally predisposed not to harm you unless you attempt to harm them. This restriction does not apply to your companions."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Doomguard",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Sinkers. You have Proficiency with a weapon of your choice. You can change this to a different proficiency each time you level up."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Bleak Cabal",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Bleakers. You have Advantage on saving throws against mind-affecting spells, effects, and conditions, as well as those which force a certain behavior (such as {@spell Otto's Irresistible Dance|PHB} or {@spell Tasha's Hideous Laughter|PHB})."
+					]
+				}
+			]
+		},
+		{
+			"name": "Unknown Effect",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have become slightly {@condition clumsy|MonstersOfDrakkenheim}. A few warty growths and small rashes have manifested on your body. When you roll a natural 1 on any roll (of any die) relating to physical activity, you fall {@condition Prone|XPHB}. You have {@variantrule Immunity|XPHB} to Poison damage and nonmagical, non-fungal diseases. Whenever you are healed, the healing is halved."
+					]
+				}
+			]
+		},
+		{
+			"name": "Crowns and Seals - 3pc bonus",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set Feat",
+					"entries": [
+						"While wearing three Crowns and Seals items, you gain a +1 bonus to Diplomacy and Statecraft."
+					]
+				}
+			]
+		},
+		{
+			"name": "Umamish Symbiosis",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": []
+				},
+				{
+					"type": "entries",
+					"name": "Umamish Symbiosis",
+					"entries": [
+						"You have reached a symbiotic accord with the spores of the sentient fungus umamish:",
+						"- You have a +2 bonus to Strength, Dexterity, Constitution, and a spellcasting ability of your choice if you have at least one spellcasting ability.",
+						"- You have access to a multiversal mycelial network (the nature of this network is determined by the DM).",
+						"- When you take 5 or more damage from a melee attack, you release a cloud of umamish spores over a 10-ft. radius. These spores do not affect your allies.",
+						"- You have {@variantrule Proficiency|XPHB} in {@skill Persuasion|XPHB}. If you have {@variantrule Proficiency|XPHB} in {@skill Persuasion|XPHB} from another source, you have {@variantrule Expertise|XPHB} instead. If you have {@variantrule Expertise|XPHB} from another source, you also make {@skill Persuasion|XPHB} checks with {@variantrule Advantage|XPHB}.",
+						"- You have {@variantrule Advantage|XPHB} on saves against mind-affecting effects, diseases, and becoming {@condition Poisoned|XPHB}.",
+						"- You have {@variantrule Resistance|XPHB} to Poison damage.",
+						"- You can cast {@spell Speak With Plants|XPHB} at will.",
+						"- You can cast {@spell Zone of Truth|XPHB} at will. When you cast it in this way, an unwilling creature makes the saving throw with {@variantrule Advantage|XPHB} and if it succeeds, it can choose to automatically succeed any saving throw against any Enchantment spell for the next 24 hours.",
+						"- You can cast {@spell Detect Thoughts|XPHB} at will. An unwilling creature gets a Wisdom save to prevent you from detecting its surface thoughts. If it succeeds on any save against {@spell Detect Thoughts|XPHB} cast in this way, for the next 24 hours, when it makes any save against a {@spell Divination|XPHB} spell, it can automatically succeed.",
+						"- You can innately cast each of the following spells:",
+						"- - 1/rest: {@spell Charm Person|XPHB}, {@spell Command|XPHB}",
+						"- - 1/day: {@spell Charm Monster|XPHB}, {@spell Dominate Beast|XPHB}",
+						"- - 1/week: {@spell Dominate Person|XPHB}, {@spell Mass Suggestion|XPHB}",
+						"- - 1/month: Antipathy/Sympathy",
+						"- - 1/year: {@spell Dominate Monster|XPHB}, {@spell Geas|XPHB}",
+						"In return, you have committed to spreading the spores in some way. The fungus will hold you to this bargain, however. If it feels you are not holding up your end of the deal, it will bring this to your attention, and if the problem is ignored for long enough, it may just go back to being an antagonistic infection-at Stage 5, and imposing {@variantrule Disadvantage|XPHB} on your saving throws against it."
+					]
+				}
+			]
+		},
+		{
+			"name": "Umamish - Stage 6",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"Your fungal infection must surely be in its final stage. You are now covered in fungal growths. Whenever the you hit with a melee attack, you deal an additional {@damage 1d6} Poison damage and the target is exposed to infectious spores. You gain an additional +1 bonus to the same spellcasting ability from Stage 5. However, your body is now easily hijacked by the spores and you find it very difficult to retain control of your mind for any significant amount of time. The effects of this are described to you by the DM."
+					]
+				}
+			]
+		},
+		{
+			"name": "Mycelial Whispers",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You survived the ravages of the sentient fungus umamish, and you will never be the same:",
+						"- You can cast {@spell Speak With Plants|XPHB} at will.",
+						"- You have access to a multiversal mycelial network (the nature of this network is determined by the DM).",
+						"- You have {@variantrule Advantage|XPHB} on saving throws against mind-affecting effects and against fungal diseases-but {@variantrule Disadvantage|XPHB} on saving throws against future umamish infection, including saving throws made against a future umamish infection advancing.",
+						"- If you gained any ability score increases as a result of the infection, you retain them."
+					]
+				}
+			]
+		},
+		{
+			"name": "Umamish - Stage 5",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"Your fungal infection has reached a critical stage. The fungal growths have spread farther on your body. They can still be hidden by a robe, but unless the hood is up others will notice your glassy eyes and the growths on your neck. You gain an additional +1 bonus to Strength, Dexterity, and Constitution. If you have a spellcasting ability, you gain a +1 bonus to that ability (if you have multiple such abilities, the DM chooses one of them). You now release spores when you take 5 or more damage from a melee attack, and the spores cover a 10-ft. radius.",
+						"Once per day, you must make a DC 15 Wisdom saving throw. On a failure, you suffer effects described by the DM."
+					]
+				}
+			]
+		},
+		{
+			"name": "Umamish - Stage 4",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"Your fungal illness is now obvious and visible. You have sprouted fungal growths on your body, although only in places that can be hidden beneath clothing. You have a +1 bonus to Strength, Dexterity, and Constitution. Whenever you sleep, you must attempt a DC 11 Wisdom saving throw. On a failure, your dreams are affected in a way described by the DM. Additionally, whenever you take 15 or more damage from a melee attack, you release a cloud of infectious spores in a 5-ft. radius."
+					]
+				}
+			]
+		},
+		{
+			"name": "Crowns and Seals - 6pc bonus",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set Feat",
+					"entries": [
+						"While wearing six Crowns and Seals items, you gain a +1 bonus to Charisma."
+					]
+				}
+			]
+		},
+		{
+			"name": "Relics of St. Vitruvio - 5pc bonus",
+			"source": "JKN02",
+			"page": 394,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set Feat",
+					"entries": [
+						"While wearing five Relics of St. Vitruvio, you can use any of the charges in this set to cast any healing spell, expending a number of charges equal to the spell’s level."
+					]
+				}
+			]
+		},
+		{
+			"name": "Relics of St. Vitruvio - 3pc bonus",
+			"source": "JKN02",
+			"page": 394,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set Feat",
+					"entries": [
+						"While wearing three Relics of St. Vitruvio, you have a +1 bonus to Religion and History."
+					]
+				}
+			]
+		},
+		{
+			"name": "Relics of St. Vitruvio - 4pc bonus",
+			"source": "JKN02",
+			"page": 394,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set Feat",
+					"entries": [
+						"While wearing four Relics of St. Vitruvio, you have a +1 bonus to Wisdom."
+					]
+				}
+			]
+		},
+		{
+			"name": "Aether Poisoning Resistance",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Crew Feat.",
+					"entries": [
+						"When suffering from aether poisoning, you can make a DC 15 Constitution saving throw to prevent the condition from advancing to the next stage for 24 hours. You can attempt this saving throw a number of times equal to your Constitution modifier (minimum once), replenishing expended uses when you are cured."
+					]
+				}
+			]
+		},
+		{
+			"name": "Aetheric Adaptation",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				"Crew feat.",
+				"Requirement: Aether Poisoning Resistance",
+				"You are Immune to the effects of aether poisoning and you can breathe aether and water. When you take this feat, you can replace Aether Poisoning Resistance with another Crew Feat."
+			]
+		},
+		{
+			"name": "Aethertouched",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				"Crew feat.",
+				"If you have two failed death saving throws, you make death saving throws with Advantage."
+			]
+		}
+	],
+	"item": [
+		{
+			"name": "Double-Barrel Chargeblaster",
+			"source": "JKN02",
+			"page": 447,
+			"edition": "classic",
+			"type": "MF",
+			"rarity": "none",
+			"weight": 5,
+			"value": 500000,
+			"weaponCategory": "martial",
+			"property": [
+				"Loud|HelianasGuidetoMonsterHunting",
+				"2H"
+			],
+			"range": "30/60",
+			"dmg1": "2d20",
+			"dmgType": "L",
+			"firearm": true,
+			"customProperties": {
+				"loud": 1000
+			},
+			"entries": [
+				"This aetherium-powered weapon deals an additional 1d12 Force damage on a critical hit."
+			]
+		},
+		{
+			"name": "Aether Pistol",
+			"source": "JKN02",
+			"page": 110,
+			"edition": "classic",
+			"type": "MF",
+			"rarity": "none",
+			"weight": 1,
+			"value": 25000,
+			"weaponCategory": "martial",
+			"property": [
+				"Loud|HelianasGuidetoMonsterHunting",
+				"2H"
+			],
+			"range": "30/120",
+			"dmg1": "1d8",
+			"dmgType": "P",
+			"firearm": true,
+			"customProperties": {
+				"loud": 1000
+			},
+			"entries": []
+		},
+		{
+			"name": "Flametouched Aether Pistol",
+			"source": "JKN02",
+			"type": "MF",
+			"rarity": "rare",
+			"weight": 1,
+			"weaponCategory": "martial",
+			"property": [
+				"Loud|HelianasGuidetoMonsterHunting"
+			],
+			"range": "30/120",
+			"dmg1": "1d8",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"entries": [
+				"You deal an additional 1d6 Fire damage on successful attacks with this weapon."
+			],
+			"baseItem": "aether pistol|jkn02",
+			"page": 324,
+			"srd52": true,
+			"basicRules2024": true,
+			"customProperties": {
+				"loud": 1000
+			}
+		}
+	]
+}

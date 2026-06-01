@@ -1,0 +1,123 @@
+{
+	"siteVersion": "2.28.0",
+	"table": [
+		{
+			"type": "table",
+			"page": 394,
+			"source": "JKN02",
+			"name": "Exploration Situations",
+			"colStyles": [
+				"col-1 text-center",
+				"col-1 text-center",
+				"col-10"
+			],
+			"rows": [
+				[
+					"d20",
+					"Encounter",
+					"Description"
+				],
+				[
+					"1",
+					"Unlikely Allies",
+					"The party is pursued by a monster they clearly cannot defeat, such as the Lord of the Feast or the Executioner. In their flight, they run into a group of former rivals or enemies. Can they make a hasty truce and work together to escape?"
+				],
+				[
+					"2",
+					"Delerium Mimic",
+					"A chunk of Delerium on a wall is actually a mimic with a toothy Delerium-filled grin."
+				],
+				[
+					"3",
+					"The Well",
+					"A Delerium shard is fused to a stone brick at the bottom of a contaminated well. What's down there?"
+				],
+				[
+					"4",
+					"Madman",
+					"A gibbering madman holds a Delerium fragment. Will he hand it over, or shriek and draw monsters?"
+				],
+				[
+					"5",
+					"Third Party",
+					"Two groups of the PCs' friends or enemies are locked in a desparate battle. Who will the PCs pick?"
+				],
+				[
+					"6",
+					"Rival Miners",
+					"Rivals are mining a Delerium shard. Will the PCs attack, trade, help, ignore, or scare them off?"
+				],
+				[
+					"7",
+					"Left to Rot",
+					"Members of a faction are locked in a collapsed cellar and contaminated. Who locked them there, and will the party help or leave them to their fate?"
+				],
+				[
+					"8",
+					"Low Hanging Fruit",
+					"A Delerium shard is fused into an upper branch of a large, ancient tree. The tree is not capable of defending itself, but its inhabitants are."
+				],
+				[
+					"9",
+					"Lost Hound",
+					"A dog, completely uncontaminated, is found wandering around the ruins. It seems to be lost and looking for its owner."
+				],
+				[
+					"10",
+					"Under the Bridge",
+					"The party spots the reflection of a large Delerium shard beneath a bridge, but excavating it is difficult without knowing what lurks in the water below."
+				],
+				[
+					"11",
+					"Bait",
+					"An open satchel overflowing with glowing Delerium shards turns out to be a pile of glass shards surrounding a magically glowing rock, with very real ratlings nearby."
+				],
+				[
+					"12",
+					"Abandoned Camp",
+					"Bedrolls, a recently doused fire, and abandoned supplies suggest someone left in a hurry. Who was it, what did they flee from, and what was left behind?"
+				],
+				[
+					"13",
+					"Sewer Snitch",
+					"One PC is seized by a tendril from a nearby sewer drain or hole in the street and dragged below."
+				],
+				[
+					"14",
+					"Ratapult",
+					"A group of ratlings is assembling a siege engine with horrid eldritch ammunition. Where's it aiming?"
+				],
+				[
+					"15",
+					"Interrogation",
+					"The party overhears an intense interrogation session where people are trying to learn the location of a secret stash or passageway, with the captive about to give in."
+				],
+				[
+					"16",
+					"Meat for Oleg",
+					"The party is called by a gruff voice named Oleg from a boarded-up butcher's shop who asks for four bodies with meat on them in exchange for information about rumors, faction info, and Delerium. After the bodies are delivered, a large malformed hand snatches them and Oleg keeps their promise."
+				],
+				[
+					"17",
+					"The Bell Tolls",
+					"The party encounters a bell tower where someone inside tries to alert enemies by ringing the bell. The party has the options to stop the person, snipe them from a nearby roof, or flee/hide. Each toll of the bell attracts more enemies."
+				],
+				[
+					"18",
+					"Dead Courier",
+					"The party finds a dead courier with a locked scroll case containing vital information. Will the PCs return the info or sell it to an opposing faction, and is whoever killed the courier still around?"
+				],
+				[
+					"19",
+					"Runaway Wagon",
+					"A heavy wagon laden with valuable supplies barrels down the hill, chased by faction members shouting for the PCs to stop the wagon."
+				],
+				[
+					"20",
+					"Secret Message",
+					"The party spots an academy mage and his powerful elemental guards writing a secret message on the wall of some ruins. The message details the time and location for a clandestine meeting, in which the Academy will trade a powerful magic item for some Delerium from the Queen's men."
+				]
+			]
+		}
+	]
+}

@@ -1,0 +1,131 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "JKN01",
+				"abbreviation": "JKN01",
+				"full": "JKN01",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"feat": [
+		{
+			"name": "Array of the Manticore 2pc bonus",
+			"source": "JKN01",
+			"page": 104,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While wearing two pieces of this set, you can cast {@spell Feather Fall|XPHB} on yourself at will."
+					]
+				}
+			]
+		},
+		{
+			"name": "Array of the Manticore 4pc bonus",
+			"source": "JKN01",
+			"page": 104,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While wearing four pieces of this set, you can summon a {@creature Manticore} to aid you once per day for five rounds."
+					]
+				}
+			]
+		}
+	],
+	"item": [],
+	"monster": [
+		{
+			"name": "Aemelia Pauzer",
+			"isNamedCreature": true,
+			"source": "JKN01",
+			"page": 432,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 11,
+				"formula": "2d8 + 2"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 12,
+			"dex": 12,
+			"con": 12,
+			"int": 10,
+			"wis": 10,
+			"cha": 12,
+			"skill": {
+				"acrobatics": "+3",
+				"athletics": "+3"
+			},
+			"passive": 10,
+			"languages": [
+				"Common",
+				"Elvish"
+			],
+			"cr": "1/8",
+			"trait": [
+				{
+					"name": "Sea Legs",
+					"entries": [
+						"Aemelia has Advantage on ability checks and saving throws to resist being knocked {@condition Prone|XPHB}."
+					]
+				},
+				{
+					"name": "Aboard Ship",
+					"entries": [
+						"Level 1 Bosun, Level 1 Navigator, Level 1 Surgeon"
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Dagger",
+					"entries": [
+						"Melee  or Ranged Weapon Attack:  {@hit 3} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}4 ({@damage 1d4 + 2}) Slashing damage in melee, or 4 ({@damage 1d4 + 2}) Slashing damage at range."
+					]
+				}
+			],
+			"attachedItems": [
+				"dagger|phb"
+			],
+			"languageTags": [
+				"C",
+				"E"
+			],
+			"damageTags": [
+				"S"
+			],
+			"miscTags": [
+				"MLW"
+			]
+		}
+	]
+}

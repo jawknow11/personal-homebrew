@@ -1,0 +1,389 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "GrimHunt",
+				"abbreviation": "GH",
+				"full": "Grim Hunt",
+				"version": "1.0.0",
+				"authors": [
+					"Ghostfire Gaming"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"item": [
+		{
+			"name": "Divine Remnant - Golden Femur",
+			"source": "GrimHunt",
+			"page": 1,
+			"rarity": "legendary",
+			"wondrous": true,
+			"entries": [
+				"This is the femur of a a Seraph who was present at Walstein's destruction during Gods' End."
+			]
+		},
+		{
+			"name": "Divine Remnant - Golden Heart",
+			"source": "GrimHunt",
+			"page": 1,
+			"rarity": "legendary",
+			"wondrous": true,
+			"entries": [
+				"This is the heart of a a Seraph who was present at Walstein's destruction during Gods' End."
+			]
+		},
+		{
+			"name": "Divine Remnant - Vertebra",
+			"source": "GrimHunt",
+			"page": 1,
+			"rarity": "legendary",
+			"wondrous": true,
+			"entries": [
+				"This is the vertebra of a a Seraph who was present at Walstein's destruction during Gods' End."
+			]
+		},
+		{
+			"name": "Shared Spirit",
+			"source": "GrimHunt",
+			"page": 1,
+			"entries": [
+				"You were killed by an Oblivion Leaper, but instead of dying, one spirit inhabited your body. You are not alone with yourself. You have taken on traits of your new passenger:",
+				"Roll {@dice 1d4} to determine the trait of your passenger",
+				{
+					"type": "list",
+					"items": [
+						"Overly Dramatic: Your passenger spirit makes you prone to fits of drama, overreaction, and hyperbole. You also have Advantage on Charisma ({@skill Performance}) checks.",
+						"Cautious: Your passenger spirit forces you to always think twice before acting. You have Advantage on Wisdom ({@skill Insight}) checks; however, you can never act first in a combat. If your Initiative check would have you act first, you act second instead.",
+						"Know-it-All: Your passenger spirit was very smart, or at least thought they were. Once per adventure you can reroll an Intelligence-based ability check. However, if you fail the check twice, you insist that the wrong information is correct.",
+						"Animal Lover: You think all Beasts are loveable and misunderstood. You have Advantage on Wisdom ({@skill Animal Handling}) checks, but you have Disadvantage on your first attack against a Beast in each combat."
+					]
+				}
+			]
+		}
+	],
+	"monster": [
+		{
+			"name": "Cara the Knave",
+			"source": "GrimHunt",
+			"page": 1,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"dhampir"
+				]
+			},
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 27,
+				"formula": "5d8 + 5"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 13,
+			"con": 12,
+			"int": 13,
+			"wis": 15,
+			"cha": 16,
+			"skill": {
+				"deception": "5",
+				"insight": "+4",
+				"performance": "+5"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 14,
+			"languages": [
+				"Dwarven",
+				"Lower Burach",
+				"Ostoy"
+			],
+			"cr": "1",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"The dreamer somnolist casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save {@dc 13}):"
+					],
+					"will": [
+						"{@spell Disguise Self}",
+						"{@spell Friends}",
+						"{@spell Message}",
+						"{@spell Minor Illusion}"
+					],
+					"daily": {
+						"2e": [
+							"{@spell Calm Emotions}",
+							"{@spell Charm Person}",
+							"{@spell Detect Thoughts}",
+							"{@spell Phantasmal Force}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"name": "Draining Attack",
+					"entries": [
+						"When Cara damages a target with her Fangs attack, she gains Temporary Hit Points equal to the damage dealt by the attack."
+					]
+				},
+				{
+					"name": "Fangs",
+					"entries": [
+						"{@atkr m} {@hit 3}, reach 5 ft. {@h}4 ({@damage 1d6 + 1}) Piercing damage."
+					]
+				},
+				{
+					"name": "Scathing Thoughts",
+					"entries": [
+						"{@actSave wis} {@dc 13}, one target within 60 feet. {@actSaveFail} 7 ({@damage 2d6}) Psychic damage, and the target has Disadvantage on the next attack roll it makes before the end of its next turn."
+					]
+				}
+			],
+			"senseTags": [
+				"D"
+			],
+			"damageTags": [
+				"P",
+				"Y"
+			],
+			"damageTagsSpell": [
+				"Y"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MA"
+			],
+			"conditionInflictSpell": [
+				"charmed"
+			],
+			"savingThrowForced": [
+				"wisdom"
+			],
+			"savingThrowForcedSpell": [
+				"charisma",
+				"intelligence",
+				"wisdom"
+			]
+		},
+		{
+			"name": "Ember Soul",
+			"source": "GrimHunt",
+			"page": 1,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 91,
+				"formula": "14d8 + 28"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 6,
+			"dex": 13,
+			"con": 14,
+			"int": 13,
+			"wis": 12,
+			"cha": 17,
+			"save": {
+				"wis": "+3",
+				"cha": "+3"
+			},
+			"skill": {
+				"intimidation": "+6"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 11,
+			"resist": [
+				"bludgeoning",
+				"piercing",
+				"slashing"
+			],
+			"immune": [
+				"fire",
+				"necrotic",
+				"poison"
+			],
+			"conditionImmune": [
+				"charmed",
+				"exhaustion",
+				"frightened",
+				"grappled",
+				"paralyzed",
+				"petrified",
+				"poisoned",
+				"prone",
+				"restrained"
+			],
+			"languages": [
+				"The languages it spoke in life"
+			],
+			"cr": "5",
+			"trait": [
+				{
+					"name": "Ethereal Sight",
+					"entries": [
+						"The ember soul can see 60 feet into the Ethereal Plane when it is on the Material Plane."
+					]
+				},
+				{
+					"name": "Fire Aura",
+					"entries": [
+						"At the end of each of the ember soul's turns, each creature of the ember soul's choice in a 10-foot Emanation originating from the ember soul takes 3 ({@damage 1d6}) Fire damage unless the ember soul has the {@condition Incapacitated|XPHB} condition."
+					]
+				},
+				{
+					"name": "Illumination",
+					"entries": [
+						"The ember soul sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet."
+					]
+				},
+				{
+					"name": "Incorporeal Movement",
+					"entries": [
+						"The ember soul can move through other creatures and objects as if they were Difficult Terrain. It takes 5 ({@damage 1d10}) Force damage if it ends its turn inside an object."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The ember soul makes three Flame Buffet attacks."
+					]
+				},
+				{
+					"name": "Flame Buffet",
+					"entries": [
+						"{@atkr m,r} {@hit 6}, reach 5 ft or range 120 ft. {@h}10 ({@damage 2d6 + 3}) Fire damage."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Blood Boiling Scream",
+					"entries": [
+						"{@actTrigger} A creature within 60 feet of the ember soul causes it to become {@status Bloodied|XPHB}. {@actResponse} {@actSave con} {@dc 14}, creatures within 40 feet that can hear the ember soul. {@actSaveFail} 27 ({@damage 6d8}) Fire damage and the target has the {@condition Frightened|XPHB} condition until for 1 minute. {@actSaveSuccess} Half damage only."
+					]
+				}
+			],
+			"traitTags": [
+				"Ethereal Sight",
+				"Illumination",
+				"Incorporeal Movement"
+			],
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"LF"
+			],
+			"damageTags": [
+				"F",
+				"O"
+			],
+			"miscTags": [
+				"AOE",
+				"MA",
+				"RA"
+			],
+			"conditionInflict": [
+				"frightened"
+			],
+			"savingThrowForced": [
+				"constitution"
+			]
+		}
+	],
+	"feat": [
+		{
+			"name": "Lives of a Fate Cat",
+			"source": "GrimHunt",
+			"page": 1,
+			"entries": [
+				"Story feat.",
+				"A Fate Cat has taken a liking to you, and it has affected your fate. When you fail a Death Saving Throw, you can choose to succeed instead. You may use this benefit three times. You recharge {@dice 1d3 - 2} expended uses at the beginning of each week. If the Fate Cat has chosen to accompany you on your travels, you recharge 1 expended use instead."
+			]
+		},
+		{
+			"name": "Marked by the Beast",
+			"source": "GrimHunt",
+			"page": 1,
+			"entries": [
+				"Story feat.",
+				"You have been affected by a powerful totem to the Great Beast. While you are {@status Bloodied|XPHB} and within 5 feet of a {@status Bloodied|XPHB} enemy you can see, you must use your action to attack that enemy with a melee attack or Unarmed Strike for 1 minute. At the end of each turn this happens, you can end the effect by succeeding on a DC 15 Charisma saving throw. After you are affected by this, the effect is suppressed until you finish a Long Rest."
+			]
+		},
+		{
+			"name": "Theresa Rests in Peace",
+			"source": "GrimHunt",
+			"page": 1,
+			"entries": [
+				"Story feat.",
+				"You gave Theresa eternal peace, avenging her death by taking revenge on her murders. Not only is her spirit now at peace, but she has gifted you with a limited power.",
+				"Once per month, you can roll {@dice 1d12} to do one of the following:",
+				{
+					"type": "list",
+					"items": [
+						"Roll the {@dice d12} and, as a Bonus Action, deal that amount of Fire damage to a creature within 5 feet of you, or",
+						"Roll the {@dice d12}, and, as a Bonus Action, restore that number of Hit Points to a creature within 5 feet of you."
+					]
+				}
+			]
+		},
+		{
+			"name": "Theresa Rests in Flames",
+			"source": "GrimHunt",
+			"page": 1,
+			"entries": [
+				"Story feat.",
+				"You put Theresa's spirit to rest, but you failed to avenge her death by not bring her murderers to justice. Until you have {@spell Remove Curse|PHB} cast on you, take 2 additional points of Fire damage each time you take Fire damage."
+			]
+		},
+		{
+			"name": "No Rest for Theresa",
+			"source": "GrimHunt",
+			"page": 1,
+			"entries": [
+				"Story feat.",
+				"You failed to both avenge Theresa's death by bring her murderers to justice and put her spirit to rest. A piece of her spirit haunts you. Until you have {@spell Greater Restoration|PHB} cast on you, you have Vulnerability to Fire damage, which overrides any Immunity or Resistance to Fire you might have had or might attain later."
+			]
+		}
+	],
+	"spell": []
+}

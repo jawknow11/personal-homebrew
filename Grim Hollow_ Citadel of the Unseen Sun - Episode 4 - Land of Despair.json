@@ -1,0 +1,3377 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "Citadel4",
+				"abbreviation": "GHCUS4",
+				"full": "Grim Hollow: Citadel of the Unseen Sun - Episode 4 - Land of Despair",
+				"version": "1",
+				"authors": [
+					"Ghostfire Gaming"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"item": [
+		{
+			"name": "Aurelia's Tears",
+			"source": "Citadel4",
+			"page": 93,
+			"rarity": "legendary",
+			"reqAttune": "by a good-aligned character",
+			"reqAttuneTags": [
+				{
+					"alignment": [
+						"G"
+					]
+				}
+			],
+			"wondrous": true,
+			"entries": [
+				"A gold vial filled with holy water, Aurelia's Tears is an artifact from a long-forgotten civilization. Imbued with the powers of the goddess, it was carried by the high priest of the city to put to rest undead that were no longer needed, or as a defense against undead that broke free of their creator's control. The vial contains 20 uses of water. Once per day, you can refill 1 use of the vial by adding completely pure water to it. The vial will expel any water that is not pure.",
+				{
+					"type": "entries",
+					"name": "Destroy Undead",
+					"entries": [
+						"You can use an action to anoint an undead with a single use of water from the vial. If the undead is CR 2 or lower, it immediately drops to 0 hit points and cannot use its Undead Fortitude trait. If the undead creature is above a CR 2, it must make a DC 18 Constitution saving throw. On a failure, it takes {@damage 8d8} radiant damage, or half as much on a success."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Sunlight",
+					"entries": [
+						"As an action, you can activate this item, causing it to shed {@quickref Vision and Light||2||bright light}. If the vial has 10 or more uses remaining, it sheds {@quickref Vision and Light||2||bright light} in a 30- foot radius and {@quickref Vision and Light||2||dim light} for an additional 15 feet. If the vial has less than 10 uses of water remaining, the radius is reduced to 15 feet of {@quickref Vision and Light||2||bright light} and 15 feet of {@quickref Vision and Light||2||dim light}. The light is sunlight and lasts for an hour. Once this property has been used, it cannot be used again until the next dawn."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Turn Undead (Usable only by a good-aligned Cleric or Paladin)",
+					"entries": [
+						"If you have the Turn Undead feature, you can use this item once per day to use the feature without expending your own use. Once used, this feature cannot be used again until the next dawn. If the sunlight property of this amulet is active when you use this feature, all undead have disadvantage on their saving throws against this feature."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Raise Dead (Usable only by a good-aligned Cleric or Paladin)",
+					"entries": [
+						"You can anoint a dead creature with 10 uses of water from the vial. The creature is returned to life as with the {@spell raise dead} spell. Alternatively, you may use 5 uses of water from the vial in place of the material components for the {@spell raise dead} spell"
+					]
+				}
+			],
+			"attachedSpells": [
+				"raise dead"
+			]
+		},
+		{
+			"name": "Enchanted Map of Nov Ostoya",
+			"source": "Citadel4",
+			"page": 93,
+			"rarity": "uncommon",
+			"wondrous": true,
+			"entries": [
+				"Created by a thieves' guild in Nov Ostoya, this map is printed on high-quality vellum and measures roughly 3 feet long by 2 feet tall. It is a map of the city of Nov Ostoya, showing all the major avenues and many of the smaller side streets and back alleyways in the Low Streets and the Heights.",
+				"When you speak this map's command word (\"callidus\"), a second map overlays the city in a glowing blue script, highlighting known routes through the sewers beneath Nov Ostoya. Secret doors and entrances into and out of the sewers and the city are marked in green, and dangerous areas donated in red, with golden motes identifying safe houses or friendly fences. This glowing overlay lasts for one minute, and then it fades away."
+			]
+		},
+		{
+			"name": "The Countess's Communion Set",
+			"source": "Citadel4",
+			"page": 94,
+			"rarity": "rare",
+			"wondrous": true,
+			"bonusWeapon": "+1",
+			"entries": [
+				"This kit consists of a polished brass bowl and keen {@item dagger|PHB} set within a wooden chest lined with black satin. Once per day, you can use this set to cast {@spell commune} as a ritual: You must spill humanoid blood with the {@item dagger|PHB} into the brass bowl, then drink the blood from the bowl. Commune cast in this way only contacts the Arch Daemon Sitri, regardless of what deity you were attempting to commune with.",
+				"After you complete the ritual, make a DC 18 Wisdom saving throw. You can choose to fail this saving throw. On a failure, for the next 24 hours, you are more likely to give into vices of violence and pleasure, and you gain disadvantage on Wisdom saving throws and advantage on Charisma checks.",
+				"The {@item dagger|PHB} from this set counts as a +1 weapon that requires attunement. Any time an attack made with the {@item dagger|PHB} hits, you hear a sigh of pleasure in your mind. If a creature is killed with this {@item dagger|PHB}, make a DC 18 Wisdom saving throw. On a failure, you are {@condition stunned} until the end of your next turn as waves of ecstasy course through you."
+			],
+			"attachedSpells": [
+				"commune"
+			]
+		},
+		{
+			"name": "The Countess's Communion Daggers",
+			"source": "Citadel4",
+			"page": 94,
+			"referenceSources": [
+				"BGDIA",
+				"CM",
+				"CoS",
+				"DoSI",
+				"DSotDQ",
+				"GoS",
+				"IDRotF",
+				"JttRC",
+				"PaBTSO",
+				"QftIS",
+				"TftYP-TSC",
+				"ToFW",
+				"VEoR"
+			],
+			"baseItem": "dagger|phb",
+			"type": "M",
+			"rarity": "uncommon",
+			"weight": 1,
+			"weaponCategory": "simple",
+			"property": [
+				"F",
+				"L",
+				"T"
+			],
+			"range": "20/60",
+			"dmg1": "1d4",
+			"dmgType": "P",
+			"bonusWeapon": "+1",
+			"entries": [
+				"You have a +1 bonus to attack and damage rolls made with this magic weapon.",
+				"These daggers are only obtainable from The Countess's Communion Set. If you wield both daggers at once, you can make an additional attack as a Bonus Action, but without the +1 bonus."
+			]
+		},
+		{
+			"name": "Fingerbone of Shattered Vows",
+			"source": "Citadel4",
+			"page": 94,
+			"rarity": "very rare",
+			"wondrous": true,
+			"entries": [
+				"Created by the hags in the Black Mire, the fingerbone is covered in burned runes and feels slimy to the touch.",
+				"As an action, you can snap the bone in half, releasing the spell. If within 30 feet of a cursed creature, the creature must make a DC 19 Constitution saving throw. If the creature is below half its maximum hit points, the saving throw automatically fails. On a failure, the creature becomes {@condition Stunned|XPHB}, and it begins reverting to its original form on its next turn. The full transformation takes 4 rounds, during which the creature can do nothing but howl in pain as its body bends and twists. At the end of its fourth turn, the target creature is fully returned to its original form, is reduced to 0 hit points and is stable, and is no longer cursed."
+			]
+		},
+		{
+			"name": "Seeds of Hope",
+			"source": "Citadel4",
+			"page": 94,
+			"rarity": "very rare",
+			"wondrous": true,
+			"recharge": "dawn",
+			"rechargeAmount": "{@dice 1d6 + 1}",
+			"charges": 7,
+			"entries": [
+				"A vivid pink blossom unfurls to reveal three unremarkable looking green seeds, each just under 1 inch in diameter. Gifted to the characters by the dryad Annaë, these seeds represent the possibility of redemption and new life brought to the lands of Soma.",
+				"You can use an action to throw a seed to an unoccupied space of your choosing within 30 feet. When the seed hits the ground, it erupts in a 20-foot radius sphere of tangled vines and blazing light. The sphere functions as if under the effects of the {@spell entangle} spell. Additionally, any creature that starts its turn in the radius must make a DC 18 Constitution saving throw. On a failed save, it takes {@damage 4d6} radiant damage, and half as much on a success.",
+				"If you remove a seed from the blossom, plant it in the dirt or sand, and then water it, the seed produces an effect 1 minute later from the ground where it was planted. The GM can choose an effect from the following table, determine it randomly, or create an effect.",
+				{
+					"type": "table",
+					"colLabels": [
+						"{@dice d100}",
+						"Effect"
+					],
+					"colStyles": [
+						"col-1 text-center",
+						"col-11"
+					],
+					"rows": [
+						[
+							"1-10",
+							"5d4 toadstools sprout. If a creature eats a toadstool, roll any die. On an odd roll, the eater must succeed on a DC 15 Constitution saving throw or take 5d6 poison damage and become poisoned for 1 hour. On an even roll, the eater gains 5d6 temporary hit points for 1 hour."
+						],
+						[
+							"11-20",
+							"A geyser erupts and spouts water, beer, berry juice, tea, vinegar, wine, or oil (GM's choice) 30 feet into the air for 1d12 rounds."
+						],
+						[
+							"21-30",
+							"A treant sprouts. It is friendly to you and your companions and will do what it can to help you until it is destroyed, or until 24 hours pass and it loses interest."
+						],
+						[
+							"31-40",
+							"An animate, immobile statue in your likeness rises. It makes verbal threats against you. If you leave it and others come near, it describes you as the most heinous of villains and directs the newcomers to nd and attack you. If you are on the same plane of existence as the statue, it knows where you are. The statue becomes inanimate after 24 hours."
+						],
+						[
+							"41-50",
+							"A camp re with blue ames springs forth and burns for 24 hours (or until it is extinguished)."
+						],
+						[
+							"51-60",
+							"1d6 + 6 shriekers sprout."
+						],
+						[
+							"61-70",
+							"1d4 + 8 bright pink toads crawl forth. When a toad is touched, it transforms into a Large or smaller monster of the GM's choice. The monster remains for 1 minute, then disappears in a pu of smoke."
+						],
+						[
+							"71-80",
+							"A fruit tree grows. It has 1d10 + 20 fruit, 1d8 of which act as randomly determined magic potions, while one acts as an ingested poison of the GM's choice. The tree vanishes after 1 hour. Picked fruit remains, retaining any magic for 30 days."
+						],
+						[
+							"81-90",
+							"A nest of 1d4 + 3 eggs spring up. Any creature that eats an egg must make a DC 20 Constitution saving throw. On a successful save, a creature permanently increases its lowest ability score by 1, randomly choosing among equally low scores. On a failed save, the creature takes 10d6 force damage from an internal magical explosion."
+						],
+						[
+							"91-99",
+							"A hole sinks into the ground, forming a well. The well is a cylinder with a radius of 10 feet and a depth of 30 feet and has stone sides. A narrow spiral stone staircase leads down along the wall. At the bottom of the well is a spring of fresh water 5 feet in diameter. A creature who drinks from the spring must make a Wisdom saving throw. On a success, they gain the ability to cast detect thoughts once a day. On a failed save, or if the creature drinks from the well after gaining detect thoughts, the creature takes 6d10 psychic damage as the screams of the damned ll their mind. The well disappears after an hour, harmlessly ejecting any creature or item within it to the nearest unoccupied space. Any water taken from the spring retains its properties for 24 hours."
+						],
+						[
+							"100",
+							"A vivid pink ower sprouts. When it unfurls, it holds three more seeds of hope."
+						]
+					],
+					"data": {
+						"genTables": {
+							"tableName": "Seeds of Hope Effects",
+							"tableInclude": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Dose of Bliss",
+			"source": "Citadel4",
+			"page": 95,
+			"rarity": "uncommon",
+			"wondrous": true,
+			"entries": [
+				"Bliss is a golden powder that has been pressed into a small bead about half an inch in diameter. If placed under the tongue, it dissolves over the course of 1 minute and  lls the user with a sense of profound euphoria. Pure relaxation overcomes the user and their worries are washed away in place of the effects of the drug.",
+				"If you are a humanoid and you consume this drug, you are  lled with a feeling of complete calm and happiness. You are under the following effects for the next {@dice 1d4} hours:",
+				{
+					"type": "list",
+					"items": [
+						"You cannot be {@condition frightened}.",
+						"Your speed is halved.",
+						"You automatically fail all attack rolls and saving throws.",
+						"If you use an effect that requires another creature to make a saving throw, the DC is 10 and they make their save at advantage. At the end of the {@dice 1d4} hour duration, you must succeed on a DC 15 Constitution saving throw or gain 1 level of {@condition exhaustion}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Lord's Lament",
+			"source": "Citadel4",
+			"page": 96,
+			"type": "P",
+			"resist": [
+				"necrotic",
+				"radiant"
+			],
+			"rarity": "rare",
+			"entries": [
+				"The exact origin of this bottle of wine is unknown, but tales tell of a vintner from before the fall who fermented his grapes with a rare herb. This gave the wine a particularly smooth taste, but also had an unexpected side-effect: If a vampire drank from a humanoid who had consumed this wine, the humanoid's blood burned and blistered in the vampire's mouth and throat.",
+				"This bottle of wine contains five uses. As an action, you can consume a use of lord's lament. For the next 8 hours, you have resistance to necrotic damage, and any vampire who bites you takes {@damage 2d4} radiant damage. If you die, or if you are completely exsanguinated, this effect ends."
+			],
+			"miscTags": [
+				"CNS"
+			]
+		},
+		{
+			"name": "Sunstone",
+			"source": "Citadel4",
+			"page": 96,
+			"rarity": "very rare",
+			"wondrous": true,
+			"entries": [
+				"The sunstone came to Trista's family several generations ago, when her ancestor was out foraging for plants and fell into a shallow ruin. The stone was set into the wall of the ruin, in the center of a sun-shaped mosaic. Injured and unsure how to escape, the ancestor pried the sunstone free and then laid down to sleep, hoping someone would come searching for her. When she awoke, her injuries were healed. She was rescued not long after, and she smuggled the stone into the city of Voyd. The healing properties of the stone have been forgotten over the generations, though Trista remains unusually hardy and resistant to disease.",
+				"A coin-sized yellow gem, the sunstone radiates {@quickref Vision and Light||2||dim light} in a 5-foot radius. The light is sunlight. As an action, you can suppress the sunlight for 10 minutes, or you can increase the brightness so that it radiates {@quickref Vision and Light||2||bright light} in a 5-foot radius and {@quickref Vision and Light||2||dim light} for additional 15 feet for 10 minutes.",
+				"As an action, you can shatter the sunstone, destroying it and causing a burst of sunlight as in the {@spell sunburst} spell, originating from the sunstone.",
+				{
+					"type": "entries",
+					"name": "Attuned Healing",
+					"entries": [
+						"While you carry the sunstone, you regain 1 hit point at the start of each of your turns (10 hit points each minute) as long as the sunlight is not suppressed. Once you have been attuned to this item for 24 hours, its overwhelming power deals 1 radiant damage instead of healing you. Once you have been unattuned to this item for 24 hours, this property reverts."
+					]
+				}
+			],
+			"light": [
+				{
+					"bright": 5
+				},
+				{
+					"dim": 5
+				}
+			]
+		}
+	],
+	"monster": [
+		{
+			"name": "Dorra Malar",
+			"source": "Citadel4",
+			"page": 15,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"C",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"{@item splint armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 58,
+				"formula": "9d8 + 18"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 13,
+			"con": 14,
+			"int": 10,
+			"wis": 11,
+			"cha": 10,
+			"skill": {
+				"athletics": "+5",
+				"perception": "+2"
+			},
+			"passive": 12,
+			"languages": [
+				"Common"
+			],
+			"cr": "3",
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Dorra makes two longsword attacks. If she has a shortsword drawn, she can also make a shortsword attack."
+					]
+				},
+				{
+					"name": "Longsword",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3}) slashing damage, or 8 ({@damage 1d10 + 3}) slashing damage if used with two hands."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atk rw}  {@hit 3} to hit, range 100/400 ft., one target. {@h}6 ({@damage 1d10 + 1}) piercing damage."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Parry",
+					"entries": [
+						"When Dorra is hit by a melee attack from an attacker she can see, and is holding a melee weapon, she uses her Reaction to add 2 to her AC against that attack, possibly causing it to miss."
+					]
+				}
+			],
+			"attachedItems": [
+				"heavy crossbow|phb",
+				"longsword|phb",
+				"shortsword|phb"
+			],
+			"actionTags": [
+				"Multiattack",
+				"Parry"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RNG",
+				"RW"
+			]
+		},
+		{
+			"name": "Gustav",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 20,
+			"size": [
+				"T"
+			],
+			"type": "undead",
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 14,
+				"formula": "4d4 + 4"
+			},
+			"speed": {
+				"walk": 15
+			},
+			"str": 6,
+			"dex": 11,
+			"con": 6,
+			"int": 14,
+			"wis": 14,
+			"cha": 14,
+			"skill": {
+				"perception": "+4"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 14,
+			"immune": [
+				"poison"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"poisoned"
+			],
+			"languages": [
+				"Common"
+			],
+			"cr": "1/4",
+			"action": [
+				{
+					"name": "Ectoplasmic Tendril",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 10 ft., one target. {@h}7 ({@damage 2d4 + 2}) necrotic damage."
+					]
+				},
+				{
+					"name": "Mage Hand",
+					"entries": [
+						"Gustav casts the {@spell Mage Hand} cantrip."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://i.imgur.com/xwZc15K.png"
+			},
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"name": "Delphinia Bruge",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 33,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"{@item splint armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 58,
+				"formula": "9d8 + 18"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 13,
+			"con": 14,
+			"int": 10,
+			"wis": 11,
+			"cha": 10,
+			"skill": {
+				"athletics": "+5",
+				"perception": "+2"
+			},
+			"passive": 12,
+			"languages": [
+				"Common"
+			],
+			"cr": "3",
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Delphinia makes two longsword attacks. If she has a shortsword drawn, she can also make a shortsword attack."
+					]
+				},
+				{
+					"name": "Longsword",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3}) slashing damage, or 8 ({@damage 1d10 + 3}) slashing damage if used with two hands."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atk rw}  {@hit 3} to hit, range 100/400 ft., one target. {@h}6 ({@damage 1d10 + 1}) piercing damage."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Parry",
+					"entries": [
+						"When Delphinia is hit by a melee attack from an attacker she can see, and is holding a melee weapon, she uses her Reaction to add 2 to her AC against that attack, possibly causing it to miss."
+					]
+				}
+			],
+			"attachedItems": [
+				"heavy crossbow|phb",
+				"longsword|phb",
+				"shortsword|phb"
+			],
+			"actionTags": [
+				"Multiattack",
+				"Parry"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RNG",
+				"RW"
+			]
+		},
+		{
+			"name": "Silva Bowen",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 34,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"{@item splint armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 58,
+				"formula": "9d8 + 18"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 13,
+			"con": 14,
+			"int": 10,
+			"wis": 11,
+			"cha": 10,
+			"skill": {
+				"athletics": "+5",
+				"perception": "+2"
+			},
+			"passive": 12,
+			"languages": [
+				"Common"
+			],
+			"cr": "3",
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Silva makes two longsword attacks. If they have a shortsword drawn, they can also make a shortsword attack."
+					]
+				},
+				{
+					"name": "Longsword",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3}) slashing damage, or 8 ({@damage 1d10 + 3}) slashing damage if used with two hands."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atk rw}  {@hit 3} to hit, range 100/400 ft., one target. {@h}6 ({@damage 1d10 + 1}) piercing damage."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Parry",
+					"entries": [
+						"When Silva is hit by a melee attack from an attacker they can see, and is holding a melee weapon, they use their Reaction to add 2 to their AC against that attack, possibly causing it to miss."
+					]
+				}
+			],
+			"attachedItems": [
+				"heavy crossbow|phb",
+				"longsword|phb",
+				"shortsword|phb"
+			],
+			"actionTags": [
+				"Multiattack",
+				"Parry"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RNG",
+				"RW"
+			]
+		},
+		{
+			"name": "Udelle",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 34,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"{@item leather armor|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 16,
+				"formula": "3d8 + 3"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 14,
+			"con": 12,
+			"int": 11,
+			"wis": 13,
+			"cha": 11,
+			"skill": {
+				"nature": "+4",
+				"perception": "+5",
+				"stealth": "+6",
+				"survival": "+5"
+			},
+			"passive": 15,
+			"languages": [
+				"Any one language (usually Common)"
+			],
+			"cr": "1/2",
+			"trait": [
+				{
+					"name": "Keen Hearing and Sight",
+					"entries": [
+						"Udelle has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or sight."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Udelle makes two melee attacks or two ranged attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw}  {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Longbow",
+					"entries": [
+						"{@atk rw}  {@hit 4} to hit, ranged 150/600 ft., one target. {@h}6 ({@damage 1d8 + 2}) piercing damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"longbow|phb",
+				"shortsword|phb"
+			],
+			"traitTags": [
+				"Keen Senses"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RNG",
+				"RW"
+			]
+		},
+		{
+			"name": "Möl",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 34,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"{@item leather armor|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 16,
+				"formula": "3d8 + 3"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 14,
+			"con": 12,
+			"int": 11,
+			"wis": 13,
+			"cha": 11,
+			"skill": {
+				"nature": "+4",
+				"perception": "+5",
+				"stealth": "+6",
+				"survival": "+5"
+			},
+			"passive": 15,
+			"languages": [
+				"Any one language (usually Common)"
+			],
+			"cr": "1/2",
+			"trait": [
+				{
+					"name": "Keen Hearing and Sight",
+					"entries": [
+						"Möl has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or sight."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Möl makes two melee attacks or two ranged attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw}  {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Longbow",
+					"entries": [
+						"{@atk rw}  {@hit 4} to hit, ranged 150/600 ft., one target. {@h}6 ({@damage 1d8 + 2}) piercing damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"longbow|phb",
+				"shortsword|phb"
+			],
+			"traitTags": [
+				"Keen Senses"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RNG",
+				"RW"
+			]
+		},
+		{
+			"name": "Ceris Rhaz",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 36,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 27,
+				"formula": "6d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 15,
+			"con": 10,
+			"int": 12,
+			"wis": 14,
+			"cha": 16,
+			"skill": {
+				"deception": "+5",
+				"insight": "+4",
+				"investigation": "+5",
+				"perception": "+6",
+				"persuasion": "+5",
+				"sleight of hand": "+4",
+				"stealth": "+4"
+			},
+			"passive": 16,
+			"languages": [
+				"Any two languages"
+			],
+			"cr": "1",
+			"trait": [
+				{
+					"name": "Cunning Action",
+					"entries": [
+						"On each of her turns, Ceris can use a bonus action to take the Dash, Disengage, or Hide action."
+					]
+				},
+				{
+					"name": "Sneak Attack (1/Turn)",
+					"entries": [
+						"Ceris deals an extra 7 ({@damage 2d6}) damage when she hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of Ceris that isn't incapacitated and Ceris doesn't have disadvantage on the attack roll."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Ceris makes two melee attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw}  {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Hand Crossbow",
+					"entries": [
+						"{@atk rw}  {@hit 4} to hit, range 30/120 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"hand crossbow|phb",
+				"shortsword|phb"
+			],
+			"traitTags": [
+				"Sneak Attack"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"P"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RNG",
+				"RW"
+			]
+		},
+		{
+			"name": "Annaë",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 40,
+			"size": [
+				"M"
+			],
+			"type": "fey",
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				11,
+				{
+					"ac": 16,
+					"condition": "with barkskin",
+					"braces": true
+				}
+			],
+			"hp": {
+				"average": 22,
+				"formula": "5d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 12,
+			"con": 11,
+			"int": 14,
+			"wis": 15,
+			"cha": 18,
+			"skill": {
+				"perception": "+4",
+				"stealth": "+5"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 14,
+			"languages": [
+				"Elvish",
+				"Sylvan"
+			],
+			"cr": "1",
+			"spellcasting": [
+				{
+					"name": "Innate Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Annaë's innate spellcasting ability is Charisma (spell save {@dc 14}). Annaë can innately cast the following spells, requiring no material components:"
+					],
+					"will": [
+						"{@spell druidcraft}"
+					],
+					"daily": {
+						"3e": [
+							"{@spell entangle}",
+							"{@spell goodberry}"
+						],
+						"1e": [
+							"{@spell barkskin}",
+							"{@spell pass without trace}",
+							"{@spell plant growth}",
+							"{@spell shillelagh}",
+							"{@spell spike growth}"
+						]
+					},
+					"ability": "cha"
+				}
+			],
+			"trait": [
+				{
+					"name": "Magic Resistance",
+					"entries": [
+						"Annaë has advantage on saving throws against spells and other magical effects."
+					]
+				},
+				{
+					"name": "Speak with Beasts and Plants",
+					"entries": [
+						"Annaë can communicate with beasts and plants as if they shared a language."
+					]
+				},
+				{
+					"name": "Tree Stride",
+					"entries": [
+						"Once on her turn, Annaë can use 10 feet of her movement to step magically into one living tree within her reach and emerge from a second living tree within 60 feet of the first tree, appearing in an unoccupied space within 5 feet of the second tree. Both trees must be large or bigger."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Club",
+					"entries": [
+						"{@atk mw}  {@hit 2} to hit ({@hit 6} to hit with shillelagh), reach 5 ft., one target. {@h}2 ({@damage 1d4}) bludgeoning damage, or 8 ({@damage 1d8 + 4}) bludgeoning damage with shillelagh."
+					]
+				},
+				{
+					"name": "Fey Charm",
+					"entries": [
+						"Annaë targets one humanoid or beast that she can see within 30 feet of her. If Annaë can see the dryad, it must succeed on a {@dc 14} Wisdom saving throw or be magically {@condition charmed}. The {@condition charmed} creature regards Annaë as a trusted friend to be heeded and protected. Although the target isn't under Annaë's control, it takes Annaë's requests or actions in the most favorable way it can.",
+						"Each time Annaë or her allies do anything harmful to the target, it can repeat the saving throw, ending the effect on itself on a success. Otherwise, the effect lasts 24 hours or until Annaë dies, is on a different plane of existence from the target, or ends the effect as a bonus action. If a target's saving throw is successful, the target is immune to Annaë's Fey Charm for the next 24 hours.",
+						"Annaë can have no more than one humanoid and up to three beasts {@condition charmed} at a time."
+					]
+				}
+			],
+			"attachedItems": [
+				"club|phb"
+			],
+			"traitTags": [
+				"Magic Resistance",
+				"Tree Stride"
+			],
+			"senseTags": [
+				"D"
+			],
+			"languageTags": [
+				"E",
+				"S"
+			],
+			"damageTags": [
+				"B"
+			],
+			"damageTagsSpell": [
+				"P"
+			],
+			"spellcastingTags": [
+				"I"
+			],
+			"miscTags": [
+				"MLW",
+				"MW"
+			],
+			"conditionInflictSpell": [
+				"restrained"
+			],
+			"savingThrowForced": [
+				"wisdom"
+			],
+			"savingThrowForcedSpell": [
+				"strength"
+			]
+		},
+		{
+			"name": "Irenya Kostacovic",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 51,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				10
+			],
+			"hp": {
+				"average": 4,
+				"formula": "1d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 10,
+			"con": 10,
+			"int": 10,
+			"wis": 10,
+			"cha": 10,
+			"passive": 10,
+			"languages": [
+				"Common"
+			],
+			"cr": "0",
+			"action": [
+				{
+					"name": "Dagger",
+					"entries": [
+						"Melee  or Ranged Weapon Attack:  {@hit 2} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}3 ({@damage 1d4}) piercing damage."
+					]
+				},
+				{
+					"name": "Cantrips",
+					"entries": [
+						"Irenya casts {@spell Dancing Lights|PHB} or {@spell Thaumaturgy|PHB}."
+					]
+				}
+			],
+			"attachedItems": [
+				"dagger|phb"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P"
+			],
+			"miscTags": [
+				"MLW"
+			]
+		},
+		{
+			"name": "Aleksander Novak",
+			"source": "Citadel4",
+			"page": 51,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"C",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"{@item splint armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 58,
+				"formula": "9d8 + 18"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 13,
+			"con": 14,
+			"int": 10,
+			"wis": 11,
+			"cha": 10,
+			"skill": {
+				"athletics": "+5",
+				"perception": "+2"
+			},
+			"passive": 12,
+			"languages": [
+				"Common"
+			],
+			"cr": "3",
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Aleksander makes two longsword attacks. If he has a shortsword drawn, he can also make a shortsword attack."
+					]
+				},
+				{
+					"name": "Longsword",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3}) slashing damage, or 8 ({@damage 1d10 + 3}) slashing damage if used with two hands."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atk rw}  {@hit 3} to hit, range 100/400 ft., one target. {@h}6 ({@damage 1d10 + 1}) piercing damage."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Parry",
+					"entries": [
+						"When Aleksander is hit by a melee attack from an attacker he can see, and is holding a melee weapon, he uses his Reaction to add 2 to his AC against that attack, possibly causing it to miss."
+					]
+				}
+			],
+			"attachedItems": [
+				"heavy crossbow|phb",
+				"longsword|phb",
+				"shortsword|phb"
+			],
+			"actionTags": [
+				"Multiattack",
+				"Parry"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RNG",
+				"RW"
+			]
+		},
+		{
+			"name": "Hagne",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 63,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "fey",
+				"tags": [
+					"green hag"
+				]
+			},
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 82,
+				"formula": "11d8 + 33"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 18,
+			"dex": 12,
+			"con": 16,
+			"int": 13,
+			"wis": 14,
+			"cha": 14,
+			"skill": {
+				"arcana": "+3",
+				"deception": "+4",
+				"perception": "+4",
+				"stealth": "+3"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 14,
+			"languages": [
+				"Common",
+				"Draconic",
+				"Sylvan"
+			],
+			"cr": "3",
+			"spellcasting": [
+				{
+					"name": "Innate Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Hagne's innate spellcasting ability is Charisma (spell save {@dc 12}). She can innately cast the following spells, requiring no material components:"
+					],
+					"will": [
+						"{@spell bestow curse}",
+						"{@spell dancing lights}",
+						"{@spell hold person}",
+						"{@spell identify}",
+						"{@spell minor illusion}",
+						"{@spell vicious mockery}"
+					],
+					"ability": "cha"
+				},
+				{
+					"name": "Coven Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"While all three sisters are within 30 feet of one another, they can use a shared pool of spell slots to cast the following wizard spells:"
+					],
+					"spells": {
+						"1": {
+							"slots": 4,
+							"spells": [
+								"{@spell identify}",
+								"{@spell ray of sickness}"
+							]
+						},
+						"2": {
+							"slots": 3,
+							"spells": [
+								"{@spell hold person}",
+								"{@spell locate object}"
+							]
+						},
+						"3": {
+							"slots": 3,
+							"spells": [
+								"{@spell bestow curse}",
+								"{@spell counterspell}",
+								"{@spell lightning bolt}"
+							]
+						},
+						"4": {
+							"slots": 3,
+							"spells": [
+								"{@spell phantasmal killer}",
+								"{@spell polymorph}"
+							]
+						},
+						"5": {
+							"slots": 2,
+							"spells": [
+								"{@spell contact other plane}",
+								"{@spell scrying}"
+							]
+						},
+						"6": {
+							"slots": 1,
+							"spells": [
+								"{@spell eyebite}"
+							]
+						}
+					},
+					"footerEntries": [
+						"For casting these spells, each hag is a 12th-level spellcaster that uses Intelligence as her spellcasting ability. The spell save DC is 12 + the hag's Intelligence modifier, and the spell attack bonus is 4 + the hag's Intelligence modifier."
+					],
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"name": "Amphibious",
+					"entries": [
+						"Hagne can breathe air and water."
+					]
+				},
+				{
+					"name": "Mimicry",
+					"entries": [
+						"Hagne can mimic animal sounds and humanoid voices. A creature that hears the sounds can tell they are imitations with a successful {@dc 14} Wisdom ({@skill Insight}) check."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Claws",
+					"entries": [
+						"{@atk mw}  {@hit 6} to hit, reach 5 ft., one target. {@h}13 ({@damage 2d8 + 4}) slashing damage."
+					]
+				},
+				{
+					"name": "Illusory Appearance",
+					"entries": [
+						"Hagne covers herself and anything she is wearing or carrying with a magical illusion that makes her look like another creature of her general size and humanoid shape. The illusion ends if Hagne takes a bonus action to end it or if she dies.",
+						"The changes wrought by this effect fail to hold up to physical inspection. For example, Hagne could appear to have smooth skin, but someone touching her would feel her rough flesh. Otherwise, a creature must take an action to visually inspect the illusion and succeed on a {@dc 20} Intelligence ({@skill Investigation}) check to discern that the hag is disguised."
+					]
+				},
+				{
+					"name": "Invisible Passage",
+					"entries": [
+						"Hagne magically turns {@condition invisible} until she attacks or casts a spell, or until her {@status concentration} ends (as if {@status concentration||concentrating} on a spell). While {@condition invisible}, she leaves no physical evidence of her passage, so she can be tracked only by magic. Any equipment she wears or carries is {@condition invisible} with her."
+					]
+				},
+				{
+					"name": "Polymorph",
+					"entries": [
+						"If forced into combat, Hagne polymorphs into a Giant Constrictor Snake, and flees if knocked out of that form."
+					]
+				}
+			],
+			"traitTags": [
+				"Amphibious",
+				"Mimicry"
+			],
+			"senseTags": [
+				"D"
+			],
+			"languageTags": [
+				"C",
+				"DR",
+				"S"
+			],
+			"damageTags": [
+				"S"
+			],
+			"damageTagsSpell": [
+				"I",
+				"L",
+				"N",
+				"Y"
+			],
+			"spellcastingTags": [
+				"CW",
+				"I"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"invisible"
+			],
+			"conditionInflictSpell": [
+				"frightened",
+				"paralyzed",
+				"poisoned",
+				"unconscious"
+			],
+			"savingThrowForcedSpell": [
+				"constitution",
+				"dexterity",
+				"intelligence",
+				"wisdom"
+			]
+		},
+		{
+			"name": "Apru",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 63,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "fey",
+				"tags": [
+					"green hag"
+				]
+			},
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 82,
+				"formula": "11d8 + 33"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 18,
+			"dex": 12,
+			"con": 16,
+			"int": 13,
+			"wis": 14,
+			"cha": 14,
+			"skill": {
+				"arcana": "+3",
+				"deception": "+4",
+				"perception": "+4",
+				"stealth": "+3"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 14,
+			"languages": [
+				"Common",
+				"Draconic",
+				"Sylvan"
+			],
+			"cr": "3",
+			"spellcasting": [
+				{
+					"name": "Innate Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Apru's innate spellcasting ability is Charisma (spell save {@dc 12}). She can innately cast the following spells, requiring no material components:"
+					],
+					"will": [
+						"{@spell dancing lights}",
+						"{@spell minor illusion}",
+						"{@spell vicious mockery}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell Counterspell}",
+							"{@spell Tasha's Hideous Laughter}",
+							"{@spell Locate Object}",
+							"{@spell Phantasmal Killer}"
+						]
+					},
+					"ability": "cha"
+				},
+				{
+					"name": "Coven Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"While all three sisters are within 30 feet of one another, they can use a shared pool of spell slots to cast the following wizard spells:"
+					],
+					"spells": {
+						"1": {
+							"slots": 4,
+							"spells": [
+								"{@spell identify}",
+								"{@spell ray of sickness}"
+							]
+						},
+						"2": {
+							"slots": 3,
+							"spells": [
+								"{@spell hold person}",
+								"{@spell locate object}"
+							]
+						},
+						"3": {
+							"slots": 3,
+							"spells": [
+								"{@spell bestow curse}",
+								"{@spell counterspell}",
+								"{@spell lightning bolt}"
+							]
+						},
+						"4": {
+							"slots": 3,
+							"spells": [
+								"{@spell phantasmal killer}",
+								"{@spell polymorph}"
+							]
+						},
+						"5": {
+							"slots": 2,
+							"spells": [
+								"{@spell contact other plane}",
+								"{@spell scrying}"
+							]
+						},
+						"6": {
+							"slots": 1,
+							"spells": [
+								"{@spell eyebite}"
+							]
+						}
+					},
+					"footerEntries": [
+						"For casting these spells, each hag is a 12th-level spellcaster that uses Intelligence as her spellcasting ability. The spell save DC is 12 + the hag's Intelligence modifier, and the spell attack bonus is 4 + the hag's Intelligence modifier."
+					],
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"name": "Amphibious",
+					"entries": [
+						"Apru can breathe air and water."
+					]
+				},
+				{
+					"name": "Mimicry",
+					"entries": [
+						"Apru can mimic animal sounds and humanoid voices. A creature that hears the sounds can tell they are imitations with a successful {@dc 14} Wisdom ({@skill Insight}) check."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Claws",
+					"entries": [
+						"{@atk mw}  {@hit 6} to hit, reach 5 ft., one target. {@h}13 ({@damage 2d8 + 4}) slashing damage."
+					]
+				},
+				{
+					"name": "Illusory Appearance",
+					"entries": [
+						"Apru covers herself and anything she is wearing or carrying with a magical illusion that makes her look like another creature of her general size and humanoid shape. The illusion ends if Apru takes a bonus action to end it or if she dies.",
+						"The changes wrought by this effect fail to hold up to physical inspection. For example, Apru could appear to have smooth skin, but someone touching her would feel her rough flesh. Otherwise, a creature must take an action to visually inspect the illusion and succeed on a {@dc 20} Intelligence ({@skill Investigation}) check to discern that the hag is disguised."
+					]
+				},
+				{
+					"name": "Invisible Passage",
+					"entries": [
+						"Apru magically turns {@condition invisible} until she attacks or casts a spell, or until her {@status concentration} ends (as if {@status concentration||concentrating} on a spell). While {@condition invisible}, she leaves no physical evidence of her passage, so she can be tracked only by magic. Any equipment she wears or carries is {@condition invisible} with her."
+					]
+				}
+			],
+			"traitTags": [
+				"Amphibious",
+				"Mimicry"
+			],
+			"senseTags": [
+				"D"
+			],
+			"languageTags": [
+				"C",
+				"DR",
+				"S"
+			],
+			"damageTags": [
+				"S"
+			],
+			"damageTagsSpell": [
+				"I",
+				"L",
+				"N",
+				"Y"
+			],
+			"spellcastingTags": [
+				"CW",
+				"I"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"invisible"
+			],
+			"conditionInflictSpell": [
+				"frightened",
+				"incapacitated",
+				"paralyzed",
+				"poisoned",
+				"prone",
+				"unconscious"
+			],
+			"savingThrowForcedSpell": [
+				"constitution",
+				"dexterity",
+				"intelligence",
+				"wisdom"
+			]
+		},
+		{
+			"name": "Menrva",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 65,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "fey",
+				"tags": [
+					"green hag"
+				]
+			},
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 82,
+				"formula": "11d8 + 33"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 18,
+			"dex": 12,
+			"con": 16,
+			"int": 13,
+			"wis": 14,
+			"cha": 14,
+			"skill": {
+				"arcana": "+3",
+				"deception": "+4",
+				"perception": "+4",
+				"stealth": "+3"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 14,
+			"languages": [
+				"Common",
+				"Draconic",
+				"Sylvan"
+			],
+			"cr": "3",
+			"spellcasting": [
+				{
+					"name": "Innate Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Menrva's innate spellcasting ability is Charisma (spell save {@dc 12}). She can innately cast the following spells, requiring no material components:"
+					],
+					"will": [
+						"{@spell dancing lights}",
+						"{@spell minor illusion}",
+						"{@spell vicious mockery}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell Chain Lightning}",
+							"{@spell Charm Person}",
+							"{@spell Lightning Bolt}",
+							"{@spell Polymorph}",
+							"{@spell Ray of Enfeeblement}",
+							"{@spell Scrying}"
+						]
+					},
+					"ability": "cha"
+				},
+				{
+					"name": "Coven Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"While all three sisters are within 30 feet of one another, they can use a shared pool of spell slots to cast the following wizard spells:"
+					],
+					"spells": {
+						"1": {
+							"slots": 4,
+							"spells": [
+								"{@spell identify}",
+								"{@spell ray of sickness}"
+							]
+						},
+						"2": {
+							"slots": 3,
+							"spells": [
+								"{@spell hold person}",
+								"{@spell locate object}"
+							]
+						},
+						"3": {
+							"slots": 3,
+							"spells": [
+								"{@spell bestow curse}",
+								"{@spell counterspell}",
+								"{@spell lightning bolt}"
+							]
+						},
+						"4": {
+							"slots": 3,
+							"spells": [
+								"{@spell phantasmal killer}",
+								"{@spell polymorph}"
+							]
+						},
+						"5": {
+							"slots": 2,
+							"spells": [
+								"{@spell contact other plane}",
+								"{@spell scrying}"
+							]
+						},
+						"6": {
+							"slots": 1,
+							"spells": [
+								"{@spell eyebite}"
+							]
+						}
+					},
+					"footerEntries": [
+						"For casting these spells, each hag is a 12th-level spellcaster that uses Intelligence as her spellcasting ability. The spell save DC is 12 + the hag's Intelligence modifier, and the spell attack bonus is 4 + the hag's Intelligence modifier."
+					],
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"name": "Amphibious",
+					"entries": [
+						"Menrva can breathe air and water."
+					]
+				},
+				{
+					"name": "Mimicry",
+					"entries": [
+						"Menrva can mimic animal sounds and humanoid voices. A creature that hears the sounds can tell they are imitations with a successful {@dc 14} Wisdom ({@skill Insight}) check."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Claws",
+					"entries": [
+						"{@atk mw}  {@hit 6} to hit, reach 5 ft., one target. {@h}13 ({@damage 2d8 + 4}) slashing damage."
+					]
+				},
+				{
+					"name": "Illusory Appearance",
+					"entries": [
+						"Menrva covers herself and anything she is wearing or carrying with a magical illusion that makes her look like another creature of her general size and humanoid shape. The illusion ends if Menrva takes a bonus action to end it or if she dies.",
+						"The changes wrought by this effect fail to hold up to physical inspection. For example, Menrva could appear to have smooth skin, but someone touching her would feel her rough flesh. Otherwise, a creature must take an action to visually inspect the illusion and succeed on a {@dc 20} Intelligence ({@skill Investigation}) check to discern that the hag is disguised."
+					]
+				},
+				{
+					"name": "Invisible Passage",
+					"entries": [
+						"Menrva magically turns {@condition invisible} until she attacks or casts a spell, or until her {@status concentration} ends (as if {@status concentration||concentrating} on a spell). While {@condition invisible}, she leaves no physical evidence of her passage, so she can be tracked only by magic. Any equipment she wears or carries is {@condition invisible} with her."
+					]
+				}
+			],
+			"traitTags": [
+				"Amphibious",
+				"Mimicry"
+			],
+			"senseTags": [
+				"D"
+			],
+			"languageTags": [
+				"C",
+				"DR",
+				"S"
+			],
+			"damageTags": [
+				"S"
+			],
+			"damageTagsSpell": [
+				"I",
+				"L",
+				"N",
+				"Y"
+			],
+			"spellcastingTags": [
+				"CW",
+				"I"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"invisible"
+			],
+			"conditionInflictSpell": [
+				"charmed",
+				"frightened",
+				"paralyzed",
+				"poisoned",
+				"unconscious"
+			],
+			"savingThrowForcedSpell": [
+				"constitution",
+				"dexterity",
+				"intelligence",
+				"wisdom"
+			]
+		},
+		{
+			"name": "Ida Vašíčková",
+			"source": "Citadel4",
+			"page": 71,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"C",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"{@item hide armor|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 67,
+				"formula": "9d8 + 27"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 12,
+			"con": 17,
+			"int": 9,
+			"wis": 11,
+			"cha": 9,
+			"passive": 10,
+			"languages": [
+				"Common"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"name": "Reckless",
+					"entries": [
+						"At the start of her turn, Ida can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against her have advantage until the start of her next turn."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Greataxe",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}9 ({@damage 1d12 + 3}) slashing damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"greataxe|phb"
+			],
+			"traitTags": [
+				"Reckless"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"S"
+			],
+			"miscTags": [
+				"MLW",
+				"MW"
+			]
+		},
+		{
+			"name": "Bohdan Kraus",
+			"source": "Citadel4",
+			"page": 71,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"dwarf"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"{@item hide armor|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 67,
+				"formula": "9d8 + 27"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 12,
+			"con": 17,
+			"int": 9,
+			"wis": 11,
+			"cha": 9,
+			"passive": 10,
+			"languages": [
+				"Common"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"name": "Dwarven Resilience",
+					"entries": [
+						"Ahmaergo has advantage on saving throws against being {@condition poisoned}."
+					]
+				},
+				{
+					"name": "Reckless",
+					"entries": [
+						"At the start of his turn, Bohdan can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against him have advantage until the start of his next turn."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Greataxe",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}9 ({@damage 1d12 + 3}) slashing damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"greataxe|phb"
+			],
+			"traitTags": [
+				"Reckless"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"S"
+			],
+			"miscTags": [
+				"MLW",
+				"MW"
+			]
+		},
+		{
+			"name": "Ullallee \"Lee\" Kirt",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 71,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"elf"
+				]
+			},
+			"alignment": [
+				"C",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item studded leather armor|PHB|studded leather}"
+					]
+				}
+			],
+			"hp": {
+				"average": 78,
+				"formula": "12d8 + 24"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 16,
+			"con": 14,
+			"int": 13,
+			"wis": 11,
+			"cha": 10,
+			"save": {
+				"dex": "+6",
+				"int": "+4"
+			},
+			"skill": {
+				"acrobatics": "+6",
+				"deception": "+3",
+				"perception": "+3",
+				"stealth": "+9"
+			},
+			"passive": 13,
+			"resist": [
+				"poison"
+			],
+			"languages": [
+				"Common",
+				"Thieves' cant"
+			],
+			"cr": "8",
+			"trait": [
+				{
+					"name": "Assassinate",
+					"entries": [
+						"During their first turn, Lee has advantage on attack rolls against any creature that hasn't taken a turn. Any hit Lee scores against a {@status surprised} creature is a critical hit."
+					]
+				},
+				{
+					"name": "Evasion",
+					"entries": [
+						"If Lee is subjected to an effect that allows them to make a Dexterity saving throw to take only half damage, Lee instead takes no damage if they succeed on the saving throw, and only half damage if they fail."
+					]
+				},
+				{
+					"name": "Fey Ancestry",
+					"entries": [
+						"Lee has advantage on saving throws against being {@condition charmed}, and magic can't put them to sleep."
+					]
+				},
+				{
+					"name": "Sneak Attack (1/Turn)",
+					"entries": [
+						"Lee deals an extra 14 ({@damage 4d6}) damage when they hit a target with a weapon attack and have advantage on the attack roll, or when the target is within 5 feet of an ally of Lee that isn't incapacitated and Lee doesn't have disadvantage on the attack roll."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Lee makes two shortsword attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw}  {@hit 6} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage, and the target must make a {@dc 15} Constitution saving throw, taking 24 ({@damage 7d6}) poison damage on a failed save, or half as much damage on a successful one."
+					]
+				},
+				{
+					"name": "Light Crossbow",
+					"entries": [
+						"{@atk rw}  {@hit 6} to hit, range 80/320 ft., one target. {@h}7 ({@damage 1d8 + 3}) piercing damage, and the target must make a {@dc 15} Constitution saving throw, taking 24 ({@damage 7d6}) poison damage on a failed save, or half as much damage on a successful one."
+					]
+				}
+			],
+			"attachedItems": [
+				"light crossbow|phb",
+				"shortsword|phb"
+			],
+			"traitTags": [
+				"Fey Ancestry",
+				"Sneak Attack"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"C",
+				"TC"
+			],
+			"damageTags": [
+				"I",
+				"P"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RNG",
+				"RW"
+			],
+			"savingThrowForced": [
+				"constitution"
+			]
+		},
+		{
+			"name": "Taavi Doubek",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 76,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				15
+			],
+			"hp": {
+				"average": 40,
+				"formula": "8d8 + 4"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 11,
+			"con": 14,
+			"int": 11,
+			"wis": 11,
+			"cha": 15,
+			"save": {
+				"con": "+4",
+				"wis": "+2"
+			},
+			"passive": 10,
+			"languages": [
+				"Any one language (usually Common)"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"name": "Brave",
+					"entries": [
+						"Taavi has advantage on saving throws against being {@condition frightened}."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Taavi makes two melee attacks."
+					]
+				},
+				{
+					"name": "Greatsword",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}10 ({@damage 2d6 + 3}) slashing damage."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atk rw}  {@hit 2} to hit, range 100/400 ft., one target. {@h}5 ({@damage 1d10}) piercing damage."
+					]
+				},
+				{
+					"name": "Leadership (Recharges after a Short or Long Rest)",
+					"entries": [
+						"For 1 minute, Taavi can utter a special command or warning whenever a nonhostile creature that he can see within 30 feet makes an attack roll or a saving throw. The creature can add a {@dice d4} to its roll provided it can hear and understand Taavi. A creature can benefit from only one Leadership die at a time. This effect ends if Taavi is {@condition incapacitated}."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Parry",
+					"entries": [
+						"Taavi adds 2 to his AC against one melee attack that would hit him. To do so, he must see the attacker and be wielding a melee weapon."
+					]
+				}
+			],
+			"attachedItems": [
+				"greatsword|phb",
+				"heavy crossbow|phb"
+			],
+			"actionTags": [
+				"Multiattack",
+				"Parry"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RNG",
+				"RW"
+			]
+		},
+		{
+			"name": "Adelaide Carr",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 76,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"L",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"{@item plate armor|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 52,
+				"formula": "8d8 + 16"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 11,
+			"con": 14,
+			"int": 11,
+			"wis": 11,
+			"cha": 15,
+			"save": {
+				"con": "+4",
+				"wis": "+2"
+			},
+			"passive": 10,
+			"languages": [
+				"Any one language (usually Common)"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"name": "Brave",
+					"entries": [
+						"Adelaide has advantage on saving throws against being {@condition frightened}."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Adelaide makes two melee attacks."
+					]
+				},
+				{
+					"name": "Greatsword",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}10 ({@damage 2d6 + 3}) slashing damage."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atk rw}  {@hit 2} to hit, range 100/400 ft., one target. {@h}5 ({@damage 1d10}) piercing damage."
+					]
+				},
+				{
+					"name": "Leadership (Recharges after a Short or Long Rest)",
+					"entries": [
+						"For 1 minute, Adelaide can utter a special command or warning whenever a nonhostile creature that she can see within 30 feet makes an attack roll or a saving throw. The creature can add a {@dice d4} to its roll provided it can hear and understand Adelaide. A creature can benefit from only one Leadership die at a time. This effect ends if Adelaide is {@condition incapacitated}."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Parry",
+					"entries": [
+						"Adelaide adds 2 to her AC against one melee attack that would hit her. To do so, she must see the attacker and be wielding a melee weapon."
+					]
+				}
+			],
+			"attachedItems": [
+				"greatsword|phb",
+				"heavy crossbow|phb"
+			],
+			"actionTags": [
+				"Multiattack",
+				"Parry"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RNG",
+				"RW"
+			]
+		},
+		{
+			"name": "Sobir Knudson",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 76,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human",
+					"shapechanger"
+				]
+			},
+			"alignment": [
+				"C",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 10,
+					"condition": "in humanoid form"
+				},
+				{
+					"ac": 11,
+					"condition": "in bear or hybrid form",
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 135,
+				"formula": "18d8 + 54"
+			},
+			"speed": {
+				"walk": {
+					"number": 30,
+					"condition": "(40 ft., climb 30 ft. in bear or hybrid form)"
+				}
+			},
+			"str": 19,
+			"dex": 10,
+			"con": 17,
+			"int": 11,
+			"wis": 12,
+			"cha": 12,
+			"skill": {
+				"perception": "+7"
+			},
+			"passive": 17,
+			"immune": [
+				{
+					"immune": [
+						"bludgeoning",
+						"piercing",
+						"slashing"
+					],
+					"note": "from nonmagical attacks that aren't silvered",
+					"cond": true
+				}
+			],
+			"languages": [
+				"Common (can't speak in bear form)"
+			],
+			"cr": "5",
+			"trait": [
+				{
+					"name": "Shapechanger",
+					"entries": [
+						"Sobir can use his action to polymorph into a Large bear-humanoid hybrid or into a Large bear, or back into his true form, which is humanoid. His statistics, other than his size and AC, are the same in each form. Any equipment he is wearing or carrying isn't transformed. He reverts to his true form if he dies."
+					]
+				},
+				{
+					"name": "Keen Smell",
+					"entries": [
+						"Sobir has advantage on Wisdom ({@skill Perception}) checks that rely on smell."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"In bear form, Sobir makes two claw attacks. In humanoid form, he makes two greataxe attacks. In hybrid form, he can attack like a bear or a humanoid."
+					]
+				},
+				{
+					"name": "Bite (Bear or Hybrid Form Only)",
+					"entries": [
+						"{@atk mw}  {@hit 7} to hit, reach 5 ft., one target. {@h}15 ({@damage 2d10 + 4}) piercing damage. If the target is a humanoid, it must succeed on a {@dc 14} Constitution saving throw or be cursed with werebear lycanthropy."
+					]
+				},
+				{
+					"name": "Claw (Bear or Hybrid Form Only)",
+					"entries": [
+						"{@atk mw}  {@hit 7} to hit, reach 5 ft., one target. {@h}13 ({@damage 2d8 + 4}) slashing damage."
+					]
+				},
+				{
+					"name": "Greataxe (Humanoid or Hybrid Form Only)",
+					"entries": [
+						"{@atk mw}  {@hit 7} to hit, reach 5 ft., one target. {@h}10 ({@damage 1d12 + 4}) slashing damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"greataxe|phb"
+			],
+			"traitTags": [
+				"Keen Senses",
+				"Shapechanger"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"C",
+				"CS"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"CUR",
+				"MLW",
+				"MW"
+			],
+			"savingThrowForced": [
+				"constitution"
+			]
+		},
+		{
+			"name": "Aglæcwif",
+			"source": "Citadel4",
+			"page": 83,
+			"size": [
+				"L"
+			],
+			"type": "giant",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 120,
+				"formula": "10d10 + 50"
+			},
+			"speed": {
+				"walk": 30,
+				"swim": 30
+			},
+			"str": 18,
+			"dex": 13,
+			"con": 20,
+			"int": 12,
+			"wis": 14,
+			"cha": 8,
+			"skill": {
+				"perception": "+5",
+				"intimidation": "+5"
+			},
+			"senses": [
+				"darkvision 60 ft"
+			],
+			"passive": 15,
+			"languages": [
+				"Giant",
+				"Common"
+			],
+			"cr": "7",
+			"spellcasting": [
+				{
+					"name": "Innate Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"The aglæcwif can innately cast the following spells, requiring no material components:"
+					],
+					"will": [
+						"{@spell mending}",
+						"{@spell thaumaturgy}",
+						"{@spell create or destroy water}",
+						"{@spell detect magic}"
+					],
+					"footerEntries": [
+						"2 times/day: animal messenger, hold person, misty step",
+						"1 time/day: bestow curse, fear"
+					]
+				}
+			],
+			"trait": [
+				{
+					"name": "Amphibious",
+					"entries": [
+						"The aglæcwif can breathe air and water."
+					]
+				},
+				{
+					"name": "Keen Sight and Smell",
+					"entries": [
+						"The aglæcwif has advantage on Wisdom ({@skill Perception}) checks that rely on sight or smell."
+					]
+				},
+				{
+					"name": "Regeneration",
+					"entries": [
+						"The aglæcwif regains 10 hit points at the start of its turn. If the aglæcwif takes fire damage, this trait doesn't function at the start of its next turn. The aglæcwif dies only if it starts its turn with 0 hit points and doesn't regenerate."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The aglæcwif makes three attacks with its shortswords, or two claw attacks and a bite attack."
+					]
+				},
+				{
+					"name": "Shortswords",
+					"entries": [
+						"{@atk mw}  {@hit 7} to hit, reach 10 ft., one target. {@h}10 ({@damage 2d6 + 4}) slashing damage."
+					]
+				},
+				{
+					"name": "Claw",
+					"entries": [
+						"{@atk mw}  {@hit 7} to hit, reach 10 ft., one target. {@h}8 ({@damage 2d4 + 4}) slashing damage, and the target creature must make a {@dc 13} Dexterity saving throw. On a failure, the creature is {@condition Grappled|XPHB}. When {@condition Grappled|XPHB} in this fashion, the aglæcwif has advantage on its bite attack against the {@condition Grappled|XPHB} target. The aglæcwif can only have one creature {@condition Grappled|XPHB} at a time."
+					]
+				},
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atk mw}  {@hit 7} to hit, reach 5 ft., one target. {@h}16 ({@damage 3d8 + 4}) piercing damage."
+					]
+				},
+				{
+					"name": "Control Water",
+					"entries": [
+						"On its turn, the aglæcwif can cause one effect enumerated in the Regional Effects section. It can have up to three effects occurring simultaneously. It can cancel any or all of the effects at any time during its turn.",
+						"Regional Effects",
+						"When an aglæcwif establishes a lair, it gains control over the body of water surrounding the lair, creating the following effects:",
+						"The aglæcwif is immediately aware of any new arrival, whether object or creature, within the body of water within five miles of its lair.",
+						"The aglæcwif has a certain amount of control over the water around their lair. Within a mile of its lair, the aglæcwif can cause any of the effects enumerated in the {@spell Control Water|PHB} spell, can create a tidal wave (as per the {@spell Tidal Wave|XGE} spell), or can increase or decrease the temperature of the water within a range of up to boiling or down to freezing."
+					]
+				}
+			],
+			"traitTags": [
+				"Amphibious",
+				"Keen Senses",
+				"Regeneration"
+			],
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"C",
+				"GI"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"spellcastingTags": [
+				"I"
+			],
+			"miscTags": [
+				"MW",
+				"RCH"
+			],
+			"conditionInflict": [
+				"grappled"
+			],
+			"savingThrowForced": [
+				"dexterity"
+			]
+		},
+		{
+			"name": "Deathsteed",
+			"source": "Citadel4",
+			"page": 88,
+			"size": [
+				"L"
+			],
+			"type": "undead",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"{@item chain mail|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 85,
+				"formula": "10d10 + 30"
+			},
+			"speed": {
+				"walk": 50,
+				"fly": 50
+			},
+			"str": 18,
+			"dex": 12,
+			"con": 16,
+			"int": 6,
+			"wis": 13,
+			"cha": 7,
+			"save": {
+				"wis": "+4"
+			},
+			"senses": [
+				"darkvision 120 ft"
+			],
+			"passive": 11,
+			"resist": [
+				"necrotic"
+			],
+			"immune": [
+				"poison"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"poisoned"
+			],
+			"languages": [
+				"understands one language the light hunter speaks but can't speak; telepathy 1 mile (with its light hunter only)"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"name": "Aura of Consumption",
+					"entries": [
+						"This steed casts a long shadow. Whenever a creature that isn't undead takes damage while within 20 feet of a deathsteed, it takes an additional 3 ({@damage 1d6}) necrotic damage."
+					]
+				},
+				{
+					"name": "Dissipate",
+					"entries": [
+						"When the light hunter steed drops to 0 hit points, it disappears, leaving no corpse."
+					]
+				},
+				{
+					"name": "Trample",
+					"entries": [
+						"If a creature is {@condition Prone|XPHB}, the steed can use a bonus action to make a hooves attack against it."
+					]
+				},
+				{
+					"name": "Turning Bond",
+					"entries": [
+						"If within 30 feet of its light hunter master, the light hunter steed can't be turned unless the same effect also turns the light hunter."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Hooves",
+					"entries": [
+						"{@atk mw}  {@hit 6} to hit, reach 5 ft., one target. {@h}11 ({@damage 2d6 + 4}) Bludgeoning damage and 9 ({@damage 2d8}) Necrotic damage."
+					]
+				}
+			],
+			"senseTags": [
+				"SD"
+			],
+			"languageTags": [
+				"CS",
+				"TP"
+			],
+			"damageTags": [
+				"B",
+				"N"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"prone"
+			]
+		},
+		{
+			"name": "Light Hunter",
+			"source": "Citadel4",
+			"page": 89,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"{@item plate armor|PHB|plate}"
+					]
+				}
+			],
+			"hp": {
+				"average": 150,
+				"formula": "20d8 + 60"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 18,
+			"dex": 11,
+			"con": 16,
+			"int": 10,
+			"wis": 14,
+			"cha": 15,
+			"save": {
+				"wis": "+6"
+			},
+			"skill": {
+				"perception": "+6",
+				"survival": "+6"
+			},
+			"senses": [
+				"darkvision 120 ft"
+			],
+			"passive": 15,
+			"resist": [
+				"necrotic",
+				{
+					"resist": [
+						"bludgeoning",
+						"piercing",
+						"slashing"
+					],
+					"note": "from nonmagical attacks that aren't silvered",
+					"cond": true
+				}
+			],
+			"immune": [
+				"poison",
+				"radiant"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"poisoned"
+			],
+			"languages": [
+				"the languages it knew in life; telepathy 1 mile (with its steed only)"
+			],
+			"cr": "9",
+			"trait": [
+				{
+					"name": "Charge",
+					"entries": [
+						"If the light hunter moves at least 20 feet straight toward a target and then hits with a weapon attack on the same turn, the target takes an extra 14 ({@damage 4d6}) damage."
+					]
+				},
+				{
+					"name": "Luminous Awe",
+					"entries": [
+						"The light hunter is entranced by the light of the sun. If it sees sunlight (other than another light hunter), the light hunter must make a {@dc 19} Wisdom saving throw or be {@condition stunned} for 1 hour. The light hunter remains {@condition stunned} even if the light was created by a spell that ends before an hour has passed. However, this e ect ends immediately if the light hunter takes damage."
+					]
+				},
+				{
+					"name": "Mounted Tactics",
+					"entries": [
+						"The light hunter is bonded to a deathsteed. The hunter and its steed act on the same initiative, and the steed takes its turn after the hunter and has no restrictions on its actions. The hunter can force an attack that targets the steed to target the hunter instead. If the hunter's steed is destroyed, the hunter is dismounted but lands on its feet in a space of its choice within 5 feet of where the mount disappeared."
+					]
+				},
+				{
+					"name": "Unholy Radiance",
+					"entries": [
+						"Gleaming golden light glows from the light hunter's bones. It sheds bright light for 30 feet and dim light for another 30 feet. This light is sunlight. Creatures within either of these areas have Disadvantage on saving throws and take an additional 3 ({@damage 1d6}) radiant damage whenever they take damage from an attack or spell. {@spell Light|PHB} hunters and deathsteeds aren't affected by this trait."
+					]
+				},
+				{
+					"name": "Turning Bond",
+					"entries": [
+						"If within 30 feet of its deathsteed, the light hunter can't be turned unless the same effect also turns the steed."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The light hunter makes two sun saber attacks."
+					]
+				},
+				{
+					"name": "Sun Saber",
+					"entries": [
+						"{@atk mw}  {@hit 8} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d6 + 4}) Piercing damage and 18 ({@damage 4d8}) Radiant damage. If the light hunter is mounted and the target is a creature, the target must succeed on a {@dc 16} Strength saving throw or fall {@condition prone}."
+					]
+				},
+				{
+					"name": "Summon Steed (Recharges after a Short or Long Rest)",
+					"entries": [
+						"A deathsteed appears in an unoccupied space the light hunter can see within 30 feet of it. This deathsteed is bonded to the light hunter, and it can't be summoned again until it is dismissed to a pocket dimension as an action, or it is destroyed. When summoned, this steed is restored to its hit point maximum. If the hunter enters an encounter riding the steed, this action requires recharge."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Solar Flare (Recharges after a Long Rest)",
+					"entries": [
+						"When the light hunter is reduced to 75 hit points or lower, its full interior light blazes forth. All creatures within 60 feet of it other than other light hunters or deathsteeds must succeed on a {@dc 15} Constitution saving throw or take 42 ({@damage 12d6}) radiant damage and be {@condition blinded} for 1 minute. On a successful save, it takes half as much damage and isn't {@condition blinded}. While this reaction requires recharge, the light hunter takes an extra 7 ({@damage 2d6}) force damage whenever it takes damage from an attack or spell."
+					]
+				}
+			],
+			"traitTags": [
+				"Charge"
+			],
+			"senseTags": [
+				"SD"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"LF",
+				"TP"
+			],
+			"damageTags": [
+				"O",
+				"P",
+				"R"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"blinded",
+				"prone"
+			],
+			"savingThrowForced": [
+				"constitution",
+				"strength",
+				"wisdom"
+			]
+		},
+		{
+			"name": "Liliyana Telepsik",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 90,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"L",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item breastplate|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 30,
+				"formula": "6d8 + 3"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 12,
+			"con": 10,
+			"int": 12,
+			"wis": 18,
+			"cha": 16,
+			"skill": {
+				"medicine": "+7",
+				"insight": "+4",
+				"persuasion": "+6"
+			},
+			"passive": 11,
+			"languages": [
+				"Common"
+			],
+			"cr": "3",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Liliyana is a 5th-level spellcaster. Her spellcasting ability is Wisdom (spell save {@dc 15}, {@hit 7} to hit with spell attacks). Liliyana has the following cleric spells prepared:"
+					],
+					"spells": {
+						"0": {
+							"spells": [
+								"{@spell guidance}",
+								"{@spell resistance}",
+								"{@spell sacred flame}",
+								"{@spell spare the dying}"
+							]
+						},
+						"1": {
+							"slots": 4,
+							"spells": [
+								"{@spell cure wounds}",
+								"{@spell healing word}",
+								"{@spell sanctuary}"
+							]
+						},
+						"2": {
+							"slots": 3,
+							"spells": [
+								"{@spell lesser restoration}",
+								"{@spell prayer of healing}",
+								"{@spell scorching ray}"
+							]
+						},
+						"3": {
+							"slots": 2,
+							"spells": [
+								"{@spell beacon of hope}",
+								"{@spell remove curse}",
+								"{@spell revivify}",
+								"{@spell spirit guardians}"
+							]
+						}
+					},
+					"ability": "wis"
+				}
+			],
+			"trait": [
+				{
+					"name": "Last Stand (Recharges after a Long Rest)",
+					"entries": [
+						"When Liliyana drops to 0 hit points, she can drop to 1 hit point instead, and an arc of divine energy bursts forth from her. Creatures within 15 feet of Liliyana must make a Constitution saving throw, taking 10 ({@damage 3d6}) radiant damage on a failed save or half as much damage on a success."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw}  {@hit 4} to hit, reach 5 ft., one target. {@h}4 ({@damage 1d6 + 1}) Slashing damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"shortsword|phb"
+			],
+			"languageTags": [
+				"C"
+			],
+			"spellcastingTags": [
+				"CC"
+			],
+			"miscTags": [
+				"MW",
+				"MLW"
+			],
+			"damageTags": [
+				"R",
+				"S"
+			],
+			"damageTagsSpell": [
+				"F",
+				"N",
+				"R"
+			],
+			"savingThrowForcedSpell": [
+				"dexterity",
+				"wisdom"
+			]
+		},
+		{
+			"name": "Krin Everburrow",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 15,
+			"size": [
+				"S"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"halfling"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 27,
+				"formula": "6d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 15,
+			"con": 10,
+			"int": 12,
+			"wis": 14,
+			"cha": 16,
+			"skill": {
+				"deception": "+5",
+				"insight": "+4",
+				"investigation": "+5",
+				"perception": "+6",
+				"persuasion": "+5",
+				"sleight of hand": "+4",
+				"stealth": "+4"
+			},
+			"passive": 16,
+			"languages": [
+				"Common"
+			],
+			"cr": "1",
+			"trait": [
+				{
+					"name": "Cunning Action",
+					"entries": [
+						"On each of their turns, Krin can use a bonus action to take the Dash, Disengage, or Hide action."
+					]
+				},
+				{
+					"name": "Halfling Nimbleness",
+					"entries": [
+						"Krin can move through a space of a Medium or larger creature."
+					]
+				},
+				{
+					"name": "Sneak Attack (1/Turn)",
+					"entries": [
+						"Krin deals an extra 7 ({@damage 2d6}) damage when they hit a target with a weapon attack and have advantage on the attack roll, or when the target is within 5 feet of an ally of Krin that isn't incapacitated and Krin doesn't have disadvantage on the attack roll."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Krin makes two melee attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw}  {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Hand Crossbow",
+					"entries": [
+						"{@atk rw}  {@hit 4} to hit, range 30/120 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"hand crossbow|phb",
+				"shortsword|phb"
+			],
+			"traitTags": [
+				"Sneak Attack"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RNG",
+				"RW"
+			]
+		},
+		{
+			"name": "Analise Narn",
+			"isNamedCreature": true,
+			"source": "Citadel4",
+			"page": 15,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-elf"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				10,
+				{
+					"ac": 15,
+					"condition": "with mage armor",
+					"braces": true
+				}
+			],
+			"hp": {
+				"average": 20,
+				"formula": "2d12 + 7"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 9,
+			"dex": 12,
+			"con": 11,
+			"int": 15,
+			"wis": 12,
+			"cha": 11,
+			"save": {
+				"int": "+4",
+				"wis": "+3"
+			},
+			"skill": {
+				"arcana": "+4",
+				"history": "+4"
+			},
+			"passive": 11,
+			"languages": [
+				"Common"
+			],
+			"cr": "3",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Analise is a 3rd-level spellcaster. Her spellcasting ability is Intelligence (spell save {@dc 12}, {@hit 4} to hit with spell attacks). Analise has the following wizard spells prepared:"
+					],
+					"spells": {
+						"0": {
+							"spells": [
+								"{@spell fire bolt}",
+								"{@spell light}",
+								"{@spell prestidigitation}"
+							]
+						},
+						"1": {
+							"slots": 4,
+							"spells": [
+								"{@spell detect magic}",
+								"{@spell mage armor}",
+								"{@spell magic missile}",
+								"{@spell shield}"
+							]
+						},
+						"2": {
+							"slots": 3,
+							"spells": [
+								"{@spell misty step}",
+								"{@spell suggestion}"
+							]
+						},
+						"3": {
+							"slots": 2,
+							"spells": [
+								"{@spell counterspell}",
+								"{@spell fireball}",
+								"{@spell fly}"
+							]
+						}
+					},
+					"ability": "int"
+				}
+			],
+			"action": [
+				{
+					"name": "Dagger",
+					"entries": [
+						"Melee  or Ranged Weapon Attack:  {@hit 3} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}3 ({@damage 1d4 + 1}) piercing damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"dagger|phb"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P"
+			],
+			"damageTagsSpell": [
+				"F",
+				"O"
+			],
+			"spellcastingTags": [
+				"CW"
+			],
+			"miscTags": [
+				"MLW"
+			],
+			"savingThrowForcedSpell": [
+				"dexterity",
+				"wisdom"
+			]
+		}
+	],
+	"feat": [],
+	"spell": []
+}

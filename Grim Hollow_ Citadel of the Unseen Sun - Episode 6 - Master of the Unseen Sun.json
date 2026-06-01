@@ -1,0 +1,1325 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "Citadel6",
+				"abbreviation": "GHCUS6",
+				"full": "Grim Hollow: Citadel of the Unseen Sun - Episode 6 - Master of the Unseen Sun",
+				"version": "1",
+				"authors": [
+					"Ghostfire Gaming"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"item": [],
+	"monster": [
+		{
+			"name": "Krin Everburrow",
+			"isNamedCreature": true,
+			"source": "Citadel6",
+			"page": 21,
+			"size": [
+				"S"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"halfling"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item studded leather armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 78,
+				"formula": "12d8 + 24"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 16,
+			"con": 14,
+			"int": 13,
+			"wis": 14,
+			"cha": 16,
+			"save": {
+				"dex": "+6",
+				"int": "+4"
+			},
+			"skill": {
+				"acrobatics": "+6",
+				"deception": "+6",
+				"insight": "+5",
+				"investigation": "+5",
+				"perception": "+5",
+				"persuasion": "+6",
+				"sleight of hand": "+6",
+				"stealth": "+6"
+			},
+			"passive": 16,
+			"languages": [
+				"Common"
+			],
+			"cr": "8",
+			"trait": [
+				{
+					"name": "Assassinate",
+					"entries": [
+						"During their first turn, Krin has advantage on attack rolls against any creature that hasn't taken a turn. Any hit Krin scores against a {@status surprised} creature is a critical hit."
+					]
+				},
+				{
+					"name": "Evasion",
+					"entries": [
+						"If Krin is subjected to an effect that allows them to make a Dexterity saving throw to take only half damage, they instead take no damage if they succeed on the saving throw, and only half damage if they fail."
+					]
+				},
+				{
+					"name": "Cunning Action",
+					"entries": [
+						"On each of their turns, Krin can use a bonus action to take the Dash, Disengage, or Hide action."
+					]
+				},
+				{
+					"name": "Halfling Nimbleness",
+					"entries": [
+						"Krin can move through a space of a Medium or larger creature."
+					]
+				},
+				{
+					"name": "Sneak Attack (1/Turn)",
+					"entries": [
+						"Krin deals an extra 14 ({@damage 4d6}) damage when they hit a target with a weapon attack and have advantage on the attack roll, or when the target is within 5 feet of an ally of Krin that isn't incapacitated and Krin doesn't have disadvantage on the attack roll."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Krin makes two melee attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage, and the target must make a {@dc 15} Constitution saving throw, taking 24 ({@damage 7d6}) poison damage on a failed save, or half as much damage on a successful one."
+					]
+				},
+				{
+					"name": "Light Crossbow",
+					"entries": [
+						"{@atk rw} {@hit 6} to hit, range 80/320 ft., one target. {@h}7 ({@damage 1d8 + 3}) piercing damage, and the target must make a {@dc 15} Constitution saving throw, taking 24 ({@damage 7d6}) poison damage on a failed save, or half as much damage on a successful one."
+					]
+				}
+			]
+		},
+		{
+			"name": "Dorra Malar",
+			"source": "Citadel6",
+			"page": 21,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"C",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 20,
+					"from": [
+						"{@item plate armor|phb}",
+						"{@item shield|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 112,
+				"formula": "15d8 + 45"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 18,
+			"dex": 15,
+			"con": 16,
+			"int": 10,
+			"wis": 12,
+			"cha": 15,
+			"skill": {
+				"athletics": "+10",
+				"intimidation": "+5",
+				"perception": "+3"
+			},
+			"passive": 14,
+			"languages": [
+				"Common"
+			],
+			"cr": "5",
+			"trait": [
+				{
+					"name": "Brave",
+					"entries": [
+						"Dorra has advantage on saving throws against being {@condition frightened}."
+					]
+				},
+				{
+					"name": "Brute",
+					"entries": [
+						"A melee weapon deals one extra die of its damage when Dorra hits with it (included in the attack)."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Dorra makes: three melee attacks, no more than one of which can be a shortsword attack or a shield bash attack; or two ranged attacks."
+					]
+				},
+				{
+					"name": "Longsword",
+					"entries": [
+						"{@atk mw}  {@hit 7} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 4}) slashing damage, or 8 ({@damage 1d10 + 4}) slashing damage if used with two hands."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw}  {@hit 7} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 4}) piercing damage."
+					]
+				},
+				{
+					"name": "Spear",
+					"entries": [
+						"{@atk mw,rw} {@hit 7} to hit, reach 5 ft. and range 20/60 ft., one target. {@h}11 ({@damage 2d6 + 4}) piercing damage, or 13 ({@damage 2d8 + 4}) piercing damage if used with two hands to make a melee attack."
+					]
+				},
+				{
+					"name": "Shield Bash",
+					"entries": [
+						"{@atk mw} {@hit 7} to hit, reach 5 ft., one creature. {@h}9 ({@damage 2d4 + 4}) bludgeoning damage. If the target is a Medium or smaller creature, it must succeed on a {@dc 15} Strength saving throw or be knocked {@condition prone}."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atk rw}  {@hit 3} to hit, range 100/400 ft., one target. {@h}6 ({@damage 1d10 + 1}) piercing damage."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Parry",
+					"entries": [
+						"When Dorra is hit by a melee attack from an attacker she can see, and is holding a melee weapon, she uses her Reaction to add 2 to her AC against that attack, possibly causing it to miss."
+					]
+				}
+			],
+			"actionTags": [
+				"Multiattack",
+				"Parry"
+			],
+			"languageTags": [
+				"C"
+			]
+		},
+		{
+			"name": "Analise Narn",
+			"isNamedCreature": true,
+			"source": "Citadel6",
+			"page": 21,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-elf"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				12,
+				{
+					"ac": 15,
+					"condition": "with {@spell mage armor}",
+					"braces": true
+				}
+			],
+			"hp": {
+				"average": 40,
+				"formula": "9d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 9,
+			"dex": 14,
+			"con": 11,
+			"int": 17,
+			"wis": 12,
+			"cha": 11,
+			"save": {
+				"int": "+6",
+				"wis": "+4"
+			},
+			"skill": {
+				"arcana": "+6",
+				"history": "+6"
+			},
+			"passive": 11,
+			"languages": [
+				"Common"
+			],
+			"cr": "3",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Analise is a 9th-level spellcaster. Her spellcasting ability is Intelligence (spell save {@dc 12}, {@hit 4} to hit with spell attacks). Analise has the following wizard spells prepared:"
+					],
+					"spells": {
+						"0": {
+							"spells": [
+								"{@spell fire bolt}",
+								"{@spell light}",
+								"{@spell mage hand}",
+								"{@spell prestidigitation}"
+							]
+						},
+						"1": {
+							"slots": 4,
+							"spells": [
+								"{@spell detect magic}",
+								"{@spell mage armor}",
+								"{@spell magic missile}",
+								"{@spell shield}"
+							]
+						},
+						"2": {
+							"slots": 3,
+							"spells": [
+								"{@spell misty step}",
+								"{@spell suggestion}"
+							]
+						},
+						"3": {
+							"slots": 2,
+							"spells": [
+								"{@spell counterspell}",
+								"{@spell fireball}",
+								"{@spell fly}"
+							]
+						},
+						"4": {
+							"slots": 3,
+							"spells": [
+								"{@spell greater invisibility}",
+								"{@spell ice storm}"
+							]
+						},
+						"5": {
+							"slots": 1,
+							"spells": [
+								"{@spell cone of cold}"
+							]
+						},
+						"ability": "int"
+					}
+				}
+			],
+			"action": [
+				{
+					"name": "Dagger",
+					"entries": [
+						"{@atk mw,rw} {@hit 5} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}4 ({@damage 1d4 + 2}) piercing damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"dagger|phb"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P"
+			],
+			"damageTagsSpell": [
+				"F",
+				"O"
+			],
+			"spellcastingTags": [
+				"CW"
+			],
+			"miscTags": [
+				"MLW"
+			],
+			"savingThrowForcedSpell": [
+				"dexterity",
+				"wisdom"
+			]
+		},
+		{
+			"name": "Beocca",
+			"source": "Citadel6",
+			"page": 21,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 13,
+				"formula": "2d8 + 4"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 14,
+			"con": 15,
+			"int": 6,
+			"wis": 8,
+			"cha": 5,
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 9,
+			"immune": [
+				"poison"
+			],
+			"vulnerable": [
+				"bludgeoning"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"poisoned"
+			],
+			"languages": [
+				"Common"
+			],
+			"cr": "1/4",
+			"action": [
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw}  {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Shortbow",
+					"entries": [
+						"{@atk rw}  {@hit 4} to hit, range 80/320 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"shortbow|phb",
+				"shortsword|phb"
+			],
+			"senseTags": [
+				"D"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"P"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RNG",
+				"RW"
+			]
+		},
+		{
+			"name": "Stanislaus Padrasc",
+			"source": "Citadel6",
+			"page": 22,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-orc"
+				]
+			},
+			"alignment": [
+				"L",
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"{@item plate armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 52,
+				"formula": "8d8 + 16"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 11,
+			"con": 14,
+			"int": 11,
+			"wis": 11,
+			"cha": 15,
+			"save": {
+				"con": "+4",
+				"wis": "+2"
+			},
+			"passive": 10,
+			"languages": [
+				"Common",
+				"Orcish"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"name": "Brave",
+					"entries": [
+						"Stanislaus has advantage on saving throws against being {@condition frightened}."
+					]
+				},
+				{
+					"name": "Relentless Endurance",
+					"entries": [
+						"When reduced to 0 hit points, Stanislaus drops to 1 hit point instead (but can't do this again until he finishes a long rest). When he uses this ability, Stanislaus ignores Instant Death."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Stanislaus makes two melee attacks."
+					]
+				},
+				{
+					"name": "Greatsword",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}10 ({@damage 2d6 + 3}) slashing damage."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atk rw} {@hit 2} to hit, range 100/400 ft., one target. {@h}5 ({@damage 1d10}) piercing damage."
+					]
+				},
+				{
+					"name": "Leadership (Recharges after a Short or Long Rest)",
+					"entries": [
+						"For 1 minute, Stanislaus can utter a special command or warning whenever a nonhostile creature that he can see within 30 feet makes an attack roll or a saving throw. The creature can add a {@dice d4} to its roll provided it can hear and understand Stanislaus. A creature can benefit from only one Leadership die at a time. This effect ends if Stanislaus is {@condition incapacitated}."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Parry",
+					"entries": [
+						"Stanislaus adds 2 to his AC against one melee attack that would hit him. To do so, Stanislaus must see the attacker and be wielding a melee weapon."
+					]
+				}
+			],
+			"environment": [
+				"urban"
+			]
+		},
+		{
+			"name": "Urgnat Spinehammer",
+			"isNamedCreature": true,
+			"source": "Citadel6",
+			"page": 51,
+			"size": [
+				"H"
+			],
+			"type": "undead",
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"{@item plate armor|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 162,
+				"formula": "13d12 + 78"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 25,
+			"dex": 9,
+			"con": 23,
+			"int": 10,
+			"wis": 14,
+			"cha": 13,
+			"save": {
+				"dex": "+3",
+				"con": "+10",
+				"cha": "+5"
+			},
+			"skill": {
+				"athletics": "+11",
+				"perception": "+6"
+			},
+			"passive": 16,
+			"immune": [
+				"fire",
+				"poison"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"poisoned"
+			],
+			"languages": [
+				"Giant"
+			],
+			"cr": "9",
+			"trait": [
+				{
+					"name": "Blazing Undead Fortitude",
+					"entries": [
+						"If damage reduces Urgnat Spinehammer to 0 hit points, he can make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is from cold damage or a critical hit. On a success, the Urgnat drops to 1 hit point instead."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Urgnat makes two greatsword attacks."
+					]
+				},
+				{
+					"name": "Greatsword",
+					"entries": [
+						"{@atk mw}  {@hit 11} to hit, reach 10 ft., one target. {@h}28 ({@damage 6d6 + 7}) slashing damage."
+					]
+				},
+				{
+					"name": "Rock",
+					"entries": [
+						"{@atk rw}  {@hit 11} to hit, range 60/240 ft., one target. {@h}29 ({@damage 4d10 + 7}) bludgeoning damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"greatsword|phb"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"GI"
+			],
+			"damageTags": [
+				"B",
+				"S"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RCH",
+				"RW"
+			]
+		},
+		{
+			"name": "Kasimir’s Simulacrum",
+			"source": "Citadel6",
+			"page": 67,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human simulacrum"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 99,
+				"formula": "18d8 + 18"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 14,
+			"con": 12,
+			"int": 20,
+			"wis": 15,
+			"cha": 16,
+			"save": {
+				"int": "+9",
+				"wis": "+6"
+			},
+			"skill": {
+				"arcana": "+11",
+				"history": "+11"
+			},
+			"passive": 12,
+			"resist": [
+				{
+					"special": "damage from spells"
+				}
+			],
+			"languages": [
+				"Common",
+				"five others"
+			],
+			"cr": "5",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"The simulacrum has the following cantrips prepared:"
+					],
+					"will": [
+						"{@spell} *",
+						"{@spell} *"
+					],
+					"spells": {
+						"0": {
+							"spells": [
+								"{@spell fire bolt}",
+								"{@spell light}",
+								"{@spell mage hand}",
+								"{@spell prestidigitation}",
+								"{@spell shocking grasp}"
+							]
+						}
+					},
+					"ability": "int",
+					"hidden": [
+						"will"
+					]
+				}
+			],
+			"trait": [
+				{
+					"name": "Magic Resistance",
+					"entries": [
+						"The simulacrum has advantage on saving throws against spells and other magical effects."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Dagger",
+					"entries": [
+						"Melee  or Ranged Weapon Attack:  {@hit 6} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}4 ({@damage 1d4 + 2}) piercing damage."
+					]
+				}
+			]
+		},
+		{
+			"name": "Bone Mason Architect",
+			"source": "Citadel6",
+			"page": 83,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 65,
+				"formula": "10d8 + 20"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 13,
+			"dex": 10,
+			"con": 14,
+			"int": 15,
+			"wis": 17,
+			"cha": 13,
+			"save": {
+				"wis": "+5",
+				"cha": "+3"
+			},
+			"skill": {
+				"arcana": "+4",
+				"insight": "+5",
+				"perception": "+5"
+			},
+			"senses": [
+				"truesight 120"
+			],
+			"passive": 15,
+			"resist": [
+				"necrotic",
+				"radiant",
+				{
+					"resist": [
+						"bludgeoning",
+						"piercing",
+						"slashing"
+					],
+					"note": "from nonmagical attacks that aren't adamantine",
+					"cond": true
+				}
+			],
+			"immune": [
+				"fire",
+				"poison"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"poisoned"
+			],
+			"languages": [
+				"Common"
+			],
+			"cr": "6",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"The architect casts one of the following spells, using Wisdom as its spellcasting ability (spell save {@dc 14}):"
+					],
+					"will": [
+						"{@spell bane}",
+						"{@spell guidance}",
+						"{@spell mending}",
+						"{@spell thaumaturgy}"
+					],
+					"daily": {
+						"2e": [
+							"{@spell dispel magic}",
+							"{@spell heat metal}",
+							"{@spell shatter}",
+							"{@spell spirit guardians}"
+						],
+						"1e": [
+							"{@spell banishment}",
+							"{@spell fabricate}",
+							"{@spell flame strike}"
+						]
+					},
+					"ability": "wis",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"name": "Fire Absorption",
+					"entries": [
+						"Whenever the bone mason is subjected to fire damage, it takes no damage and regains a number of hit points equal to half the fire damage dealt."
+					]
+				},
+				{
+					"name": "Rejuvenation",
+					"entries": [
+						"Unless its remains are disintegrated or targeted by {@spell dispel magic}, a bone mason architect reconstitutes itself with full hit points after 1 hour."
+					]
+				},
+				{
+					"name": "Many-Armed Incantations",
+					"entries": [
+						"Once on each of its turns, the bone mason architect may cast a spell with a casting time of 1 action as a bonus action."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Heated Claw",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. Hit : 4 ({@damage 1d6 + 1} slashing damage) plus 10 ({@damage 3d6}) fire damage."
+					]
+				},
+				{
+					"name": "Radiant Bolt",
+					"entries": [
+						"{@atk rs} {@hit 6} to hit, range 120 ft., one target. Hit : 14 ({@damage 4d6}) radiant damage, and the target must succeed on a {@dc 14} Constitution saving throw or become {@condition blinded} until the end of the bone mason's next turn."
+					]
+				}
+			],
+			"traitTags": [
+				"Damage Absorption",
+				"Rejuvenation"
+			],
+			"senseTags": [
+				"U"
+			],
+			"languageTags": [
+				"C"
+			],
+			"damageTags": [
+				"F",
+				"R"
+			],
+			"damageTagsSpell": [
+				"F",
+				"N",
+				"R",
+				"T"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MW",
+				"RA"
+			],
+			"conditionInflict": [
+				"blinded"
+			],
+			"conditionInflictSpell": [
+				"incapacitated"
+			],
+			"savingThrowForced": [
+				"constitution"
+			],
+			"savingThrowForcedSpell": [
+				"charisma",
+				"constitution",
+				"dexterity",
+				"wisdom"
+			]
+		},
+		{
+			"name": "Giant Death's Head Moth",
+			"source": "Citadel6",
+			"page": 84,
+			"size": [
+				"H"
+			],
+			"type": "beast",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 59,
+				"formula": "7d12 + 14"
+			},
+			"speed": {
+				"walk": 10,
+				"fly": 60
+			},
+			"str": 17,
+			"dex": 15,
+			"con": 14,
+			"int": 3,
+			"wis": 15,
+			"cha": 5,
+			"senses": [
+				"blindsight 60 ft."
+			],
+			"passive": 12,
+			"cr": {
+				"cr": "2",
+				"xp": 700
+			},
+			"action": [
+				{
+					"name": "Mandible",
+					"entries": [
+						"Melee Weapon Attack : {@hit 5} to hit, reach 5 ft., one target. Hit : 17 ({@damage 4d6 + 3}) piercing damage."
+					]
+				}
+			],
+			"senseTags": [
+				"B"
+			],
+			"damageTags": [
+				"P"
+			]
+		},
+		{
+			"name": "Kasimir Sundrinker",
+			"isNamedCreature": true,
+			"source": "Citadel6",
+			"page": 83,
+			"size": [
+				"M"
+			],
+			"type": "Undead Lich",
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				18
+			],
+			"hp": {
+				"average": 65,
+				"formula": "10d8 + 20"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 16,
+			"con": 20,
+			"int": 22,
+			"wis": 17,
+			"cha": 19,
+			"save": {
+				"con": "+11",
+				"int": "+13",
+				"wis": "+9"
+			},
+			"skill": {
+				"arcana": "+20",
+				"history": "+13",
+				"insight": "+9",
+				"perception": "+9"
+			},
+			"senses": [
+				"truesight 120 ft."
+			],
+			"passive": 19,
+			"resist": [
+				"cold",
+				"lightning",
+				"necrotic"
+			],
+			"immune": [
+				"fire",
+				"poison",
+				"radiant",
+				{
+					"immune": [
+						"bludgeoning",
+						"piercing",
+						"slashing"
+					],
+					"note": "from nonmagical attacks",
+					"cond": true
+				}
+			],
+			"conditionImmune": [
+				"charmed",
+				"exhaustion",
+				"frightened",
+				"paralyzed",
+				"poisoned"
+			],
+			"languages": [
+				"all"
+			],
+			"cr": "21",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Kasimir is a 20th-level spellcaster. His spellcasting ability is Intelligence (spell save {@dc 21}, {@hit 13} to hit with spell attacks). He has the following wizard spells prepared:"
+					],
+					"spells": {
+						"0": {
+							"spells": [
+								"{@spell chill touch}",
+								"{@spell mage hand}",
+								"{@spell prestidigitation}"
+							]
+						},
+						"1": {
+							"slots": 4,
+							"spells": [
+								"{@spell guiding bolt}",
+								"{@spell magic missile}",
+								"{@spell shield}",
+								"{@spell sleep}"
+							]
+						},
+						"2": {
+							"slots": 3,
+							"spells": [
+								"{@spell hold person}",
+								"{@spell invisibility}",
+								"{@spell mirror image}",
+								"{@spell scorching ray}"
+							]
+						},
+						"3": {
+							"slots": 3,
+							"spells": [
+								"{@spell counterspell}",
+								"{@spell dispel magic}",
+								"{@spell fireball}"
+							]
+						},
+						"4": {
+							"slots": 3,
+							"spells": [
+								"{@spell dimension door}",
+								"{@spell Otiluke's resilient sphere}",
+								"{@spell wall of fire}"
+							]
+						},
+						"5": {
+							"slots": 3,
+							"spells": [
+								"{@spell Bigby's hand}",
+								"{@spell scrying}"
+							]
+						},
+						"6": {
+							"slots": 1,
+							"spells": [
+								"{@spell globe of invulnerability}",
+								"{@spell sunbeam}"
+							]
+						},
+						"7": {
+							"slots": 1,
+							"spells": [
+								"{@spell forcecage}",
+								"{@spell teleport}"
+							]
+						},
+						"8": {
+							"slots": 1,
+							"spells": [
+								"{@spell sunburst}"
+							]
+						},
+						"9": {
+							"slots": 1,
+							"spells": [
+								"{@spell time stop}"
+							]
+						}
+					},
+					"ability": "int"
+				}
+			],
+			"trait": [
+				{
+					"name": "Legendary Resistance (3/Day)",
+					"entries": [
+						"If Kasimir fails a saving throw, he can choose to succeed instead."
+					]
+				},
+				{
+					"name": "Power of the Sun",
+					"entries": [
+						"Kasimir Sundrinker's personal might changes depending on how many conduit cores were disabled.",
+						{
+							"type": "list",
+							"items": [
+								{
+									"type": "item",
+									"name": "Zero Conduit Cores Disabled",
+									"entries": [
+										"At the start of each of his turns, Kasimir Sundrinker gains 100 temporary hit points and regains 1 expanded use of his Legendary Resistance trait. With such powers, he is all but invincible."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Two Conduit Cores Disabled",
+									"entries": [
+										"At the start of each of his turns, Kasimir Sundrinker gains 50 temporary hit points."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Four Conduit Cores Disabled",
+									"entries": [
+										"Kasimir Sundrinker can't use lair actions."
+									]
+								},
+								{
+									"type": "item",
+									"name": "All Conduit Cores Disabled",
+									"entries": [
+										"Kasimir Sundrinker can't use legendary actions and loses all uses of his Legendary Resistance trait."
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "Radiant Scourge",
+					"entries": [
+						"When Kasimir casts a spell or uses an ability which deals necrotic damage, he can change the damage type of that spell or ability to radiant damage."
+					]
+				},
+				{
+					"name": "Rejuvenation",
+					"entries": [
+						"Unless his phylactery is destroyed, when Kasimir is destroyed he gains a new body in {@dice 1d10} days, regaining all his hit points and becoming active again. The new body appears within 5 feet of his phylactery."
+					]
+				},
+				{
+					"name": "Solar Absorption",
+					"entries": [
+						"Whenever Kasimir is subjected to fire or radiant damage, he takes no damage and regains a number of hit points equal to half the fire or radiant damage dealt."
+					]
+				},
+				{
+					"name": "Turn Resistance",
+					"entries": [
+						"The lich has advantage on saving throws against any effect that turns undead."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Searing Touch",
+					"entries": [
+						"{@atk ms}  {@hit 10} to hit, reach 5 ft., one creature. {@h}10 ({@damage 3d6}) fire damage, and the target ignites in flame. Until the target or another creature spends an action to extinguish the flames, it takes 10 ({@damage 3d6}) fire damage at the start of each of its turns. In addition, it and has disadvantage on attack rolls and ability checks until it starts a turn while not on fire."
+					]
+				}
+			],
+			"legendary": [
+				{
+					"name": "Cantrip",
+					"entries": [
+						"Kasimir casts a cantrip."
+					]
+				},
+				{
+					"name": "Searing Touch",
+					"entries": [
+						"Kasimir uses his Searing Touch."
+					]
+				},
+				{
+					"name": "Frightening Gaze (Costs 2 Actions)",
+					"entries": [
+						"Kasimir fixes his gaze on one creature he can see within 10 feet. The target must succeed on a {@dc 18} Wisdom saving throw or become {@condition Frightened|XPHB} for 1 minute. The {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to Kasimir's gaze for the next 24 hours."
+					]
+				},
+				{
+					"name": "Disrupt Life (Costs 3 Actions)",
+					"entries": [
+						"Each non-undead creature within 20 feet of Kasimir must make a {@dc 18} Constitution saving throw against this magic, taking 21 ({@damage 6d6}) necrotic damage on a failed save, or half as much on a successful one."
+					]
+				}
+			],
+			"traitTags": [
+				"Damage Absorption",
+				"Legendary Resistances",
+				"Rejuvenation",
+				"Turn Resistance"
+			],
+			"senseTags": [
+				"U"
+			],
+			"languageTags": [
+				"XX"
+			],
+			"damageTags": [
+				"F",
+				"N"
+			],
+			"damageTagsSpell": [
+				"B",
+				"F",
+				"N",
+				"O",
+				"R"
+			],
+			"spellcastingTags": [
+				"CW"
+			],
+			"miscTags": [
+				"MA"
+			],
+			"conditionInflict": [
+				"frightened"
+			],
+			"conditionInflictSpell": [
+				"blinded",
+				"invisible",
+				"paralyzed",
+				"unconscious"
+			],
+			"savingThrowForced": [
+				"constitution",
+				"wisdom"
+			],
+			"savingThrowForcedSpell": [
+				"charisma",
+				"constitution",
+				"dexterity",
+				"wisdom"
+			]
+		}
+	],
+	"feat": [
+		{
+			"name": "Solar-Powered Magic",
+			"source": "Citadel6",
+			"page": 75,
+			"entries": [
+				"Choose any three spells you know or can prepare that deal damage. When you cast those spells, you can choose for them to deal radiant damage instead of their normal damage type. Each time you gain a level, you can choose three different spells to be affected by this boon"
+			]
+		}
+	],
+	"spell": []
+}

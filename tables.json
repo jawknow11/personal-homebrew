@@ -1,0 +1,323 @@
+{
+	"siteVersion": "2.28.0",
+	"table": [
+		{
+			"type": "table",
+			"name": "Brachenwald Grove encounter table",
+			"colLabels": [
+				"d100",
+				"Encounter"
+			],
+			"colStyles": [
+				"col-1",
+				"col-4"
+			],
+			"rows": [
+				[
+					"1-39",
+					"2d10 Druids of the Sanguine Rite"
+				],
+				[
+					"40-49",
+					"1d20 Nosferatu (Drakkenheim)"
+				],
+				[
+					"50-58",
+					"1d6 Druids of the Sanguine Rite, 1d4 Crimson Knights"
+				],
+				[
+					"59-66",
+					"1d6 Druids of the Sanguine Rite, 1d4 Dark Confessors"
+				],
+				[
+					"67-76",
+					"1d12 Grim Custodians, 1d8 Druids of the Sanguine Rite"
+				],
+				[
+					"77-93",
+					"1d10 Hazeblood Vampires (Vrykolakas)"
+				],
+				[
+					"94-100",
+					"2d12 Zealots of Morrigan (Vrykolakas), Crypt-Starved Vladimir von Drakken"
+				]
+			]
+		},
+{
+			"type": "table",
+			"name": "Glitter Peak encounter table",
+			"colLabels": [
+				"d100",
+				"Encounter"
+			],
+			"colStyles": [
+				"col-1",
+				"col-4"
+			],
+			"rows": [
+				[
+					"1-2",
+					"2d10 Ettins"
+				],
+				[
+					"3-10",
+					"2d12 Galeb Duhrs"
+				],
+				[
+					"11-18",
+					"1 Kruthik Hive Lord, 2d10 Adult Kruthiks"
+				],
+				[
+					"19-26",
+					"1d6 Annis Hags"
+				],
+				[
+					"27-33",
+					"1 Storm Giant Quintessent, 1d10 Stone Giants (not necessarily hostile)"
+				],
+				[
+					"34-45",
+					"1 wounded dwarf Scout (not hostile)"
+				],
+				[
+					"46-57",
+					"1 Half-Ogre (not necessarily hostile)"
+				],
+				[
+					"58-63",
+					"1d8 Bulettes, 1d3 Bulette Pups"
+				],
+				[
+					"64-68",
+					"1 Roc"
+				],
+				[
+					"69-73",
+					"1d12 Basilisks"
+				],
+				[
+					"72-78",
+					"1 Hill Giant Subchief, 1d10 Hill Giants"
+				],
+				[
+					"77-83",
+					"1d10 Earth Elementals"
+				],
+				[
+					"84-89",
+					"1d12 Cyclops"
+				],
+				[
+					"80-92",
+					"1 lost Bulette Pup (not hostile)"
+				],
+				[
+					"93-98",
+					"1d20 + 1d10 Harpies"
+				],
+				[
+					"99-100",
+					"1 Zaratan (not necessarily hostile)"
+				]
+			]
+		},
+{
+			"type": "table",
+			"name": "Library Study table",
+			"colLabels": [
+				"1d100",
+				"Knowledge gained"
+			],
+			"colStyles": [
+				"col-1",
+				"col-2"
+			],
+			"rows": [
+				[
+					"1-12",
+					"Roll 1d10: you learn an Abjuration spell of your choice of that level, or a cantrip on a 10."
+				],
+				[
+					"13-23",
+					"Roll 3d3: you learn a Shadowsteel curse of a level no higher than the result of the roll."
+				],
+				[
+					"24-30",
+					"You gain the Monster Grimoire feature as if you were a Monster Hunter. The feature improves as you level up as if you were a Monster Hunter of a level equal to your character level. If you are a Monster Hunter, you can add one additional creature type to your grimoire, and do so again each time it improves. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"31-34",
+					"You gain the Monster Hunter's Studied Response feature. If you are a Monster Hunter, the first time each combat you use that feature, it does not cost a Reaction. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"35-38",
+					"You gain the Monster Hunter's Lair Sense feature. If you are a 14th-level Monster Hunter, the effects of that feature apply to Legendary Actions of all creature types. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"39-41",
+					"You gain an Ancient Monster Hunter's Grimoire. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"42",
+					"You find an Arcanist's Notebook. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"43",
+					"You find a Spelleater Grimoire. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"44",
+					"You find a Voracious Grimoire. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"45-54",
+					"You find a manual of proficiency of your choice, selected from The Ancient Library of Knowledge."
+				],
+				[
+					"55-64",
+					"You find a manual of expertise of your choice, selected from The Ancient Library of Knowledge."
+				],
+				[
+					"65",
+					"You find a Very Rare Lexicon of Many Languages."
+				],
+				[
+					"66",
+					"You find a Legendary Lexicon of Exotic Languages."
+				],
+				[
+					"67",
+					"You find a Rare Tome of Elemental Fury."
+				],
+				[
+					"68",
+					"You find a Very Rare Tome of Elemental Fury."
+				],
+				[
+					"69",
+					"You find a Legendary Tome of Elemental Fury."
+				],
+				[
+					"70",
+					"You find a Very Rare Greater Catalogue of the Weaponmaster."
+				],
+				[
+					"71",
+					"You find a Rare Lesser Catalogue of the Weaponmaster."
+				],
+				[
+					"72",
+					"You find a Legendary Tome of Spell Turning."
+				],
+				[
+					"73",
+					"You find a Tome of the Prepared Mind."
+				],
+				[
+					"74",
+					"You find a Tome of Eldritch Dominance."
+				],
+				[
+					"75",
+					"You find a Tome of Arcane Fluidity."
+				],
+				[
+					"76",
+					"You find a Tome of Unwavering Concentration."
+				],
+				[
+					"77",
+					"You find a Grimoire of the Timebender."
+				],
+				[
+					"78",
+					"You find a Grimoire of the Vampiric Blade."
+				],
+				[
+					"79",
+					"You find a Tome of the Tenacious Soul."
+				],
+				[
+					"81",
+					"You find a Very Rare Tome of the All-Seeing. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"82",
+					"You find a Tome of the Night Hunter. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"83",
+					"You find the Codex Anathema. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"84",
+					"You find a Historian's Notebook. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"85",
+					"You find a Codex of the Boundless Mind."
+				],
+				[
+					"86",
+					"You find a Tome of Beast Whispering. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"87",
+					"You find a Rare Tome of Spell Amplification."
+				],
+				[
+					"88",
+					"You find a Tome of the Stilled Tongue. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"89",
+					"You find a Tome of the Soaring Spirit. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"90",
+					"You find a Tome of the Ethereal Mind. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"91",
+					"You find a Very Rare Tome of Spell Amplification."
+				],
+				[
+					"92",
+					"You find a Legendary Tome of Spell Amplification."
+				],
+				[
+					"93",
+					"You find a Planecaller's Codex. You can reroll this result once per study session if you have already received this reward; if you roll it a second time, you gain no reward."
+				],
+				[
+					"94",
+					"You find the Forged Book of the Great Old One."
+				],
+				[
+					"95",
+					"You find a Rare Tome of Precise Casting."
+				],
+				[
+					"96",
+					"You find a Very Rare Tome of Precise Casting."
+				],
+				[
+					"97",
+					"You find a Legendary Tome of Precise Casting."
+				],
+				[
+					"98",
+					"You find an Artifact Tome of Spell Mastery."
+				],
+				[
+					"99",
+					"You find a Book of Vile Darkness (use the version from this supplement)."
+				],
+				[
+					"100",
+					"Choose a reward from the table. The DM may also permit you to select a book or scroll that is not in this table, but does not have to."
+				]
+			]
+		}
+	]
+}

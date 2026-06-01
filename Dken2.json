@@ -1,0 +1,101 @@
+{
+	"siteVersion": "2.28.0",
+	"table": [
+		{
+			"type": "table",
+			"page": 394,
+			"source": "JKN02",
+			"name": "Inner City Locations",
+			"colStyles": [
+				"col-1 text-center",
+				"col-11"
+			],
+			"rows": [
+				[
+					"d20",
+					"Description"
+				],
+				[
+					"1",
+					"Breakaway meteors demolished area. Broken cobblestones & toppled ruins riddled with small craters"
+				],
+				[
+					"2",
+					"Deserted trash-filled alleyway, access point to the sewers"
+				],
+				[
+					"3",
+					"Open plaza around small monument, fountain, or well"
+				],
+				[
+					"4",
+					"Courtyard leading to civic building, shrine, or chapel"
+				],
+				[
+					"5",
+					"Rows of dilapidated and heavily damaged townhouses"
+				],
+				[
+					"6",
+					"Half-burned restaurant. Menu & prices still readable. Skeletons slumped over the remains of their last meal"
+				],
+				[
+					"7",
+					"Busted-open sewer grate with bulging vines leaking purple puss"
+				],
+				[
+					"8",
+					"Damaged & broken carts from vendors. Covered in tiny holes from burning-hot droplets of meteoric iron"
+				],
+				[
+					"9",
+					"A sentient house possessed by the soul of its former occupant"
+				],
+				[
+					"10",
+					"Alchemist shop on fire caught in an erratic time loop. It catches fire, explodes, then the loop resets. Inside are some valuable potions"
+				],
+				[
+					"11",
+					"Broken-down classroom with lecture on chalkboard"
+				],
+				[
+					"12",
+					"A block of two-story townhomes made of brick. Many still stand, though windows have shattered. The sturdiest look like they may have been occupied recently"
+				],
+				[
+					"13",
+					"Noble’s manor, heavily damaged. The once stately gardens are now a tangle of death and decay. What treasures might lie inside for the taking?"
+				],
+				[
+					"14",
+					"A monument to a hero of Westemar, around which lie several burned skeletons of townsfolk who sought aid in their final moments"
+				],
+				[
+					"15",
+					"Open-air market with many carts and wagons arranged chaotically as residents tried to flee in those final moments"
+				],
+				[
+					"16",
+					"Government administration building that is mostly intact. Inside can be found the most recent taxes"
+				],
+				[
+					"17",
+					"Caspian trading enclave within the inner city. The buildings are painted in bright colors, though many have burned out"
+				],
+				[
+					"18",
+					"A noble manor that once featured a stately garden that is now overgrown with thick tangled sickly vines that leak purple puss"
+				],
+				[
+					"19",
+					"A battered theater, still advertising The Cuckold of Caspia, a bawdy comedy. Inside can be found many tattered costumes"
+				],
+				[
+					"20",
+					"Collapsed chapel to the Sacred Flame. Inside can be found a rare cleric scroll"
+				]
+			]
+		}
+	]
+}

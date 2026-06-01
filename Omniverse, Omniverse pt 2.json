@@ -1,0 +1,1452 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "JKN02",
+				"abbreviation": "JKN02",
+				"full": "Omniverse",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			},
+			{
+				"json": "JKN0202",
+				"abbreviation": "JKN02-02",
+				"full": "Omniverse pt 2",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"feat": [
+		{
+			"name": "Marked Cutter - Communals",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Comrades. You have {@variantrule Advantage|XPHB} on all Knowledge skill checks. If you're in combat in Sigil, on Bytopia, or anywhere that a Comrade is near, the faction will assist you to the best of its ability."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Ring Givers (monk)",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Ring Givers. You gain two Ki points."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Ring Givers (non-monk)",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Ring Givers. Choose one of the Monk abilities Flurry of Blows, Patient Defense, or Step of the Wind. You have one Ki point, replenishing each dawn, which can be spent on that ability."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Sign of One",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Signers. You have {@variantrule Advantage|XPHB} on saving throws against Illusion spells. If an Illusion spell would normally not give you a saving throw, you get one."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Society of Sensation",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Sensates. You have {@spell Darkvision|XPHB} to a distance of 60 ft. You have {@variantrule Proficiency|XPHB} in {@skill Perception|XPHB}. You have {@variantrule Advantage|XPHB} on saving throws against becoming {@condition Poisoned|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Transcendent Order",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Ciphers. You have {@variantrule Advantage|XPHB} and a +1 bonus to {@variantrule Initiative|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Zactars",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Zactars. You have {@variantrule Advantage|XPHB} on saving throws against being moved, including against being moved to another plane (e.g. {@spell Banishment|XPHB}), against your will."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Athar",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Lost. You have {@spell Resistance|PHB} to damage from divine spells and Advantage on saving throws against divine spells."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Believers of the Source",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Godsmen. You have Proficiency in Persuasion."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Xaositects",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Chaosmen. Each dawn, roll {@dice 1d20}. Use the result to determine which other faction's bonus you have for the day."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 1",
+					"entries": [
+						"Athar. You have {@spell Resistance|PHB} to damage from divine spells and Advantage on saving throws against divine spells."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 2",
+					"entries": [
+						"Believers of the Source. You have Proficiency in Persuasion."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 3",
+					"entries": [
+						"Bleak Cabal. You have Advantage on saving throws against mind-affecting spells, effects, and conditions, as well as those which force a certain behavior (such as {@spell Otto's Irresistible Dance|PHB} or {@spell Tasha's Hideous Laughter|PHB})."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 4",
+					"entries": [
+						"Communals. You have Advantage on all Knowledge skill checks. If you're in combat in Sigil, on Bytopia, or anywhere that a Comrade is near, the faction will assist you to the best of its ability."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 5",
+					"entries": [
+						"Doomguard. You have Proficiency with a weapon of your choice. You can change this to a different proficiency each time you level up."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 6",
+					"entries": [
+						"Dustmen. Unintelligent undead ignore you unless you attempt to harm them. Intelligent undead are generally predisposed not to harm you unless you attempt to harm them. This restriction does not apply to your companions."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 7",
+					"entries": [
+						"Fated. You gain Proficiency in one skill of your choice or with two tools of your choice."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 8",
+					"entries": [
+						"Fraternity of Order. You learn three Languages of your choice."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 9",
+					"entries": [
+						"Free League. You have Advantage and +1 bonus on saves against mind-affecting spells, effects, and conditions. If such an effect normally would not have a saving throw, you gain one."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 10",
+					"entries": [
+						"Harmonium. You learn the {@spell Charm Person|PHB} spell and can cast it once per day without using a spell slot or components."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 11",
+					"entries": [
+						"Incanterium. You learn a 1st- or 2nd-level Enchantment spell and can cast it once per day without using a spell slot or components. You can cast *Identify* as a Ritual at will."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 12",
+					"entries": [
+						"Mercykillers. You learn the {@spell Zone of Truth|PHB} spell and can cast it once per day without using a spell slot or components."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 13",
+					"entries": [
+						"Mind's Eye. You have Proficiency in Insight."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 14",
+					"entries": [
+						"Revolutionary League. Choose one of the other factions' bonuses. You have that bonus for the rest of the day."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 15",
+					"entries": [
+						"Ring Giver. If you are a Monk, you have two additional Ki points per day. If you are not a Monk, choose one of the Monk abilities Flurry of Blows, Patient Defense, or Step of the Wind. You have one Ki point, replenishing each dawn, which can be spent on that ability."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 16",
+					"entries": [
+						"Sign of One. You have Advantage on saving throws against Illusion spells. If an Illusion spell would normally not give you a saving throw, you get one."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 17",
+					"entries": [
+						"Society of Sensation. You have {@spell Darkvision|PHB} to a distance of 60 ft. You have Proficiency in perception. You have Advantage on saving throws against becoming {@condition Poisoned|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 18",
+					"entries": [
+						"Transcendent Order. You have Advantage and a +1 bonus to Initiative."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 19",
+					"entries": [
+						"Zactars. You have Advantage on saving throws against being moved, including being moved to another plane (e.g. {@spell Banishment|PHB}), against your will."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- 20",
+					"entries": [
+						"Reroll."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Revolutionary League",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Anarchists. Each dawn, choose one of the other factions' bonuses. For the rest of the day, you gain that bonus."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Athar",
+					"entries": [
+						"You have {@spell Resistance|PHB} to damage from divine spells and Advantage on saving throws against divine spells."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Believers of the Source",
+					"entries": [
+						"You have Proficiency in Persuasion."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Bleak Cabal",
+					"entries": [
+						"You have Advantage on saving throws against mind-affecting spells, effects, and conditions, as well as those which force a certain behavior (such as {@spell Otto's Irresistible Dance|PHB} or {@spell Tasha's Hideous Laughter|PHB})."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Communals",
+					"entries": [
+						"You have Advantage on all Knowledge skill checks. If you're in combat in Sigil, on Bytopia, or anywhere that a Comrade is near, the faction will assist you to the best of its ability."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Doomguard",
+					"entries": [
+						"You have Proficiency with a weapon of your choice. You can change this to a different proficiency each time you level up."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Dustmen",
+					"entries": [
+						"Unintelligent undead ignore you unless you attempt to harm them. Intelligent undead are generally predisposed not to harm you unless you attempt to harm them. This restriction does not apply to your companions."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Fated",
+					"entries": [
+						"You gain Proficiency in one skill of your choice or with two tools of your choice."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Fraternity of Order",
+					"entries": [
+						"You learn three Languages of your choice."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Free League",
+					"entries": [
+						"You have Advantage and +1 bonus on saves against mind-affecting spells, effects, and conditions. If such an effect normally would not have a saving throw, you gain one."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Harmonium",
+					"entries": [
+						"You learn the {@spell Charm Person|PHB} spell and can cast it once per day without using a spell slot or components."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Incanterium",
+					"entries": [
+						"You learn a 1st- or 2nd-level Enchantment spell and can cast it once per day without using a spell slot or components. You can cast *Identify* as a Ritual at will."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Mercykillers",
+					"entries": [
+						"You learn the {@spell Zone of Truth|PHB} spell and can cast it once per day without using a spell slot or components."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Mind's Eye",
+					"entries": [
+						"You have Proficiency in Insight."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Ring Giver",
+					"entries": [
+						"If you are a Monk, you have two additional Ki points per day. If you are not a Monk, choose one of the Monk abilities Flurry of Blows, Patient Defense, or Step of the Wind. You have one Ki point, replenishing each dawn, which can be spent on that ability."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Sign of One",
+					"entries": [
+						"You have Advantage on saving throws against Illusion spells. If an Illusion spell would normally not give you a saving throw, you get one."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Society of Sensation",
+					"entries": [
+						"You have {@spell Darkvision|PHB} to a distance of 60 ft. You have Proficiency in perception. You have Advantage on saving throws against becoming {@condition Poisoned|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Transcendent Order",
+					"entries": [
+						"You have Advantage and a +1 bonus to Initiative."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Xaositects",
+					"entries": [
+						"Roll {@dice 1d20}. Use the result to determine which other faction's bonus you have for the day."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "- Zactars",
+					"entries": [
+						"You have Advantage on saving throws against being moved, including being moved to another plane (e.g. {@spell Banishment|PHB}), against your will."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Mind's Eye",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Seekers. You have Proficiency in Insight."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Mercykillers",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the cops. You learn the {@spell Zone of Truth|PHB} spell and can cast it once per day without using a spell slot or components."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Incanterium",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Incanters. You learn a 1st- or 2nd-level Enchantment spell and can cast it once per day without using a spell slot or components. You can cast the {@spell Identify|PHB} spell as a Ritual at will."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Harmonium",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Hardheads. You learn the {@spell Charm Person|PHB} spell and can cast it once per day without using a spell slot or components."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Free League",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Indeps. You have Advantage and +1 bonus on saves against mind-affecting spells, effects, and conditions. If such an effect normally would not have a saving throw, you gain one."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Fraternity of Order",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Guvners. You learn three Languages of your choice."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Fated",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Takers, because you are an asshole. You gain Proficiency in one skill of your choice or with two tools of your choice."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Dustmen",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Dustmen. Unintelligent undead ignore you unless you attempt to harm them. Intelligent undead are generally predisposed not to harm you unless you attempt to harm them. This restriction does not apply to your companions."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Doomguard",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Sinkers. You have Proficiency with a weapon of your choice. You can change this to a different proficiency each time you level up."
+					]
+				}
+			]
+		},
+		{
+			"name": "Marked Cutter - Bleak Cabal",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have joined the Bleakers. You have Advantage on saving throws against mind-affecting spells, effects, and conditions, as well as those which force a certain behavior (such as {@spell Otto's Irresistible Dance|PHB} or {@spell Tasha's Hideous Laughter|PHB})."
+					]
+				}
+			]
+		},
+		{
+			"name": "Unknown Effect",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You have become slightly {@condition clumsy|MonstersOfDrakkenheim}. A few warty growths and small rashes have manifested on your body. When you roll a natural 1 on any roll (of any die) relating to physical activity, you fall {@condition Prone|XPHB}. You have {@variantrule Immunity|XPHB} to Poison damage and nonmagical, non-fungal diseases. Whenever you are healed, the healing is halved."
+					]
+				}
+			]
+		},
+		{
+			"name": "Crowns and Seals - 3pc bonus",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set Feat",
+					"entries": [
+						"While wearing three Crowns and Seals items, you gain a +1 bonus to Diplomacy and Statecraft."
+					]
+				}
+			]
+		},
+		{
+			"name": "Umamish Symbiosis",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": []
+				},
+				{
+					"type": "entries",
+					"name": "Umamish Symbiosis",
+					"entries": [
+						"You have reached a symbiotic accord with the spores of the sentient fungus umamish:",
+						"- You have a +2 bonus to Strength, Dexterity, Constitution, and a spellcasting ability of your choice if you have at least one spellcasting ability.",
+						"- You have access to a multiversal mycelial network (the nature of this network is determined by the DM).",
+						"- When you take 5 or more damage from a melee attack, you release a cloud of umamish spores over a 10-ft. radius. These spores do not affect your allies.",
+						"- You have {@variantrule Proficiency|XPHB} in {@skill Persuasion|XPHB}. If you have {@variantrule Proficiency|XPHB} in {@skill Persuasion|XPHB} from another source, you have {@variantrule Expertise|XPHB} instead. If you have {@variantrule Expertise|XPHB} from another source, you also make {@skill Persuasion|XPHB} checks with {@variantrule Advantage|XPHB}.",
+						"- You have {@variantrule Advantage|XPHB} on saves against mind-affecting effects, diseases, and becoming {@condition Poisoned|XPHB}.",
+						"- You have {@variantrule Resistance|XPHB} to Poison damage.",
+						"- You can cast {@spell Speak With Plants|XPHB} at will.",
+						"- You can cast {@spell Zone of Truth|XPHB} at will. When you cast it in this way, an unwilling creature makes the saving throw with {@variantrule Advantage|XPHB} and if it succeeds, it can choose to automatically succeed any saving throw against any Enchantment spell for the next 24 hours.",
+						"- You can cast {@spell Detect Thoughts|XPHB} at will. An unwilling creature gets a Wisdom save to prevent you from detecting its surface thoughts. If it succeeds on any save against {@spell Detect Thoughts|XPHB} cast in this way, for the next 24 hours, when it makes any save against a {@spell Divination|XPHB} spell, it can automatically succeed.",
+						"- You can innately cast each of the following spells:",
+						"- - 1/rest: {@spell Charm Person|XPHB}, {@spell Command|XPHB}",
+						"- - 1/day: {@spell Charm Monster|XPHB}, {@spell Dominate Beast|XPHB}",
+						"- - 1/week: {@spell Dominate Person|XPHB}, {@spell Mass Suggestion|XPHB}",
+						"- - 1/month: Antipathy/Sympathy",
+						"- - 1/year: {@spell Dominate Monster|XPHB}, {@spell Geas|XPHB}",
+						"In return, you have committed to spreading the spores in some way. The fungus will hold you to this bargain, however. If it feels you are not holding up your end of the deal, it will bring this to your attention, and if the problem is ignored for long enough, it may just go back to being an antagonistic infection-at Stage 5, and imposing {@variantrule Disadvantage|XPHB} on your saving throws against it."
+					]
+				}
+			]
+		},
+		{
+			"name": "Umamish - Stage 6",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"Your fungal infection must surely be in its final stage. You are now covered in fungal growths. Whenever the you hit with a melee attack, you deal an additional {@damage 1d6} Poison damage and the target is exposed to infectious spores. You gain an additional +1 bonus to the same spellcasting ability from Stage 5. However, your body is now easily hijacked by the spores and you find it very difficult to retain control of your mind for any significant amount of time. The effects of this are described to you by the DM."
+					]
+				}
+			]
+		},
+		{
+			"name": "Mycelial Whispers",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"You survived the ravages of the sentient fungus umamish, and you will never be the same:",
+						"- You can cast {@spell Speak With Plants|XPHB} at will.",
+						"- You have access to a multiversal mycelial network (the nature of this network is determined by the DM).",
+						"- You have {@variantrule Advantage|XPHB} on saving throws against mind-affecting effects and against fungal diseases-but {@variantrule Disadvantage|XPHB} on saving throws against future umamish infection, including saving throws made against a future umamish infection advancing.",
+						"- If you gained any ability score increases as a result of the infection, you retain them."
+					]
+				}
+			]
+		},
+		{
+			"name": "Umamish - Stage 5",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"Your fungal infection has reached a critical stage. The fungal growths have spread farther on your body. They can still be hidden by a robe, but unless the hood is up others will notice your glassy eyes and the growths on your neck. You gain an additional +1 bonus to Strength, Dexterity, and Constitution. If you have a spellcasting ability, you gain a +1 bonus to that ability (if you have multiple such abilities, the DM chooses one of them). You now release spores when you take 5 or more damage from a melee attack, and the spores cover a 10-ft. radius.",
+						"Once per day, you must make a DC 15 Wisdom saving throw. On a failure, you suffer effects described by the DM."
+					]
+				}
+			]
+		},
+		{
+			"name": "Umamish - Stage 4",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Story Feat.",
+					"entries": [
+						"Your fungal illness is now obvious and visible. You have sprouted fungal growths on your body, although only in places that can be hidden beneath clothing. You have a +1 bonus to Strength, Dexterity, and Constitution. Whenever you sleep, you must attempt a DC 11 Wisdom saving throw. On a failure, your dreams are affected in a way described by the DM. Additionally, whenever you take 15 or more damage from a melee attack, you release a cloud of infectious spores in a 5-ft. radius."
+					]
+				}
+			]
+		},
+		{
+			"name": "Crowns and Seals - 6pc bonus",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set Feat",
+					"entries": [
+						"While wearing six Crowns and Seals items, you gain a +1 bonus to Charisma."
+					]
+				}
+			]
+		},
+		{
+			"name": "Relics of St. Vitruvio - 5pc bonus",
+			"source": "JKN02",
+			"page": 394,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set Feat",
+					"entries": [
+						"While wearing five Relics of St. Vitruvio, you can use any of the charges in this set to cast any healing spell, expending a number of charges equal to the spell’s level."
+					]
+				}
+			]
+		},
+		{
+			"name": "Relics of St. Vitruvio - 3pc bonus",
+			"source": "JKN02",
+			"page": 394,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set Feat",
+					"entries": [
+						"While wearing three Relics of St. Vitruvio, you have a +1 bonus to Religion and History."
+					]
+				}
+			]
+		},
+		{
+			"name": "Relics of St. Vitruvio - 4pc bonus",
+			"source": "JKN02",
+			"page": 394,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set Feat",
+					"entries": [
+						"While wearing four Relics of St. Vitruvio, you have a +1 bonus to Wisdom."
+					]
+				}
+			]
+		},
+		{
+			"name": "Aether Poisoning Resistance",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Crew Feat.",
+					"entries": [
+						"When suffering from aether poisoning, you can make a DC 15 Constitution saving throw to prevent the condition from advancing to the next stage for 24 hours. You can attempt this saving throw a number of times equal to your Constitution modifier (minimum once), replenishing expended uses when you are cured."
+					]
+				}
+			]
+		},
+		{
+			"name": "Aetheric Adaptation",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				"Crew feat.",
+				"Requirement: Aether Poisoning Resistance",
+				"You are Immune to the effects of aether poisoning and you can breathe aether and water. When you take this feat, you can replace Aether Poisoning Resistance with another Crew Feat."
+			]
+		},
+		{
+			"name": "Aethertouched",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				"Crew feat.",
+				"If you have two failed death saving throws, you make death saving throws with Advantage."
+			]
+		},
+		{
+			"name": "The Agency - Operative",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				"Affiliation feat.",
+				"You gain Proficiency in Stealth and Intrigue."
+			]
+		},
+		{
+			"name": "The Agency - Agent",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				"Affiliation feat.",
+				"You gain Proficiency in Sleight of Hand."
+			]
+		},
+		{
+			"name": "The Blood Lilies - Aspirant",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				"Affiliation feat.",
+				"You gain a +1 bonus to {@skill Survival}."
+			]
+		},
+		{
+			"name": "The Blood Lilies - Hunter",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				"Affiliation feat.",
+				"You gain a +1 bonus to Armor Class."
+			]
+		},
+		{
+			"name": "The Blood Lilies - Druid",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				"Affiliation feat.",
+				"Once per day, you can cast {@spell Protection From Evil and Good} without using a spell slot or components."
+			]
+		},
+		{
+			"name": "Karelagne Aetherial Navy - Lieutenant Commander",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				"Affiliation feat.",
+				"If you have no First Mate levels, you gain Level 0 First Mate. Otherwise gain a +1 bonus."
+			]
+		},
+		{
+			"name": "Karelagne Aetherial Navy - Captain",
+			"source": "JKN02",
+			"page": 429,
+			"entries": [
+				"Affiliation feat.",
+				"If you do not have any levels in Captain, you gain Level 1 Captain. Otherwise you gain a +2 bonus to it instead."
+			]
+		}
+	],
+	"item": [
+		{
+			"name": "Double-Barrel Chargeblaster",
+			"source": "JKN02",
+			"page": 447,
+			"edition": "classic",
+			"type": "MF",
+			"rarity": "none",
+			"weight": 5,
+			"value": 500000,
+			"weaponCategory": "martial",
+			"property": [
+				"Loud|HelianasGuidetoMonsterHunting",
+				"2H"
+			],
+			"range": "30/60",
+			"dmg1": "2d20",
+			"dmgType": "L",
+			"firearm": true,
+			"customProperties": {
+				"loud": 1000
+			},
+			"entries": [
+				"This aetherium-powered weapon deals an additional 1d12 Force damage on a critical hit."
+			]
+		},
+		{
+			"name": "Aether Pistol",
+			"source": "JKN02",
+			"page": 110,
+			"edition": "classic",
+			"type": "MF",
+			"rarity": "none",
+			"weight": 1,
+			"value": 25000,
+			"weaponCategory": "martial",
+			"property": [
+				"Loud|HelianasGuidetoMonsterHunting",
+				"2H"
+			],
+			"range": "30/120",
+			"dmg1": "1d8",
+			"dmgType": "P",
+			"firearm": true,
+			"customProperties": {
+				"loud": 1000
+			},
+			"entries": []
+		},
+		{
+			"name": "Flametouched Aether Pistol",
+			"source": "JKN02",
+			"type": "MF",
+			"rarity": "rare",
+			"weight": 1,
+			"weaponCategory": "martial",
+			"property": [
+				"Loud|HelianasGuidetoMonsterHunting"
+			],
+			"range": "30/120",
+			"dmg1": "1d8",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"entries": [
+				"You deal an additional 1d6 Fire damage on successful attacks with this weapon."
+			],
+			"baseItem": "aether pistol|jkn02",
+			"page": 324,
+			"srd52": true,
+			"basicRules2024": true,
+			"customProperties": {
+				"loud": 1000
+			}
+		},
+		{
+			"name": "Aetherlock",
+			"source": "JKN02",
+			"type": "R",
+			"rarity": "none",
+			"weight": 8,
+			"value": 50000,
+			"weaponCategory": "martial",
+			"property": [
+				"Loud|HelianasGuidetoMonsterHunting"
+			],
+			"range": "80/320",
+			"dmg1": "2d6",
+			"dmgType": "P",
+			"firearm": true,
+			"customProperties": {
+				"loud": 1000
+			},
+			"entries": []
+		},
+		{
+			"name": "Flametouched Aetherlock",
+			"source": "JKN02",
+			"type": "MF",
+			"rarity": "rare",
+			"weight": 1,
+			"weaponCategory": "martial",
+			"property": [
+				"Loud|HelianasGuidetoMonsterHunting"
+			],
+			"range": "80/320",
+			"dmg1": "2d6",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"entries": [
+				"You deal an additional 1d6 Fire damage on successful attacks with this weapon."
+			],
+			"baseItem": "aetherlock|jkn02",
+			"page": 324,
+			"srd52": true,
+			"basicRules2024": true,
+			"customProperties": {
+				"loud": 1000
+			}
+		},
+		{
+			"name": "Tainted Flametouched Aetherlock",
+			"source": "JKN02",
+			"type": "MF",
+			"rarity": "rare",
+			"weight": 1,
+			"weaponCategory": "martial",
+			"property": [
+				"Loud|HelianasGuidetoMonsterHunting"
+			],
+			"range": "80/320",
+			"dmg1": "2d6",
+			"dmgType": "P",
+			"firearm": true,
+			"weapon": true,
+			"entries": [
+				"You deal an additional 1d8 Poison damage and 1d6 Fire damage on successful attacks with this weapon."
+			],
+			"baseItem": "aetherlock|jkn02",
+			"page": 324,
+			"srd52": true,
+			"basicRules2024": true,
+			"customProperties": {
+				"loud": 1000
+			}
+		},
+		{
+			"name": "Staff of Elements",
+			"source": "JKN0202",
+			"page": 307,
+			"srd52": true,
+			"basicRules2024": true,
+			"type": "M|XPHB",
+			"resist": [
+				"cold",
+				"fire",
+				"lightning",
+				"thunder"
+			],
+			"rarity": "legendary",
+			"reqAttune": "by a spellcaster",
+			"reqAttuneTags": [
+				{
+					"spellcasting": true
+				}
+			],
+			"weight": 4,
+			"weaponCategory": "simple",
+			"property": [
+				"V|XPHB"
+			],
+			"mastery": [
+				"Topple|XPHB"
+			],
+			"dmg1": "1d6",
+			"dmgType": "B",
+			"dmg2": "1d8",
+			"bonusWeapon": "+3",
+			"bonusSpellAttack": "+3",
+			"bonusSpellDamage": "+3",
+			"bonusAc": "+3",
+			"bonusSavingThrow": "+3",
+			"recharge": "dawn",
+			"rechargeAmount": "{@dice 1d6 + 4}",
+			"charges": 20,
+			"staff": true,
+			"entries": [
+				"This staff can be wielded as a magic Quarterstaff that grants a +3 bonus to attack rolls and damage rolls made with it, as well as to Armor Class, saving throws, and spell attack and damage rolls. You have {@variantrule Resistance|XPHB} to Cold damage, Fire damage, Lightning damage, Thunder damage while you hold this staff.",
+				{
+					"type": "entries",
+					"name": "Spells",
+					"entries": [
+						"The staff has 20 charges. While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.",
+						{
+							"type": "table",
+							"colStyles": [
+								"col-10",
+								"col-2 text-center"
+							],
+							"colLabels": [
+								"Spell",
+								"Charge Cost"
+							],
+							"rows": [
+								[
+									"{@spell Burning Hands|XPHB}",
+									"1"
+								],
+								[
+									"{@spell Cone of Cold|XPHB}",
+									"5"
+								],
+								[
+									"{@spell Fireball|XPHB}",
+									"3"
+								],
+								[
+									"{@spell Fog Cloud|XPHB}",
+									"1"
+								],
+								[
+									"{@spell Ice Storm|XPHB}",
+									"4"
+								],
+								[
+									"{@spell Lightning Bolt|XPHB}",
+									"3"
+								],
+								[
+									"{@spell Magic Missile|XPHB}",
+									"1"
+								],
+								[
+									"{@spell Wall of Fire|XPHB}",
+									"4"
+								],
+								[
+									"{@spell Wall of Force|XPHB}",
+									"5"
+								],
+								[
+									"{@spell Wall of Ice|XPHB}",
+									"4"
+								]
+							]
+						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Altered Outcome",
+					"entries": [
+						"As a bonus action, you can expend 1 of the staff's charges to give yourself or one other creature that you can see a {@dice d4}. The recipient can roll this {@dice d4} and add the number rolled to one ability check, attack roll, damage roll, or saving throw it makes before the start of your next turn. If this extra die is not used before then, it is lost."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Regaining Charges",
+					"entries": [
+						"The staff regains {@dice 1d6 + 4} expended charges daily at dawn. If you expend the last charge, roll {@dice 1d20}. On a 1, the staff explodes in a burst of elemental energy and is destroyed, dealing {@dice 1d10} Cold damage, {@dice 1d10} Fire damage, {@dice 1d10} Lightning damage, and {@dice 1d10} Thunder damage to all creatures within 30 feet."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Additional Properties",
+					"entries": [
+						"The staff also has the following additional properties. Once one of these properties is used, it can't be used again until the next dawn."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Lightning",
+					"entries": [
+						"When you hit with a melee attack using the staff, you can cause the target to take an extra {@damage 2d6} Lightning damage (no action required)."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Thunder",
+					"entries": [
+						"When you hit with a melee attack using the staff, you can cause the staff to emit a crack of thunder audible out to 300 feet (no action required). The target you hit must succeed on a {@dc 17} Constitution saving throw or have the {@condition Stunned|XPHB} condition until the end of your next turn."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Thunder and Lightning",
+					"entries": [
+						"Immediately after you hit with a melee attack using the staff, you can take a {@variantrule Bonus Action|XPHB} to use the Lightning and Thunder properties (see above) at the same time. Doing so doesn't expend the daily use of those properties, only the use of this one."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Lightning Strike",
+					"entries": [
+						"You can take a {@action Magic|XPHB} action to cause a bolt of lightning to leap from the staff's tip in a {@variantrule Line [Area of Effect]|XPHB|Line} that is 5 feet wide and 120 feet long. Each creature in that {@variantrule Line [Area of Effect]|XPHB|Line} makes a {@dc 17} Dexterity saving throw, taking {@damage 9d6} Lightning damage on a failed save or half as much damage on a successful one."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Thunderclap",
+					"entries": [
+						"You can take a {@action Magic|XPHB} action to cause the staff to produce a thunderclap audible out to 600 feet. Every creature within a 60-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from you makes a {@dc 17} Constitution saving throw. On a failed save, a creature takes {@damage 2d6} Thunder damage and has the {@condition Deafened|XPHB} condition for 1 minute. On a successful save, a creature takes half as much damage only."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Retributive Strike",
+					"entries": [
+						"You can take a {@action Magic|XPHB} action to break the staff over your knee or against a solid surface. The staff is destroyed and releases its magic in an explosion that fills a 30-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from itself. You have a {@chance 50} chance to instantly travel to a random plane of existence, avoiding the explosion. If you fail to avoid the effect, you take Force damage equal to 16 times the number of charges in the staff. Each other creature in the area makes a {@dc 17} Dexterity saving throw. On a failed save, a creature takes Force damage equal to 4 times the number of charges in the staff. On a successful save, a creature takes half as much damage."
+					]
+				}
+			],
+			"attachedSpells": {
+				"charges": {
+					"1": [
+						"burning hands|xphb",
+						"fog cloud|xphb",
+						"magic missile|xphb"
+					],
+					"3": [
+						"fireball|xphb",
+						"lightning bolt|xphb"
+					],
+					"4": [
+						"ice storm|xphb",
+						"wall of fire|xphb",
+						"wall of ice|xphb"
+					],
+					"5": [
+						"cone of cold|xphb",
+						"wall of force|xphb"
+					]
+				}
+			},
+			"lootTables": [
+				"Arcana - Very Rare|XDMG",
+				"Relics - Very Rare|XDMG"
+			],
+			"hasFluffImages": true
+		},
+		{
+			"name": "Greater Imbued Focus",
+			"source": "JKN02",
+			"page": 427,
+			"rarity": "rare",
+			"wondrous": true,
+			"entries": [
+				"An {@item imbued wood focus|ERLW} is a rod, {@item staff|XPHB}, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this as a spellcasting focus. This greater imbued focus is carefully crafted from multiple kinds of imbued wood, greatly increasing its utility. You have a +2 bonus to Cold damage."
+			]
+		},
+		{
+			"name": "Orb of Planar Jewels",
+			"source": "JKN0202",
+			"page": 135,
+			"type": "SCF",
+			"rarity": "very rare",
+			"reqAttune": "by a spellcaster",
+			"reqAttuneTags": [
+				{
+					"spellcasting": true
+				}
+			],
+			"wondrous": true,
+			"weight": 1,
+			"focus": [
+				"Artificer",
+				"Bard",
+				"Cleric",
+				"Druid",
+				"Paladin",
+				"Ranger",
+				"Sorcerer",
+				"Warlock",
+				"Wizard"
+			],
+			"entries": [
+				"This spellcasting focus is enjeweled with shards infused with the energies of the planes. The orb itself is crafted from multiple kinds of planar-infused stone. If you're a spellcaster, you can use this orb as a spellcasting focus by holding it, wearing it, or attaching it to a weapon you wield. If you're holding or wearing the orb, or holding a weapon to which the orb is attached, when you take damage (except Bludgeoning, Piercing, or Slashing damage), you can use your Reaction to reduce the damage by {@dice 1d4} (to a minimum of 0).",
+				"When you use a Metamagic option on a spell while you are holding or wearing the orb, or holding a weapon to which the orb is attached, you can do up to {@dice 1d3} of the following:",
+				"- momentarily curse one creature targeted by the spell; choose one ability score, and until the end of your next turn, the creature has disadvantage on ability checks and saving throws that use that ability.",
+				"- end one of the following conditions affecting yourself or one creature you can see within 30 feet of you: {@condition charmed}, {@condition blinded}, {@condition deafened}, {@condition frightened}, {@condition poisoned}, or {@condition stunned}.",
+				"- grant yourself or one creature of your choice that you can see within 30 feet of you {@dice 3d6} temporary Hit Points.",
+				"- deal an extra {@damage 3d6} Necrotic damage to one creature that takes damage from the spell.",
+				"- impose Disadvantage on attack rolls and ability checks on one creature that takes damage from the spell, until the start of your next turn.",
+				"- cause a slimy tentacle to rip through the fabric of reality and strike one creature you can see within 30 feet of you. The creature must succeed on a Charisma saving throw against your spell save DC or take {@damage 3d6} psychic damage and become {@condition frightened} of you until the start of your next turn.",
+				"- create a wave of water that bursts out from you in a 10-foot radius. Each creature of your choice that you can see in that area takes {@damage 2d6} cold damage and must succeed on a Strength saving throw against your spell save DC or be pushed 10 feet away from you and fall {@condition prone}.",
+				"- cause one target of the spell that you can see to catch fire. The burning target takes {@damage 2d10} fire damage at the start of its next turn, and then the flames go out.",
+				"- gain resistance to a damage type of your choice until the start of your next turn.",
+				"- immediately fly up to 60 feet without provoking opportunity attacks.",
+				"- teleport to an unoccupied space you can see within 30 feet of you.",
+				"- roll on the {@table Wild Magic Surge|PHB} table in the {@book Player's Handbook|PHB}. If the result is a spell, it is too wild to be affected by your Metamagic, and if it normally requires {@status concentration}, it doesn't require {@status concentration} in this case; the spell lasts for its full duration. If you don't have the Wild Magic Sorcerous Origin, once this property is used to roll on the {@table Wild Magic Surge|PHB} table, it can't be used again until the next dawn.",
+				"- try to cast a Warlock cantrip that you don't know with a casting time of an Action. If you succeed on a DC 10 Arcana check, you cast the spell as a free action. On a failed check, the spell fails."
+			]
+		},
+		{
+			"name": "Greater Imbued Focus",
+			"source": "JKN0202",
+			"page": 427,
+			"rarity": "rare",
+			"wondrous": true,
+			"entries": [
+				"An {@item imbued wood focus|ERLW} is a rod, {@item staff|XPHB}, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this as a spellcasting focus. This greater imbued focus is carefully crafted from multiple kinds of imbued wood, greatly increasing its utility. You have a +2 bonus to Cold damage."
+			]
+		},
+		{
+			"name": "Greater Orb of Shielding",
+			"source": "JKN0202",
+			"page": 427,
+			"type": "SCF",
+			"rarity": "uncommon",
+			"wondrous": true,
+			"weight": 3,
+			"entries": [
+				"An orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus. This particular orb is carefully crafted from multiple kinds of imbued stone, greatly increasing its utility. If you're holding the orb when you take damage (except Bludgeoning, Piercing, or Slashing damage), you can use your Reaction to reduce the damage by {@dice 1d4} (to a minimum of 0)."
+			]
+		},
+		{
+			"name": "Book of the Jester",
+			"source": "JKN0202",
+			"page": 0,
+			"rarity": "legendary",
+			"wondrous": true,
+			"entries": [
+				"Once per Long Rest, you can use an action to magically change your appearance to that of a jester and simultaneously spawn 10 perfect illusions of jesters identical to you in unoccupied spaces within 30 feet of you. Spawn additional jesters equal to twice your spellcasting ability modifier if you have the ability to cast at least one spell. When the jesters appear, each creature (hostile or otherwise) within 60 ft. of you can attempt a DC 20 Wisdom saving throw; on a success, it is not fooled by the illusions. Any creature with {@sense Truesight} automatically succeeds on the throw.",
+				"Each jester is indistinguishable from you and shares your AC, initiative, speed, and bonuses to saving throws. On your turn, you can mentally command each jester where to move (no action required). You can choose to see through a jester's eyes, hear what it hears, or speak through it in your own voice. If you have the ability to cast spells, you can have the spell be cast by one of your jesters.",
+				"Each jester remains until you dismiss it with an Action. A jester disappears early in a plume of confetti if it takes a total amount of damage equal to half your HP max, if it's more than 500 ft. away from you, or if you choose to expend it. As an Action, you can expend jesters to cast one of the following spells without using a spell slot (save DC 15, spells do not require {@status concentration} except for Illusory Dragon), with the spell originating from either you or one of your jesters:",
+				"Charm Person (1 jester)",
+				"Color Spray (1 jester)",
+				"Hideous Laughter (1 jester)",
+				"Silent Image (1 jester)",
+				"Disguise Self (1 jester) (affects you and all remaining jesters)",
+				"Mirror Image (2 jesters)",
+				"Phantasmal Force (2 jesters)",
+				"Major Image (3 jesters)",
+				"Confusion (4 jesters)",
+				"Greater Invisibility (4 jesters)",
+				"Phantasmal Killer (4 jesters)",
+				"Programmed Illusion (5 jesters)",
+				"Project Image (5 jesters)",
+				"Seeming (5 jesters)",
+				"Simulacrum (5 jesters) (+5 jesters for any other Simulacrum you have active)",
+				"Illusory Dragon (10 jesters)",
+				"When you take damage, you can use a Reaction to immediately and imperceptibly teleport, swapping places with one of your jesters, causing the jester to take the damage instead of you. When a jester takes damage, you can use a Reaction to immediately and imperceptibly teleport, swapping places with one of your jesters, taking the damage instead of the jester"
+			]
+		},
+		{
+			"name": "Book of Vile Darkness",
+			"source": "JKN0202",
+			"page": 0,
+			"conditionImmune": [
+				"charmed|xphb",
+				"exhaustion|xphb",
+				"frightened|xphb"
+			],
+			"rarity": "artifact",
+			"reqAttune": true,
+			"wondrous": true,
+			"entries": [
+				"A creature attuned to the book must spend 80 hours reading and studying it to reap its benefits. The creature can then freely modify the book's contents, provided that those modifications advance evil and expand the lore already contained within.",
+				"Whenever a non-evil creature attunes to the {@item Book of Vile Darkness}, that creature must make a DC 15 Charisma saving throw. On a failed save, the creature takes {@damage 10d10} Psychic damage and the attunement fails. On a failure by 5 or more, the creature's alignment becomes Neutral Evil and the attunement succeeds. On a failure by 10 or more, the creature is magically transformed into a Larva under the DM's control. Only a {@spell Wish} spell can reverse this vile transformation.",
+				"If you die while attuned to the book, an entity of great evil claims your soul. You can't be restored to life by any means while your soul remains imprisoned.",
+				{
+					"type": "entries",
+					"name": "Random Properties",
+					"entries": [
+						"The {@item Book of Vile Darkness} has the following random properties: 2 {@table Artifact Properties; Minor Beneficial Properties|DMG|minor beneficial} properties 1 {@table Artifact Properties; Major Beneficial Properties|DMG|major beneficial} property"
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Ability Score Increase",
+					"entries": [
+						"After you spend the requisite amount of time reading and studying the book, one ability score of your choice increases by 2. The book can't adjust your ability scores again."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Mark of Darkness",
+					"entries": [
+						"After you spend the requisite amount of time reading and studying the book, you acquire a glowing Infernal rune on your face. The mark of darkness grants you Advantage on Persuasion checks against Evil creatures and {@skill Intimidation} checks against non-Evil creatures."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Spells",
+					"entries": [
+						"While attuned to the book and holding it, you can cast the {@spell Animate Dead}, Circle of Death, Dominate Monster, and {@spell Finger of Death} spells (save DC 18) from it. Once you use the book to cast a spell, you can't cast that spell again from it until the next dawn."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Condition Immunities",
+					"entries": [
+						"While attuned to the book, you are immune to becoming {@condition Charmed|XPHB} or {@condition Frightened|XPHB}, and you cannot gain levels of {@condition Exhaustion|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Dark Lore",
+					"entries": [
+						"You can reference the {@item Book of Vile Darkness} whenever you make a skill check to recall information about some aspect of evil, such as lore about demons. When you do so, double your proficiency bonus on that check. At the DM's discretion, the book might reveal secrets no mortal should know, such as the true names of powerful Fiends, foul rites that allow one to transform into a death knight or lich, or long-lost spells crafted by beings so evil their names ought never to be spoken aloud."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Dark Speech",
+					"entries": [
+						"While you carry the {@item Book of Vile Darkness} and are attuned to it, you can use an action to recite words from its pages in a foul language known as Dark Speech. Each time you do so, each non-Evil creature within 15 ft. (including you if you are non-Evil) takes {@damage 3d6} Psychic damage."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Destroying the Book",
+					"entries": [
+						"The {@item Book of Vile Darkness} allows pages to be torn from it, but any evil lore contained on those pages finds its way back into the book eventually, usually when a new author adds pages to the tome. If a Solar tears the book in two, the book is destroyed for {@dice 1d100} years, after which it reforms in some dark corner of the multiverse.",
+						"A creature attuned to the book for one hundred years can unearth a phrase hidden in the original text that, when translated to Celestial and spoken aloud, destroys both the speaker and the book in a blinding flash of radiance. However, as long as evil exists in the multiverse, the book reforms {@dice 1d10 × 100} years later.",
+						"If all evil in the multiverse is wiped out, the book turns to dust and is forever destroyed."
+					]
+				}
+			],
+			"attachedSpells": {
+				"daily": {
+					"1e": [
+						"animate dead",
+						"finger of death"
+					]
+				}
+			}
+		},
+		{
+			"name": "Spelleater Grimoire",
+			"source": "JKN0202",
+			"page": 0,
+			"rarity": "rare",
+			"wondrous": true,
+			"recharge": "dawn",
+			"rechargeAmount": "{@dice 1d4}",
+			"charges": 10,
+			"entries": [
+				"This mimic has a fondness for the taste of spellcasters, as well as their spells. Although it is unable to change its shape from the form of a spellbook, it doesn't mind. Its unusual diet gives it the ability to store spells like a real spellbook. The tome has 10 charges and regains {@dice 1d4} charges each dawn.",
+				{
+					"type": "entries",
+					"name": "Living Library",
+					"entries": [
+						"This mimic is capable of copying and storing magical information. As an action, you can give it a scroll or spellbook to devour, destroying the item but recording the spell or spells it contains in the Spelleater Grimoire. While carrying the book, if you are capable of casting at least one spell, you can cast one of the spells it contains without using a spell slot by expending a number of charges equal to the spell's level (or 1 charge for Cantrips). The charge cost is doubled if the spell's level is greater than that of any spell you are capable of casting with spell slots. When found, the tome contains one Cantrip and one spell each of 1st and 2nd levels, determined by the DM."
+					]
+				}
+			]
+		},
+		{
+			"name": "Voracious Grimoire",
+			"source": "JKN0202",
+			"page": 0,
+			"rarity": "very rare",
+			"wondrous": true,
+			"recharge": "dawn",
+			"rechargeAmount": "{@dice 1d20}",
+			"charges": 25,
+			"entries": [
+				"Unlike the more common Spelleater Grimoire, the Insatiable Grimoire is a mimic with a taste both more and less refined: it seeks to acquire written knowledge of all kinds, but eschews the flesh of living creatures. It is a variant of the Spelleater which has become so obsessed as to seek to align form with function. It can store spells like a spellbook, but it can also store other information. The tome has 25 charges and regains {@dice 1d20} charges at the beginning of each week (or {@dice 1d3} charges each dawn if you are not keeping track of weeks.)",
+				{
+					"type": "entries",
+					"name": "Living Library",
+					"entries": [
+						"This mimic is capable of copying and storing magical information, and of acting as an arcane focus. As an action, you can give it a scroll or spellbook to devour, destroying the item but recording the spell or spells it contains in the Spelleater Tome. While carrying the book, if you are capable of casting at least one spell, you can cast one of the spells it contains without using a spell slot by expending a number of charges equal to the spell's level (or 1 charge for Cantrips). Casting a spell whose level is higher than any spell you have access to normally costs double charges, or triple charges if more than three levels higher than your current highest-level spell. When found, the tome contains one cantrip and one spell each of levels 1-5, determined by the DM."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Font of Knowledge",
+					"entries": [
+						"The book can also devour nonmagical texts, storing the information perfectly within its living pages."
+					]
+				}
+			]
+		}
+	]
+}

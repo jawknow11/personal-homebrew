@@ -1,0 +1,528 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "Drakk",
+				"abbreviation": "JKN3",
+				"full": "Drakk",
+				"version": "1.0.0",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"feat": [
+		{
+			"name": "One Step Ahead",
+			"source": "Drakk",
+			"page": 429,
+			"prerequisite": [
+				{
+					"other": "Rank 3 Affiliation with Amethyst Academy"
+				}
+			],
+			"entries": [
+				"Once per day, if you are the target of an attack or hostile spell from a source that you can see and you are missing at least one hit point, you can use your Reaction to cast {@spell Misty Step|PHB}, {@spell Greater Invisibility|PHB}, or {@spell Wall of Force|PHB} from your Academy Ring without using a spell slot or components. If the original attack or spell can no longer target you, it fails."
+			]
+		},
+		{
+			"name": "Instruments of the Blood Gift 2pc bonus",
+			"source": "Drakk",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"While wearing two pieces of this set, you automatically Stabilize when you are reduced to 0 HP."
+					]
+				}
+			]
+		},
+		{
+			"name": "Instruments of the Blood Gift 3pc bonus",
+			"source": "Drakk",
+			"page": 429,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While wearing three pieces of this set, you can expend a Sorcerer spell slot as a Reaction to heal yourself for {@dice 1d3} HP for every level of the spell slot."
+					]
+				}
+			]
+		},
+		{
+			"name": "Advanced Palate",
+			"source": "Drakk",
+			"page": 429,
+			"prerequisite": [
+				{
+					"other": "Proficiency in cook's utensils"
+				},
+				{
+					"other": "brewer's supplies"
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Tool Feat.",
+					"entries": [
+						"Whenever you take a Short Rest, you and up to 6 allies can enjoy a quick meal prepared by you. When they do, any hit dice they use during that rest count as if they had rolled their maximum. Once you use this feature, you must finish a Long Rest before you can use it again. During a Long Rest, you can prepare a hearty meal for up to eight creatures using any ingredients at hand. Creatures who consume the meal gain a hearty resistance for 24 hours. While a creature has this hearty resistance, if that creature fails a saving throw, it can choose to succeed instead. It can use this benefit once, then the hearty resistance expires."
+					]
+				}
+			]
+		},
+		{
+			"name": "Arcane Fletcher",
+			"source": "Drakk",
+			"page": 429,
+			"prerequisite": [
+				{
+					"other": "Proficiency in carpenter's tools"
+				},
+				{
+					"other": "tinker's tools"
+				},
+				{
+					"other": "woodcarver's tools"
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Tool Feat.",
+					"entries": [
+						"Whenever you take a Long Rest, you may spend 1 hour using your tools to imbue a number of arrows or bolts with elemental power. The maximum number of magical arrows or bolts you can imbue is equal to twice your Proficiency Bonus. You choose the damage type from either Fire damage, Cold damage, Lightning damage, {@item Acid|XPHB} damage, or Poison damage. The arrows or bolts deal an additional {@damage 1d4} damage of the chosen type. Any previously imbued arrows or bolts lose this magic if you use this feature again. At 12th level, the additional damage increases to {@dice 1d6}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Demolitions Expert",
+			"source": "Drakk",
+			"page": 429,
+			"prerequisite": [
+				{
+					"other": "Proficiency in alchemist's supplies"
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Tool Feat.",
+					"entries": [
+						"Once per day after finishing a long rest, you can spend one hour working with your chosen tools to create a special concoction or infusion using materials harvested or found in the field. You must have access to your tools during this time. As you gain levels, you learn how to create a more powerful item, as shown on the table below. This creation becomes inert after 24 hours.",
+						"Level 1 - Alchemist's Fire",
+						"Level 5 - Bomb",
+						"Level 11 - Grenade"
+					]
+				}
+			]
+		},
+		{
+			"name": "Expert Armorsmith",
+			"source": "Drakk",
+			"page": 429,
+			"prerequisite": [
+				{
+					"other": "Proficiency in smith's tools"
+				},
+				{
+					"other": "leatherworker's tools"
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Tool Feat.",
+					"entries": [
+						"Your advanced knowledge of your craft allows you to barter and talk shop with others in your profession, you gain proficiency in Charisma checks you make when speaking with armorsmiths. Additionally, you can identify the make, origin, and traits of any set of armor if you spend 1 minute examining it.",
+						"Whenever you take a long rest, you are able to improve one piece of non-magical armor for you or an ally. You must spend 1 hour to do so, and have access to your tools during this time.",
+						"You may choose one of the following damage types: fire, cold, lightning, acid, or poison. The armor grants its wearer resistance to that damage type until you use this feature again.",
+						"Starting at 12th level, your smithing skills now grant immunity instead of resistance to the chosen damage type."
+					]
+				}
+			]
+		},
+		{
+			"name": "Expert Bowyer",
+			"source": "Drakk",
+			"page": 429,
+			"prerequisite": [
+				{
+					"other": "Proficiency in carpenter's tools"
+				},
+				{
+					"other": "woodcarver's tools"
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Tool Feat.",
+					"entries": [
+						"Your advanced knowledge of your craft allows you to barter and talk shop with others in your profession, you gain proficiency in Charisma checks you make when speaking to professional archers or bowyers. Additionally, you can identify the make, origin, and traits of any ranged weapon if you spend 1 minute examining it.",
+						"During a long rest, you may spend 1 hour working with your tools to tune up a non-magical ranged weapon. You increase the long range of that weapon by an amount equal to 10 × your proficiency bonus and no longer have disadvantage when firing your weapon at long range. Additionally, the weapon now scores a critical hit on a 19 or 20. The improvements last until you use this feature again."
+					]
+				}
+			]
+		},
+		{
+			"name": "Expert Weaponsmith",
+			"source": "Drakk",
+			"page": 429,
+			"prerequisite": [
+				{
+					"other": "Proficiency in smith's tools"
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Tool Feat.",
+					"entries": [
+						"Your advanced knowledge of your craft allows you to barter and talk shop with others in your profession, you gain proficiency in Charisma checks you make when speaking with weaponsmiths. Additionally, you can identify the make, origin, and traits of any melee weapon if you spend 1 minute examining it.",
+						"Whenever you take a long rest, you are able to improve one non-magical melee weapon for you or an ally. You must spend 1 hour to do so, and have access to your tools and at least 100 gp worth of metal or other materials.",
+						"The improvement you grant is equal to one half your proficiency bonus (rounded down). For example, at level 5, with a proficiency bonus of +3, you may make a +1 weapon.The improvement lasts until you use this feature again."
+					]
+				}
+			]
+		},
+		{
+			"name": "Investigative Mind",
+			"source": "Drakk",
+			"page": 429,
+			"prerequisite": [
+				{
+					"other": "Proficiency in occultist's tools"
+				},
+				{
+					"other": "exorcist's kit"
+				},
+				{
+					"other": "doctor's bag"
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Tool Feat.",
+					"entries": [
+						"Increase your Intelligence score by 1, to a maximum of 20.",
+						"You gain proficiency in the Intelligence ({@skill Investigation}) Skill, and your proficiency bonus is doubled for any ability check you make that uses that proficiency.",
+						"When you are investigating an area, object, or creature, you can ask the Game Master a number of questions equal to your proficiency bonus. The Game Master must give a truthful reply, but will only respond with \"Yes,\" \"No,\" or \"Unknown\" if the answer to the question is unknowable or impossible for mortal investigators to deduce.",
+						"Once you ask questions about an object, creature, or area, you can't ask any more questions using this ability again until you finish a long rest."
+					]
+				}
+			]
+		},
+		{
+			"name": "Medical Expert",
+			"source": "Drakk",
+			"page": 429,
+			"prerequisite": [
+				{
+					"other": "Proficiency in occultist's tools"
+				},
+				{
+					"other": "exorcist's kit"
+				},
+				{
+					"other": "doctor's bag"
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Tool Feat.",
+					"entries": [
+						"Increase your Intelligence or Wisdom score by 1, to a maximum of 20.",
+						"During a short rest you can tend to the sick or wounded. You can remove one level of {@condition exhaustion}, cure one disease, or remove the {@condition charmed}, {@condition frightened}, {@condition paralyzed}, or {@condition poisoned} condition from up to six creatures you can tend to during the rest. Additionally, you may choose up to 6 creatures you can hear and see, they gain a number of extra hit dice to use during the rest equal to your proficiency bonus."
+					]
+				}
+			]
+		},
+		{
+			"name": "Occult Practitioner",
+			"source": "Drakk",
+			"page": 429,
+			"prerequisite": [
+				{
+					"other": "Spellcasting and Proficiency in occultist's tools"
+				},
+				{
+					"other": "exorcist's kit"
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Tool Feat.",
+					"entries": [
+						"Increase your Intelligence or Charisma score by 1, to a maximum of 20.",
+						"When you finish a long rest, you may touch your tool kit and imbue a spell you know inside it. The spell must have a level equal to or lower than your proficiency bonus and a casting time of 1 action. While holding your tool kit, you can use an action cast this spell without expending a spell slot. You can cast the spell in this manner once, then must finish a long rest before you can do so again. The item remains imbued until you cast the imbued spell, or until you finish a long rest."
+					]
+				}
+			]
+		}
+	],
+	"item": [
+		{
+			"name": "Continental Crown",
+			"source": "Drakk",
+			"page": 233,
+			"rarity": "legendary",
+			"reqAttune": true,
+			"wondrous": true,
+			"recharge": "decade",
+			"rechargeAmount": 1,
+			"charges": 3,
+			"entries": [
+				"A character may only attune to the Crown of Westemär by performing a special one hour ceremony with six other characters who are each attuned to a different Seal of Drakkenheim. See the \"Developments\" section in Chapter 9: Castle Drakken for details on this ritual.",
+				"The crown has 3 charges. While wearing it, you can use an action to expend 1 charge to cast the {@spell wish} spell from it. The crown regains one expended charge every ten years."
+			],
+			"attachedSpells": [
+				"wish"
+			]
+		},
+		{
+			"name": "Jackson's Longsword",
+			"source": "Drakk",
+			"page": 1,
+			"rarity": "legendary",
+			"reqAttune": true,
+			"bonusWeapon": "+3",
+			"entries": [
+				"This glimmering {@item longsword|PHB} has a blue ornate hilt set with a single sapphire upon the crossguard.",
+				"You gain a +3 bonus to attack and damage rolls made with this magic weapon. In addition, while you are attuned to this weapon you gain the following additional benefits:",
+				{
+					"type": "list",
+					"items": [
+						"Your Strength score increases by 2 (to a maximum of 22).",
+						"When you hit with an attack using this sword, you can immediately take the shove action as part of the same action.",
+						"You may use the blade to grant you the benefits of the fighter's Action Surge feature. Once you use this feature you can not do so again until you finish a long rest."
+					]
+				}
+			]
+		},
+		{
+			"name": "John's Scimitar",
+			"source": "Drakk",
+			"page": 1,
+			"rarity": "legendary",
+			"reqAttune": true,
+			"bonusWeapon": "+3",
+			"bonusSpellAttack": "+3",
+			"bonusSpellSaveDc": "+3",
+			"recharge": "dawn",
+			"charges": 8,
+			"focus": [
+				"Sorcerer",
+				"Warlock",
+				"Wizard"
+			],
+			"entries": [
+				"This curved blade has a jagged edge along the wider side with a purple hilt and a single amethyst placed upon the crossguard.",
+				"You gain a +3 bonus to attack and damage rolls made with this magic weapon. In addition, while you are attuned to this weapon you gain the following additional benefits:",
+				{
+					"type": "list",
+					"items": [
+						"Your Intelligence score increases by 2 (to a maximum of 22).",
+						"You can use this weapon as a spellcasting focus for your sorcerer, warlock, and wizard spells. Additionally, you gain a +3 bonus to spell attack rolls and to the saving throw DCs of your sorcerer, warlock, and wizard spells.",
+						"This sword has 8 charges. You may use the charges to cast the following spells (save DC 18): {@spell melf's acid arrow|xphb} (2 charges), {@spell lightning bolt} (3 charges), {@spell fireball} (3 charges), {@spell cone of cold} (5 charges). The blade gains all expended charges at dawn."
+					]
+				}
+			],
+			"attachedSpells": {
+				"charges": {
+					"2": [
+						"melf's acid arrow"
+					],
+					"3": [
+						"fireball",
+						"lightning bolt"
+					],
+					"5": [
+						"cone of cold"
+					]
+				}
+			}
+		},
+		{
+			"name": "Joplin's Rapier",
+			"source": "Drakk",
+			"page": 1,
+			"rarity": "legendary",
+			"reqAttune": true,
+			"bonusWeapon": "+3",
+			"entries": [
+				"This long and narrow blade has a red hilt and three rubies placed upon the rounded crossguard.",
+				"You gain a +3 bonus to attack and damage rolls made with this magic weapon. In addition, while you are attuned to this weapon you gain the following additional benefits:",
+				{
+					"type": "list",
+					"items": [
+						"Your Charisma score increases by 2 (to a maximum of 22).",
+						"The first time each day you touch the blade, it casts the {@spell mind blank} spell upon you.",
+						"While carrying or wielding this weapon, whenever you make a Charisma ({@skill Deception}) check, you may treat any roll of a 9 or lower as if you had rolled a 10 instead."
+					]
+				}
+			]
+		},
+		{
+			"name": "Joyce's Shortsword",
+			"source": "Drakk",
+			"page": 1,
+			"rarity": "legendary",
+			"reqAttune": true,
+			"bonusWeapon": "+3",
+			"entries": [
+				"This short blade is concealed within an ornate scabbard that doubles as a cane with spiraled gold and green designs. The blade has a green hilt and a single emerald placed upon the crossguard.",
+				"You gain a +3 bonus to attack and damage rolls made with this magic weapon. In addition, while you are attuned to this weapon you gain the following additional benefits:",
+				{
+					"type": "list",
+					"items": [
+						"Your Wisdom score increases by 2 (to a maximum of 22).",
+						"When you draw this blade and speak its command word, it casts the {@spell bless} spell on you and two other allies of your choice within 30 feet. No action is required by you to cast the spell, and the spell lasts 1 minute without requiring your {@status concentration}. Once the blade casts the spell in this way, it cannot do so again until the next dawn."
+					]
+				}
+			]
+		},
+		{
+			"name": "Jones' Greatsword",
+			"source": "Drakk",
+			"page": 1,
+			"rarity": "legendary",
+			"reqAttune": true,
+			"bonusWeapon": "+3",
+			"entries": [
+				"This massive blade is over six feet long with a yellow hilt and a single topaz placed upon the crossguard.",
+				"You gain a +3 bonus to attack and damage rolls made with this magic weapon. In addition, while you are attuned to this weapon you gain the following additional benefits:",
+				{
+					"type": "list",
+					"items": [
+						"Your Constitution score increases by 2 (to a maximum of 22).",
+						"If you have less than half your hit point maximum remaining, you regain 10 hit points at the start of each of your turns while you are conscious and wielding this greatsword."
+					]
+				}
+			]
+		},
+		{
+			"name": "Jagger's Dagger",
+			"source": "Drakk",
+			"page": 1,
+			"rarity": "legendary",
+			"reqAttune": true,
+			"bonusWeapon": "+3",
+			"entries": [
+				"This large {@item dagger|PHB} is a black steel kukri blade with a matching hilt and a single onyx placed upon the crossguard.",
+				"You gain a +3 bonus to attack and damage rolls made with this magic weapon. In addition, while you are attuned to this weapon you gain the following additional benefits:",
+				{
+					"type": "list",
+					"items": [
+						"Your Dexterity score increases by 2 (to a maximum of 22).",
+						"You gain {@sense darkvision} out to a range of 60 feet, and can see {@condition invisible} creatures and objects within your {@sense darkvision}.",
+						"This blade has three charges. When you hit with a weapon attack using this dagger, you can expend a charge and use a bonus action to teleport 30 feet and turn {@condition invisible}. The invisibility lasts until the end of your next turn or when you make an attack. All charges replenish every night at midnight."
+					]
+				}
+			]
+		},
+		{
+			"name": "Master Commander's Mantle",
+			"source": "Drakk",
+			"page": 1,
+			"rarity": "very rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"entries": [
+				"This ornate mantle has a long flowing blue cape filigreed with gold trim. Two golden clasps designed with motifs of griffons and a golden chain support the mantle around the neck.",
+				"Once per day when you roll initiative, instead of rolling a die, you and up to five creatures who can see and hear you can treat the {@dice d20} result as 20. Affected creatures increase their speed by 30 feet for the first round."
+			]
+		},
+		{
+			"name": "Cardinal's Crest",
+			"source": "Drakk",
+			"page": 1,
+			"rarity": "very rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"bonusSpellAttack": "+3",
+			"bonusSpellSaveDc": "+3",
+			"focus": [
+				"Cleric",
+				"Druid",
+				"Paladin"
+			],
+			"entries": [
+				"This garment of white silk is threaded with silver and emblazoned with iconography of the Sacred Flame. You can use it as a spellcasting focus for your cleric, druid, or paladin spells. Additionally, you gain a +3 bonus to spell attack rolls and to the saving throw DCs of your cleric, druid, or paladin spells.",
+				"When you cast a spell with the ritual tag, you can cast that spell as a ritual without adding an extra 10 minutes to the casting time."
+			]
+		},
+		{
+			"name": "Lord Chamberlain's Amulet",
+			"source": "Drakk",
+			"page": 1,
+			"rarity": "very rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"entries": [
+				"This jeweled locket bears the symbol of the Sacred Flame kept within a gilded lantern. The amulet has one charge. If you die while wearing the amulet, it immediately expends the charge to cast {@spell revivify} upon you. The amulet regains the charge each dawn."
+			],
+			"attachedSpells": [
+				"revivify"
+			]
+		},
+		{
+			"name": "Orb of Nox",
+			"source": "Drakk",
+			"page": 1,
+			"rarity": "very rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"bonusSpellAttack": "+3",
+			"bonusSpellSaveDc": "+3",
+			"focus": [
+				"Sorcerer",
+				"Warlock",
+				"Wizard"
+			],
+			"entries": [
+				"This 3-inch-diameter orb resembles a large marble with a glowing delerium crystal within. It is a mysterious relic from the days of the sorcerer-kings held as the symbol of the Archmage of Elyria. You can use it as a spellcasting focus for your sorcerer, warlock, and wizard spells, and you gain a +3 bonus to spell attack rolls and to the saving throw DCs of your sorcerer, warlock, and wizard spells.",
+				"This orb has five charges. When you cast a contaminated spell, you can expend 1 charge from the orb. If you do, you don't gain a Contamination Level from casting that spell (this does not cause casting the spell to fail).",
+				"The orb regains {@dice 1d6} expended charges each day at midnight."
+			]
+		},
+		{
+			"name": "Secretary General's Quill",
+			"source": "Drakk",
+			"page": 1,
+			"rarity": "very rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"entries": [
+				"This large feathered quill with is made from the plucked feather of an angel. While attuned to this quill, you can read, write, and speak all languages. You always know if you read or hear a lie, and immediately determine if a document is a forgery if you hold it in your hands. You have {@sense truesight} out to a range of 30 feet.",
+				"You can fold a document written using this quill, then write the name of a creature familiar to you on the page or an envelope. Once you do, the document and envelope whisk away towards the creature, flying through the air and slipping through thin cracks to reach them. No matter where the creature is in the world, it reaches them within 1 hour."
+			]
+		},
+		{
+			"name": "Ambassador's Ring",
+			"source": "Drakk",
+			"page": 1,
+			"type": "RG|DMG",
+			"rarity": "very rare",
+			"reqAttune": true,
+			"entries": [
+				"This is a golden two finger ring worn on the second and third finger. The ring is set with a large diamond in the center and three smaller sapphires on either side.",
+				"The ring has three charges. You can use your action and expend one charge from the ring to try to make a humanoid creature forget the details of a conversation you've had with it in the past hour, replacing its memories with an alternative explanation you provide (limited to a short sentence or two). The explanation must sound plausible, and immediately fails if you imply the target made any sort of agreement, choices, or decisions. The creature must succeed on a DC 18 Intelligence saving throw. On a failed save, it loses its memories of the conversation with you and accepts your explanation regarding what occurred. On a successful saving throw, the target isn't aware you tried to affect its memories.",
+				"All expended charges are replenished each day at dawn."
+			]
+		}
+	],
+	"monster": []
+}

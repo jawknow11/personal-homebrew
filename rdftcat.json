@@ -1,0 +1,26 @@
+{
+	"siteVersion": "2.28.0",
+	"feat": [
+		{
+			"_meta": {
+				"sources": [
+					{
+						"json": "GrimHollowRaidersGuidetoValika",
+						"abbreviation": "GHRGV",
+						"full": "Grim Hollow: Raider's Guide to Valika",
+						"version": "1",
+						"authors": [
+							"Ghostfire Gaming"
+						],
+						"convertedBy": [
+							"Jono"
+						]
+					}
+				],
+				"featCategories": {
+					"RdFt": "Raiding Feat"
+				}
+			}
+		}
+	]
+}

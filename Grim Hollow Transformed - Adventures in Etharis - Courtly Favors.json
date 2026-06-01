@@ -1,0 +1,548 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "GHTAECF",
+				"abbreviation": "GHTAECF",
+				"full": "Grim Hollow Transformed - Adventures in Etharis - Courtly Favors",
+				"version": "1",
+				"authors": [
+					"Ghostfire Gaming"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"item": [],
+	"monster": [
+		{
+			"name": "Blood Sorcerer",
+			"source": "GHTAECF",
+			"page": 29,
+			"size": [
+				"S",
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"dhampir",
+					"sorcerer"
+				]
+			},
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 39,
+				"formula": "6d8 + 12"
+			},
+			"speed": {
+				"walk": 30,
+				"climb": 30
+			},
+			"str": 11,
+			"dex": 16,
+			"con": 12,
+			"int": 11,
+			"wis": 12,
+			"cha": 14,
+			"skill": {
+				"arcana": "+2",
+				"deception": "+7"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 11,
+			"languages": [
+				"Any two languages"
+			],
+			"cr": "2",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"The blood sorcerer casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 13}, {@hit 5} to hit with spell attacks):"
+					],
+					"will": [
+						"{@spell Friends}",
+						"{@spell Light}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell Charm Person}",
+							"{@spell Consumption|grimhollowpg24}",
+							"{@spell Ice Knife|XGE}",
+							"{@spell Mage Armor} (included in AC)",
+							"{@spell Thunderwave}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"name": "Call Forth Blood",
+					"entries": [
+						"{@atkr m,r} {@hit 5}, reach 5 ft. or range 120 ft. {@h}12 ({@damage 2d8 + 3}) Necrotic damage. Constructs and Undead are unaffected by this attack."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atkr m} {@hit 3}, reach 5 ft. {@h}4 ({@damage 1d6 + 1}) Piercing damage. The target's Hit Point maximum is reduced by the damage dealt until they complete a Short Rest."
+					]
+				}
+			],
+			"senseTags": [
+				"D"
+			],
+			"damageTags": [
+				"N",
+				"P"
+			],
+			"damageTagsSpell": [
+				"C",
+				"P",
+				"T"
+			],
+			"spellcastingTags": [
+				"CS"
+			],
+			"miscTags": [
+				"HPR",
+				"MA",
+				"RA"
+			],
+			"conditionInflictSpell": [
+				"charmed"
+			],
+			"savingThrowForcedSpell": [
+				"constitution",
+				"dexterity",
+				"wisdom"
+			]
+		},
+		{
+			"name": "Monster Hunter",
+			"source": "GHTAECF",
+			"page": 30,
+			"size": [
+				"S",
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"note": "(Monster Hunter)"
+			},
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 44,
+				"formula": "8d8 + 8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 16,
+			"con": 12,
+			"int": 11,
+			"wis": 12,
+			"cha": 14,
+			"skill": {
+				"athletics": "+5",
+				"perception": "+3",
+				"stealth": "+4",
+				"survival": "+3"
+			},
+			"passive": 13,
+			"languages": [
+				"Any two languages"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"name": "Monster Lore",
+					"entries": [
+						"The monster hunter adds its Proficiency Bonus (+2) to any Intelligence and Wisdom ability checks that relate to any two monster types, typically Monstrosities and Undead."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Greatsword",
+					"entries": [
+						"{@atkr m} {@hit 5}, reach 5 ft. {@h}10 ({@damage 2d6 + 3}) Slashing damage."
+					]
+				},
+				{
+					"name": "Longbow",
+					"entries": [
+						"{@atkr r} {@hit 4}, range 150 ft. {@h}6 ({@damage 1d8 + 2}) Piercing damage."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Studied Response",
+					"entries": [
+						"{@actTrigger} The monster hunter is targeted with a melee attack. {@actResponse} The monster hunter makes a Greatsword attack against the attacker before it attacks, doing an extra {@damage 1d6} Slashing damage on a hit. Additionally, the target has Disadvantage  on attack rolls against the monster hunter until the end of the monster hunter's next turn."
+					]
+				}
+			],
+			"attachedItems": [
+				"greatsword|phb",
+				"longbow|phb"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MA",
+				"MLW",
+				"RA",
+				"RNG"
+			]
+		},
+		{
+			"name": "Skeleton Rifler",
+			"source": "GHTAECF",
+			"page": 31,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 13,
+				"formula": "2d8 + 4"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 15,
+			"con": 15,
+			"int": 7,
+			"wis": 10,
+			"cha": 5,
+			"skill": {
+				"perception": "+2"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 12,
+			"immune": [
+				"poison"
+			],
+			"vulnerable": [
+				"bludgeoning"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"poisoned"
+			],
+			"languages": [
+				"understands the languages it knew in life but can't speak"
+			],
+			"cr": "1/2",
+			"trait": [
+				{
+					"name": "Dead Rifle",
+					"entries": [
+						"The rifle a skeleton rifler carries is nonfunctional as a ranged weapon for a creature other than a skeleton rifler. For the skeleton rifler, the rifle never needs to be reloaded."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Bayonet",
+					"entries": [
+						"{@atkr m} {@hit 4}, reach 5 ft. {@h}5 ({@damage 1d6 + 2}) Piercing damage plus 3 ({@damage 1d6}) Necrotic damage."
+					]
+				},
+				{
+					"name": "Dead Rifle",
+					"entries": [
+						"{@atkr r} {@hit 4}, range 40/120 ft. {@h}8 ({@damage 1d12 + 2}) Piercing damage plus 3 ({@damage 1d6}) Necrotic damage."
+					]
+				}
+			],
+			"senseTags": [
+				"D"
+			],
+			"languageTags": [
+				"CS",
+				"LF"
+			],
+			"damageTags": [
+				"N",
+				"P"
+			],
+			"miscTags": [
+				"MA",
+				"RA"
+			]
+		},
+		{
+			"name": "Outlaw",
+			"source": "GHTAECF",
+			"page": 31,
+			"size": [
+				"S",
+				"M"
+			],
+			"type": "humanoid",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				15
+			],
+			"hp": {
+				"average": 55,
+				"formula": "10d8 + 10"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 16,
+			"con": 12,
+			"int": 11,
+			"wis": 12,
+			"cha": 14,
+			"skill": {
+				"acrobatics": "+5",
+				"animal handling": "+3",
+				"intimidation": "+4",
+				"sleight of hand": "+5"
+			},
+			"passive": 11,
+			"languages": [
+				"Any two languages"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"name": "Rider's Sneak Attack (1/Turn)",
+					"entries": [
+						"The outlaw deals an extra 10 ({@damage 3d6}) damage when it hits a target with a weapon attack and has Advantage on the attack roll, or when the target is within 5 feet of an ally of the outlaw that doesn't have the {@condition Incapacitated|XPHB} condition and the outlaw doesn't have Disadvantage on the attack roll. The outlaw can also deal this extra damage if it has moved 20+ feet this turn before making the attack, including on a mount."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Rapier",
+					"entries": [
+						"{@atkr m} {@hit 5}, reach 5 ft. {@h}7 ({@damage 1d8 + 3}) Piercing damage."
+					]
+				},
+				{
+					"name": "Blackpowder Pistol",
+					"entries": [
+						"{@atkr r} {@hit 5}, range 25/100 ft. {@h}8 ({@damage 2d4 + 3}) Piercing damage."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Mobile",
+					"entries": [
+						"Both the outlaw and its mount takes the Dash or Disengage action."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Uncanny Riding",
+					"entries": [
+						"{@actTrigger} A creature the outlaw can see hits it or its mount with an attack. {@actResponse} The outlaw halves the attack's damage against itself or its mount."
+					]
+				}
+			],
+			"attachedItems": [
+				"rapier|phb"
+			],
+			"damageTags": [
+				"P"
+			],
+			"miscTags": [
+				"MA",
+				"MLW",
+				"RA",
+				"RNG"
+			],
+			"conditionInflict": [
+				"incapacitated"
+			]
+		},
+		{
+			"name": "Soman Vampire Berserker",
+			"source": "GHTAECF",
+			"page": 32,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				15
+			],
+			"hp": {
+				"average": 90,
+				"formula": "12d8 + 36"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 18,
+			"dex": 16,
+			"con": 15,
+			"int": 11,
+			"wis": 12,
+			"cha": 15,
+			"skill": {
+				"intimidation": "+5",
+				"perception": "+4",
+				"stealth": "+6"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 14,
+			"resist": [
+				"necrotic"
+			],
+			"vulnerable": [
+				"radiant"
+			],
+			"languages": [
+				"Soman and one other language"
+			],
+			"cr": "5",
+			"trait": [
+				{
+					"name": "Evasion",
+					"entries": [
+						"If the vampire is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the vampire instead takes no damage if it succeeds on the saving throw, and only half damage if it fails."
+					]
+				},
+				{
+					"name": "Feeding Frenzy",
+					"entries": [
+						"When the vampire regains Hit Points from its Bite, it has Advantage on attack rolls until the end of its next turn."
+					]
+				},
+				{
+					"name": "Forbiddance",
+					"entries": [
+						"The vampire can enter a residence only with an invitation from one of that home's residents. If the vampire enters a house uninvited and involuntarily, it takes {@damage 1d10} Psychic damage at the end of each of its turns while it remains there."
+					]
+				},
+				{
+					"name": "Sunlight Sensitivity",
+					"entries": [
+						"While in sunlight, the vampire has Disadvantage on attack rolls and ability checks."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The vampire makes one Bite attack and two Longsword attack."
+					]
+				},
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atkr m} {@hit 7}, reach 5 ft. {@h}6 ({@damage 1d4 + 4}) Piercing damage. {@actSave con} {@dc 14}. {@actSaveFail} 10 ({@damage 3d6}) Necrotic damage, and the vampire regains Hit Point equal to the Necrotic damage dealt."
+					]
+				},
+				{
+					"name": "Longsword",
+					"entries": [
+						"{@atkr m} {@hit 7}, reach 5 ft. {@h}8 ({@damage 1d8 + 4}) Slashing damage, or 9 ({@damage 1d10 + 4}) Slashing damage if wielded with two hands."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Teleport {@recharge 5}",
+					"entries": [
+						"The vampire disappears in shadowy mist and teleports to an unoccupied space it can see within 30 feet."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Horrifying Revelation",
+					"entries": [
+						"{@actTrigger} A creature within 30 feet of the vampire deals damage to it. {@actResponse} {@actSave wis} {@dc 13}. {@actSaveFail} The target has the {@condition Frightened|XPHB} condition. At the end of each of its turns, the target repeats the save, ending the effect on itself on a success. After 1 minute, it succeeds automatically. If the target succeeds on its save or the effect ends for it, it is immune to this vampire's Horrifying Revelation for 24 hours."
+					]
+				}
+			],
+			"attachedItems": [
+				"longsword|phb"
+			],
+			"traitTags": [
+				"Sunlight Sensitivity"
+			],
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"Multiattack",
+				"Teleport"
+			],
+			"languageTags": [
+				"X"
+			],
+			"damageTags": [
+				"N",
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"MA",
+				"MLW"
+			],
+			"conditionInflict": [
+				"frightened"
+			],
+			"savingThrowForced": [
+				"constitution",
+				"wisdom"
+			]
+		}
+	],
+	"feat": [],
+	"spell": []
+}

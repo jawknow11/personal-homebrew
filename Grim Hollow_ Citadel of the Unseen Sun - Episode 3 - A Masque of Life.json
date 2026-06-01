@@ -1,0 +1,703 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "Citadel3",
+				"abbreviation": "GHCUS2",
+				"full": "Grim Hollow: Citadel of the Unseen Sun - Episode 3 - A Masque of Life",
+				"version": "1",
+				"authors": [
+					"Ghostfire Gaming"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"item": [
+		{
+			"name": "Dream Town Soul Sword",
+			"source": "Citadel3",
+			"page": 32,
+			"baseItem": "longsword|phb",
+			"type": "M",
+			"rarity": "uncommon",
+			"weight": 3,
+			"weaponCategory": "martial",
+			"property": [
+				"V"
+			],
+			"dmg1": "1d8",
+			"dmgType": "S",
+			"dmg2": "1d10",
+			"bonusWeapon": "+1",
+			"entries": [
+				"You have a +1 bonus to attack and damage rolls made with this magic weapon.",
+				"This weapon was forged from the lucid soul of a Dreamer in Dream Town. You sometimes feel emotions radiating off of it.",
+				"If the sword is in this position as a result of your actions, it blames you for its predicament. While the sword is in your possession, you have terrible nightmares of Dreamers tormenting you. Whenever you complete a long rest, you must succeed on a DC 5 Wisdom saving throw. On a failure, you do not gain the benefits of a long rest. On a natural 1, you also gain a level of {@condition Exhaustion|XPHB}.",
+				"If the sword's predicament is not your fault, the soul does not blame you. The emotions you feel may vary, but the soul is always friendly when you speak of reaching the surface and/or defeating Kasimir Sundrinker."
+			]
+		},
+		{
+			"name": "Dieadem",
+			"source": "Citadel3",
+			"page": 96,
+			"rarity": "rare",
+			"reqAttune": true,
+			"wondrous": true,
+			"entries": [
+				"This diadem is made from finely polished bone with vertical slits running up the three main bone shards on its front. While attuned to the dieadem, you can focus on a pile of bones as an action to cast the {@spell Create Undead} spell. Once you have cast this spell, you can't cast it again until next dawn.",
+				"The dieadem can't animate bones if they are within a living creature or already animated into an undead form."
+			],
+			"attachedSpells": [
+				"create undead"
+			]
+		}
+	],
+	"monster": [
+		{
+			"name": "Cat",
+			"source": "Citadel3",
+			"page": 87,
+			"size": [
+				"T"
+			],
+			"type": {
+				"type": "beast",
+				"tags": [
+					"cat"
+				]
+			},
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 2,
+				"formula": "1d4"
+			},
+			"speed": {
+				"walk": 40,
+				"climb": 30
+			},
+			"str": 3,
+			"dex": 20,
+			"con": 10,
+			"int": 13,
+			"wis": 12,
+			"cha": 7,
+			"skill": {
+				"acrobatics": "+12",
+				"perception": "+3",
+				"stealth": "+7"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"languages": [
+				"understands all languages but can't speak"
+			],
+			"passive": 13,
+			"cr": "0",
+			"trait": [
+				{
+					"name": "Jumper",
+					"entries": [
+						"The cat's jump distance is determined using its Dexterity rather than its Strength."
+					]
+				},
+				{
+					"name": "Keen Smell",
+					"entries": [
+						"The cat has advantage on Wisdom ({@skill Perception}) checks that rely on smell."
+					]
+				},
+				{
+					"name": "Next Life",
+					"entries": [
+						"If the cat's body is destroyed, it gains a new body and returns to the area 24 hours later."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Claws",
+					"entries": [
+						"{@atk mw}  {@hit 4} to hit, reach 5 ft., one target. {@h}1 slashing damage."
+					]
+				}
+			],
+			"familiar": true,
+			"traitTags": [
+				"Keen Senses"
+			],
+			"senseTags": [
+				"D"
+			],
+			"damageTags": [
+				"S"
+			],
+			"miscTags": [
+				"MW"
+			]
+		},
+		{
+			"name": "Bautano Guard",
+			"source": "Citadel3",
+			"page": 86,
+			"size": [
+				"M"
+			],
+			"type": "construct",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 75,
+				"formula": "10d8 + 30"
+			},
+			"speed": {
+				"walk": 50,
+				"fly": {
+					"number": 50,
+					"condition": "(hover)"
+				},
+				"canHover": true
+			},
+			"str": 16,
+			"dex": 19,
+			"con": 14,
+			"int": 10,
+			"wis": 16,
+			"cha": 16,
+			"skill": {
+				"perception": "+6",
+				"insight": "+6"
+			},
+			"senses": [
+				"truesight 30 ft."
+			],
+			"passive": 18,
+			"resist": [
+				{
+					"resist": [
+						"bludgeoning",
+						"piercing",
+						"slashing"
+					],
+					"note": "from nonmagical attacks",
+					"cond": true
+				}
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"poisoned",
+				"prone"
+			],
+			"languages": [
+				"Terran",
+				"any languages that the creature who wore it knows"
+			],
+			"cr": {
+				"cr": "7",
+				"xp": 2300
+			},
+			"trait": [
+				{
+					"name": "Impressionable",
+					"entries": [
+						"The bautano has Advantage on attack rolls and ability checks made with the highest ability score of the creature that wore it."
+					]
+				},
+				{
+					"name": "Hidden Secret",
+					"entries": [
+						"The bautano can use one feature or spell that the creature who wore it uses frequently. Any spell is performed using the bautano's Charisma (spell save {@dc 16}), regardless of the type of spell."
+					]
+				},
+				{
+					"name": "Damage Transfer",
+					"entries": [
+						"While grappling a creature, the bautano takes only half the damage dealt to it (rounded down), and that creature takes the other half."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The bautano makes two whip attacks, two bolt attacks, or one of each, depending on the typical approach of the creature that wore it."
+					]
+				},
+				{
+					"name": "Whip",
+					"entries": [
+						"{@atk mw}  {@hit 7} to hit, reach 10 ft., one target. {@h}11 ({@damage 2d6 + 4}) slashing or bludgeoning damage."
+					]
+				},
+				{
+					"name": "Bolt",
+					"entries": [
+						"{@atk rs}  {@hit 3} to hit, range 60/80 ft., one target. {@h}9 ({@damage 1d12 + 3}) force damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"whip|phb"
+			],
+			"senseTags": [
+				"U"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"T"
+			],
+			"damageTags": [
+				"B",
+				"O",
+				"S"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RA",
+				"RCH"
+			]
+		},
+		{
+			"name": "Dragon Float",
+			"source": "Citadel3",
+			"page": 88,
+			"size": [
+				"H"
+			],
+			"type": "construct",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"plate armor) -1 for each time the float is encountered during the episode"
+					]
+				}
+			],
+			"hp": {
+				"special": "104 (11d12 + 33) -12 for each time the float is encountered during the episode"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 18,
+			"dex": 7,
+			"con": 17,
+			"int": 1,
+			"wis": 1,
+			"cha": 1,
+			"senses": [
+				"blindsight 30 ft."
+			],
+			"passive": 5,
+			"resist": [
+				{
+					"resist": [
+						"bludgeoning",
+						"piercing",
+						"slashing"
+					],
+					"note": "from nonmagical attacks",
+					"cond": true
+				}
+			],
+			"immune": [
+				"acid",
+				"poison",
+				"psychic"
+			],
+			"conditionImmune": [
+				"blinded",
+				"charmed",
+				"deafened",
+				"exhaustion",
+				"frightened",
+				"incapacitated",
+				"paralyzed",
+				"petrified",
+				"poisoned",
+				"prone",
+				"stunned",
+				"unconscious"
+			],
+			"cr": {
+				"cr": "7",
+				"xp": 2300
+			},
+			"trait": [
+				{
+					"name": "Hazardous",
+					"entries": [
+						"Any terrain the dragon float moves over becomes difficult terrain."
+					]
+				},
+				{
+					"name": "Siege Vehicle",
+					"entries": [
+						"The dragon float deals double damage to objects and structures."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The dragon float makes three attacks: one with its bite and two with its claws."
+					]
+				},
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atk mw}  {@hit 7} to hit, reach 10 ft., one target. {@h}15 ({@damage 2d10 + 4}) piercing damage plus 4 ({@damage 1d8}) acid damage."
+					]
+				},
+				{
+					"name": "Claw",
+					"entries": [
+						"{@atk mw}  {@hit 7} to hit, reach 5 ft., one target. {@h}11 ({@damage 2d6 + 4}) slashing damage."
+					]
+				},
+				{
+					"name": "Acid Stream {@recharge}",
+					"entries": [
+						"The dragon flaot exhales a stream of acid in a 30-foot line that is 5 feet wide. Each creature in that line must make a {@dc 14} Dexterity saving throw, taking 49 ({@damage 11d8}) acid damage on a failed save, or half as much damage on a successful one."
+					]
+				}
+			],
+			"senseTags": [
+				"B"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"A",
+				"P",
+				"S"
+			],
+			"miscTags": [
+				"AOE",
+				"MW",
+				"RCH"
+			],
+			"savingThrowForced": [
+				"dexterity"
+			]
+		},
+		{
+			"name": "Ghost Boat",
+			"source": "Citadel3",
+			"page": 89,
+			"size": [
+				"L"
+			],
+			"type": "Undead Construct",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				11
+			],
+			"hp": {
+				"special": "50"
+			},
+			"speed": {
+				"fly": {
+					"number": 60,
+					"condition": "(hover)"
+				},
+				"canHover": true
+			},
+			"str": 14,
+			"dex": 8,
+			"con": 11,
+			"int": 1,
+			"wis": 12,
+			"cha": 1,
+			"passive": 11,
+			"immune": [
+				"poison",
+				"psychic"
+			],
+			"conditionImmune": [
+				"blinded",
+				"charmed",
+				"deafened",
+				"exhaustion",
+				"frightened",
+				"incapacitated",
+				"paralyzed",
+				"petrified",
+				"poisoned",
+				"prone",
+				"stunned",
+				"unconscious"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"name": "Incorporeal Movement",
+					"entries": [
+						"The ghost boat can move through other creatures and objects as if it were difficult terrain. It takes 5 ({@damage 1d10}) force damage if it ends its turn inside an object."
+					]
+				},
+				{
+					"name": "Assailing",
+					"entries": [
+						"If the bauta affixed to its seat isn't destroyed when the ghoat boat is destroyed, it reforms in the same area after 24 hours."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The ghost boat can make two ramming attacks."
+					]
+				},
+				{
+					"name": "Ram",
+					"entries": [
+						"{@atk mw}  {@hit 5} to hit, reach 5 ft., one target. {@h}14 ({@damage 2d12 + 2}) bludgeoning damage; if the target is a boat with passengers aboard, each creature on the boat must make a {@dc 10} Strength saving throw or be knocked out of the boat {@condition Prone|XPHB}."
+					]
+				}
+			],
+			"traitTags": [
+				"Incorporeal Movement"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"B",
+				"O"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"savingThrowForced": [
+				"strength"
+			]
+		},
+		{
+			"name": "The Latoré",
+			"isNamedCreature": true,
+			"source": "Citadel3",
+			"page": 92,
+			"size": [
+				"H"
+			],
+			"type": "undead",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				{
+					"ac": 14,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 95,
+				"formula": "10d12 + 30"
+			},
+			"speed": {
+				"walk": 30,
+				"swim": 60
+			},
+			"str": 21,
+			"dex": 10,
+			"con": 17,
+			"int": 2,
+			"wis": 10,
+			"cha": 7,
+			"skill": {
+				"stealth": "+6"
+			},
+			"passive": 10,
+			"conditionImmune": [
+				"exhaustion",
+				"frightened",
+				"poisoned"
+			],
+			"cr": "6",
+			"trait": [
+				{
+					"name": "Regeneration",
+					"entries": [
+						"The Latoré regains 10 hit points at the start of its turn. If the Latoré takes radiant or necrotic damage, this trait doesn't function at the start of the Latoré next turn. The Latoré's body is destroyed only if it starts its turn with 0 hit points and doesn't regenerate."
+					]
+				},
+				{
+					"name": "See You Later",
+					"entries": [
+						"If the Latoré's body is destroyed, it reforms with all of its hit points 24 hours later within 100 feet of where it was killed."
+					]
+				},
+				{
+					"name": "Turn Immunity",
+					"entries": [
+						"The Latoré is immune to effects that turn undead."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The Latoré makes two attacks: one with its bite and one with its tail."
+					]
+				},
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atk mw}  {@hit 8} to hit, reach 5 ft., one target. {@h}21 ({@damage 3d10 + 5}) piercing damage plus 7 ({@damage 2d6}) necrotic damage, and the target is {@condition Grappled|XPHB} (escape {@dc 16}). Until this grapple ends, the target is {@condition Restrained|XPHB}, and the Latoré can't bite another target."
+					]
+				},
+				{
+					"name": "Tail",
+					"entries": [
+						"{@atk mw}  {@hit 8} to hit, reach 10 ft., one target not {@condition grappled} by the crocodile. {@h}14 ({@damage 2d8 + 5}) bludgeoning damage. If the target is a creature, it must succeed on a {@dc 16} Strength saving throw or be knocked {@condition Prone|XPHB}."
+					]
+				}
+			],
+			"traitTags": [
+				"Regeneration",
+				"Turn Immunity"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"B",
+				"N",
+				"P"
+			],
+			"miscTags": [
+				"MW",
+				"RCH"
+			],
+			"conditionInflict": [
+				"grappled",
+				"prone",
+				"restrained"
+			],
+			"savingThrowForced": [
+				"strength"
+			]
+		},
+		{
+			"name": "Zomblino",
+			"source": "Citadel3",
+			"page": 92,
+			"size": [
+				"T"
+			],
+			"type": "undead",
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 5,
+				"formula": "2d4"
+			},
+			"speed": {
+				"walk": 20,
+				"fly": 40
+			},
+			"str": 4,
+			"dex": 15,
+			"con": 11,
+			"int": 10,
+			"wis": 10,
+			"cha": 7,
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 10,
+			"immune": [
+				"poison"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"frightened",
+				"poisoned"
+			],
+			"languages": [
+				"understands the languages of its creator but speaks only through the use of its Mimicry trait"
+			],
+			"cr": "0",
+			"trait": [
+				{
+					"name": "Telepathic Bond",
+					"entries": [
+						"While the zomblino is on the same plane of existence as its master, it can magically convey what it senses to its master, and the two can communicate telepathically."
+					]
+				},
+				{
+					"name": "Mimicry",
+					"entries": [
+						"The zomblino can mimic phrases and sounds it has heard, such as a person's command or an animal chittering. A creature that hears the sounds can tell they are imitations with a successful {@dc 10} Wisdom ({@skill Insight}) check."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}1 piercing damage, and the target must succeed on a {@dc 10} Constitution saving throw or be {@condition Poisoned|XPHB} for 1 minute. If the saving throw fails by 5 or more, the target is instead {@condition Poisoned|XPHB} for 5 ({@dice 1d10}) minutes and {@condition Unconscious|XPHB} while {@condition Poisoned|XPHB} in this way."
+					]
+				}
+			],
+			"traitTags": [
+				"Mimicry"
+			],
+			"senseTags": [
+				"D"
+			],
+			"damageTags": [
+				"P"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"poisoned",
+				"unconscious"
+			],
+			"savingThrowForced": [
+				"constitution"
+			]
+		}
+	],
+	"feat": [],
+	"spell": []
+}

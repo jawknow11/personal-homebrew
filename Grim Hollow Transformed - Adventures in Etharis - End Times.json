@@ -1,0 +1,287 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "GHTAEET",
+				"abbreviation": "GHTAEET",
+				"full": "Grim Hollow Transformed - Adventures in Etharis - End Times",
+				"version": "1",
+				"authors": [
+					"Ghostfire Gaming"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"item": [],
+	"monster": [
+		{
+			"name": "Alewife",
+			"source": "GHTAEET",
+			"page": 27,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 52,
+				"formula": "7d8 + 21"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 8,
+			"con": 16,
+			"int": 5,
+			"wis": 6,
+			"cha": 5,
+			"save": {
+				"wis": "+0"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 8,
+			"immune": [
+				"poison"
+			],
+			"vulnerable": [
+				"fire"
+			],
+			"conditionImmune": [
+				"charmed",
+				"frightened",
+				"exhaustion",
+				"poisoned"
+			],
+			"languages": [
+				"understands two languages but can't speak"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"name": "Flammable",
+					"entries": [
+						"If the alewife takes Fire damage, it ignites. It and any creature it is grappling burn for 3 ({@dice 1d6}) points of Fire damage at the beginning of its turn. The alewife makes a {@dc 12} Dexterity saving throw to extinguish these flames at the end of each of its turns."
+					]
+				},
+				{
+					"name": "Undead Fortitude",
+					"entries": [
+						"If damage reduces the alewife to 0 Hit Points, it makes a Constitution saving throw ({@dc 5} plus the damage taken) unless the damage is Radiant or from a Critical Hit. On a successful save, the alewife drops to 1 Hit Point instead."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The alewife makes two attacks, one with its Claws and another with its Tentacles."
+					]
+				},
+				{
+					"name": "Claws",
+					"entries": [
+						"{@atkr m} {@hit 5}, reach 5 ft. {@h}10 ({@damage 2d6 + 3}) Slashing damage."
+					]
+				},
+				{
+					"name": "Tentacles",
+					"entries": [
+						"{@atkr m} {@hit 5}, reach 10 ft. {@h}6 ({@damage 1d6 + 3}) Bludgeoning damage and the target gains the {@condition Grappled|XPHB} condition. The alewife may pull the target adjacent to the alewife."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Alcoholic Purge {@recharge 4}",
+					"entries": [
+						"{@actSave con} {@dc 13}, each creature in a 15-foot Cone. {@actSaveFail} 3 ({@damage 1d6}) Poison damage and the target has the {@condition Blinded|XPHB} condition until the end of its next turn. {@actSaveSuccess} Half damage only."
+					]
+				}
+			],
+			"traitTags": [
+				"Undead Fortitude"
+			],
+			"senseTags": [
+				"D"
+			],
+			"actionTags": [
+				"Multiattack",
+				"Tentacles"
+			],
+			"languageTags": [
+				"CS"
+			],
+			"damageTags": [
+				"B",
+				"I",
+				"S"
+			],
+			"miscTags": [
+				"MA",
+				"RCH"
+			],
+			"conditionInflict": [
+				"blinded"
+			],
+			"savingThrowForced": [
+				"constitution",
+				"dexterity"
+			]
+		},
+		{
+			"name": "Eberhard, a Mourning Minstrel",
+			"isNamedCreature": true,
+			"source": "GHTAEET",
+			"page": 28,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"bard"
+				]
+			},
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 55,
+				"formula": "10d8 + 10"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 14,
+			"con": 12,
+			"int": 13,
+			"wis": 0,
+			"cha": 17,
+			"skill": {
+				"deception": "+5",
+				"performance": "+5"
+			},
+			"passive": 14,
+			"languages": [
+				"Higher Bürach",
+				"Low Bürach",
+				"Charneault"
+			],
+			"cr": "4",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Eberhard casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save {@dc 13}):"
+					],
+					"will": [
+						"{@spell Dancing Lights}",
+						"{@spell Minor Illusion}",
+						"{@spell Speak with Dead}"
+					],
+					"daily": {
+						"2e": [
+							"{@spell Faerie Fire}",
+							"{@spell Tasha's Hideous Laughter}",
+							"{@spell Shatter}"
+						],
+						"1e": [
+							"{@spell Animate Dead}",
+							"{@spell Blindness/Deafness}",
+							"{@spell Invisibility}",
+							"{@spell Major Image}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"name": "Quill Arm",
+					"entries": [
+						"{@atkr m} {@hit 4} to hit, reach 5 ft. {@h}11 ({@damage 2d8 + 2}) Piercing damage plus 4 ({@damage 1d8}) Necrotic damage."
+					]
+				},
+				{
+					"name": "Death Note",
+					"entries": [
+						"{@atkr r} {@hit 5}, range 30 ft. {@h}13 ({@damage 3d8}) Psychic damage."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Danse Macabre",
+					"entries": [
+						"The minstrel plays a magical requiem. Until the end of its next turn, Undead of the minstrel's choice within 30 feet that can see or hear the minstrel rolls {@dice 1d4} and adds the result to each ability check and saving throw it makes. This effect doesn't stack with others that grant similar bonuses, such as the {@spell Bless|PHB} spell. As a Bonus Action on subsequent turns, the minstrel can extend the requiem until the end of its next turn."
+					]
+				},
+				{
+					"name": "Horrid Mutation",
+					"entries": [
+						"Eberhard's shadow can detach and attack as a shadow."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Inject Blasphemy",
+					"entries": [
+						"{@actTrigger} Eberhard damages an opponent with his quill arm. {@actResponse} Eberhard injects ink from his quill into the damaged creature, causing a blasphemous sigil to appear on the target's flesh. The creature must succeed on a {@dc 13} Wisdom saving throw or have the {@condition Charmed|XPHB} condition until the end of their next round. A {@condition Charmed|XPHB} target must use its move and action to make a melee attack against a creature of Eberhard's choice."
+					]
+				}
+			],
+			"damageTags": [
+				"N",
+				"P",
+				"Y"
+			],
+			"damageTagsSpell": [
+				"T"
+			],
+			"spellcastingTags": [
+				"O"
+			],
+			"miscTags": [
+				"MA",
+				"RA"
+			],
+			"conditionInflictSpell": [
+				"blinded",
+				"deafened",
+				"incapacitated",
+				"invisible",
+				"prone"
+			],
+			"savingThrowForced": [
+				"wisdom"
+			],
+			"savingThrowForcedSpell": [
+				"constitution",
+				"dexterity",
+				"wisdom"
+			]
+		}
+	],
+	"feat": [],
+	"spell": []
+}

@@ -1,0 +1,6273 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "GHSoS",
+				"abbreviation": "GHSoS",
+				"full": "Saga of the Seasons",
+				"version": "1",
+				"authors": [
+					"Ghostfire Gaming"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"item": [
+		{
+			"name": "Pale Coral",
+			"source": "GHSoS",
+			"type": "M",
+			"resist": [
+				"necrotic",
+				"radiant"
+			],
+			"rarity": "legendary",
+			"modifySpeed": {
+				"static": {
+					"swim": 30
+				}
+			},
+			"weight": 2,
+			"weaponCategory": "advanced",
+			"property": [
+				"F",
+				"ADV_SW"
+			],
+			"dmg1": "1d8",
+			"dmgType": "S",
+			"sword": true,
+			"weapon": true,
+			"entries": [
+				"This blade has a bone white metallic basket hilt, and wails as it swings through the air. You have a +1 bonus to attack and damage rolls made with this sabre.",
+				"While wielding this weapon, you are resistant to necrotic and radiant damage, and can speak and understand Laneshi. You also gain a {@variantrule Swim Speed|XPHB} of 30 feet and can breathe underwater."
+			],
+			"baseItem": "sabre|ghpg",
+			"page": 239,
+			"bonusWeapon": "+1"
+		},
+		{
+			"name": "Pale Coral (Ensouled)",
+			"source": "GHSoS",
+			"type": "M",
+			"resist": [
+				"necrotic",
+				"radiant"
+			],
+			"rarity": "legendary",
+			"modifySpeed": {
+				"static": {
+					"swim": 30
+				}
+			},
+			"weight": 2,
+			"bonusAc": "+2",
+			"weaponCategory": "advanced",
+			"property": [
+				"F",
+				"ADV_SW"
+			],
+			"dmg1": "1d8",
+			"dmgType": "S",
+			"sword": true,
+			"weapon": true,
+			"entries": [
+				"This blade has a bone white metallic basket hilt, and wails as it swings through the air. You were able to acquire it before the laneshi did, and the spirit of a dead laneshi necromancer remains bound within.",
+				"You have a +2 bonus to attack and damage rolls made with this sabre.",
+				"While wielding this weapon, you have a +2 bonus to AC, are resistant to Necrotic and Radiant damage, and can speak and understand Laneshi. You also gain a {@variantrule Swim Speed|XPHB} of 30 feet and can breathe underwater."
+			],
+			"baseItem": "sabre|ghpg",
+			"page": 239,
+			"bonusWeapon": "+2"
+		},
+		{
+			"name": "War Axe of the Blood Traitor",
+			"source": "GHSoS",
+			"page": "183",
+			"type": "M",
+			"rarity": "very rare",
+			"weight": 5,
+			"weaponCategory": "martial",
+			"property": [
+				"H",
+				"V"
+			],
+			"dmg1": "2d4",
+			"dmgType": "S",
+			"dmg2": "2d6",
+			"entries": [
+				"{@i This heavy weapon resembles a battle axe but it's a bit larger and has a second, opposite axe blade. The additional blade slightly increases the variety of techniques available to the wielder and serves to overawe opponents.}",
+				"This weapon deals double damage on a normal hit and triple damage on a critical hit.",
+				"{@i {@b Deadly.} } Deadly weapons often have high-quality blades that hold keen, razor-sharp edges. With any successful attack, you can reroll up to one of the weapon's damage dice if it rolls a 1. You cannot reroll any die that has already been rerolled with another effect (such as the Great Weapon Fighting class feature or the savage attacker feat) and vice versa."
+			]
+		},
+		{
+			"name": "Cloak of Secret Shadows",
+			"source": "GHSoS",
+			"page": 238,
+			"rarity": "rare",
+			"wondrous": true,
+			"entries": [
+				"This jet-black cloak is reversible, with night-black fur on one side and shiny silver silk on the other. You have advantage on Dexterity ({@skill Sleight of Hand}) checks while you wear the cloak. Additionally, while wearing this cloak, you are unaffected when another creature uses its reaction to impose disadvantage on your attack rolls or determine their results.",
+				"The cloak's other powers depend on which side of the reversible cloak faces outward while you wear it. You can switch which side of the cloak is showing as an action.",
+				{
+					"type": "entries",
+					"name": "Black Fur",
+					"entries": [
+						"You are silent and {@condition invisible} to magical sensors created by divination spells, and your presence doesn't trigger the {@spell alarm} spell or other magical alarms.",
+						"As an action, you can pull the hood up to become a flat, intangible shadow. While you are a shadow, you have resistance to cold and necrotic damage and to nonmagical bludgeoning, piercing, and slashing damage. You also can't move, take actions, or touch or interact with objects except those already on your person when you became a shadow. You can pull down the hood as an action, ending the effect."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Silver Silk",
+					"entries": [
+						"You are shielded from the effects of divination spells. You can't be detected by spells like locate creature, and divination spells that reveal information, such as detect thoughts or augury, make their predictions as if you don't exist.",
+						"As an action, you can pull the hood up to cast {@spell disguise self} from the cloak (DC 17 to discern that you're disguised). This disguise creates an exact copy of a creature you can see that is within 300 feet of you as you cast the spell."
+					]
+				}
+			],
+			"attachedSpells": [
+				"disguise self"
+			]
+		},
+		{
+			"name": "Fey-Eye",
+			"source": "GHSoS",
+			"page": 238,
+			"rarity": "uncommon",
+			"wondrous": true,
+			"entries": [
+				"This smooth orb of lapis lazuli glows bears a glowing dwarven rune, an ever-watchful naiad spirit trapped within. As an action, you can speak a command word to activate the stone. For the next hour, the orb spins and twitches, as if watching for danger from all directions; you have advantage on initiative rolls and a +5 bonus to your passive {@skill Perception}. Once you use this property of the stone, you can't do so again until the next dawn."
+			]
+		},
+		{
+			"name": "Scale of Gegazol",
+			"source": "GHSoS",
+			"page": 240,
+			"baseItem": "shield|phb",
+			"type": "S|PHB",
+			"resist": [
+				"cold"
+			],
+			"rarity": "rare",
+			"entries": [
+				"The largest scales shed from the undead dragon Gegazol can be used as a shield, though few Valikans are foolhardy enough to try and steal one from her lair.",
+				"You have Resistance to Cold damage while wielding this shield, even cold damage dealt by coldfire."
+			]
+		},
+		{
+			"name": "Scraglung Helmet",
+			"source": "GHSoS",
+			"page": 240,
+			"rarity": "uncommon",
+			"wondrous": true,
+			"entries": [
+				"This gruesome helmet is fashioned out of the flesh and innards of a seaborn troll. You can breathe underwater while wearing it.",
+				{
+					"type": "entries",
+					"name": "Acidic Biology",
+					"entries": [
+						"You take 5 ({@damage 2d4}) acid damage when you don this helmet, and again at the start of each hour you spend wearing it."
+					]
+				}
+			]
+		},
+		{
+			"name": "Mithra's Pinion",
+			"source": "GHSoS",
+			"page": 240,
+			"rarity": "rare",
+			"wondrous": true,
+			"entries": [
+				"This golden feather is said to have lined the interior of the hero Mithra's cloak. While you carry this feather, you can use your reaction to wave the feather and give a creature you can see within 30 feet advantage or disadvantage on a saving throw, including death saving throws, before it attempts the roll. Once a creature has been the target of this item, it can't be affected by this item again until the next dawn.",
+				{
+					"type": "entries",
+					"name": "Location",
+					"entries": [
+						"This magic item is kept on the person of Hrafen av Skeir, or in his chambers in his longhouse, Hrafensheim."
+					]
+				}
+			]
+		},
+		{
+			"name": "Wyrmbreath",
+			"source": "GHSoS",
+			"page": 240,
+			"referenceSources": [
+				"CoS",
+				"GoS",
+				"TftYP-TFoF",
+				"US"
+			],
+			"baseItem": "warhammer|phb",
+			"type": "M",
+			"rarity": "rare",
+			"weight": 2,
+			"weaponCategory": "martial",
+			"property": [
+				"V"
+			],
+			"dmg1": "1d8",
+			"dmgType": "B",
+			"dmg2": "1d10",
+			"bonusWeapon": "+1",
+			"recharge": "dawn",
+			"rechargeAmount": 2,
+			"charges": 2,
+			"entries": [
+				"This beautiful smithing hammer shimmers with a faint prismatic light. You gain a +1 bonus to attack and damage rolls made with this magic weapon. While you are attuned to this item, you gain expertise in checks you make with {@item smith's tools|PHB}.",
+				"This weapon has 2 charges and regains both charges at dawn each day. When you hit a creature with a melee attack, you can expend a charge to unleash a burst of elemental fury. The attack deals an additional {@damage 2d6} cold, fire, or lightning damage (your choice). Until the end of your next turn, you have resistance to the chosen damage type."
+			]
+		},
+		{
+			"name": "Heartseed Ring (Budding)",
+			"source": "GHSoS",
+			"page": 239,
+			"type": "RG",
+			"rarity": "uncommon",
+			"reqAttune": true,
+			"charges": 3,
+			"recharge": "dawn",
+			"rechargeAmount": "{@dice 1d3}",
+			"entries": [
+				"This band of living ash wood contains knowledge of the Circle of Stoneraisers. This ring grants its wearer the ability to use maneuvers described in chapter 3 of {@i Raider’s Guide to Valika}.",
+				"This ring’s magic power is represented as maneuver points, which you can spend to use maneuvers. When a maneuver calls for a saving throw, use the save DC listed below or your maneuver save DC if your subclass grants you one, whichever is higher.",
+				"In this stage, a single green bud adorns the ring. The ring stores {@b 3 maneuver points}, and it regains {@dice 1d3} expended points daily at dawn. You can use the following maneuvers (save {@dc 13}):",
+				{
+					"type": "list",
+					"items": [
+						"Tremorcraft",
+						"Uplift Ridge"
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Tremorcraft (1 point)",
+					"entries": [
+						"With a subtle movement, you shift the ground beneath your opponents. As a bonus action, you can spend 1 maneuver point to target one Large or smaller creature or object touching the ground within 30 feet of you, which must succeed on a Dexterity saving throw or be moved 5 feet horizontally in any direction.",
+						"You can move one additional target per extra maneuver point you spend."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Uplift Ridge (2 points)",
+					"entries": [
+						"As an action, when standing on stone or natural earth, you can spend 2 maneuver points to slam your foot against the ground to create a ridge of stone that emerges from the ground and lasts for 10 minutes. The ridge is 6 inches thick, 10 feet long, and 3 feet high.",
+						"The ridge grants cover to creatures behind it. A Medium creature has half-cover, while a Medium creature that is prone, or a Small or smaller creature, has total cover."
+					]
+				}
+			]
+		},
+		{
+			"name": "Heartseed Ring (Sprouting)",
+			"source": "GHSoS",
+			"page": 239,
+			"type": "RG",
+			"rarity": "rare",
+			"reqAttune": true,
+			"charges": 4,
+			"recharge": "dawn",
+			"rechargeAmount": "{@dice 1d4}",
+			"entries": [
+				"This band of living ash wood contains knowledge of the Circle of Stoneraisers. This ring grants its wearer the ability to use maneuvers described in chapter 3 of {@i Raider’s Guide to Valika}.",
+				"This ring’s magic power is represented as maneuver points, which you can spend to use maneuvers. When a maneuver calls for a saving throw, use the save DC listed below or your maneuver save DC if your subclass grants you one, whichever is higher.",
+				"In this stage, the bud has grown and been encircled by small leaves. The ring has {@b 4 charges} and regains {@dice 1d4} points at dawn. You can use the following maneuvers (save {@dc 14}):",
+				{
+					"type": "list",
+					"items": [
+						"Tremorcraft",
+						"Uplift Ridge",
+						"Alter the Board"
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Tremorcraft (1 point)",
+					"entries": [
+						"With a subtle movement, you shift the ground beneath your opponents. As a bonus action, you can spend 1 maneuver point to target one Large or smaller creature or object touching the ground within 30 feet of you, which must succeed on a Dexterity saving throw or be moved 5 feet horizontally in any direction.",
+						"You can move one additional target per extra maneuver point you spend."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Uplift Ridge (2 points)",
+					"entries": [
+						"As an action, when standing on stone or natural earth, you can spend 2 maneuver points to slam your foot against the ground to create a ridge of stone that emerges from the ground and lasts for 10 minutes. The ridge is 6 inches thick, 10 feet long, and 3 feet high.",
+						"The ridge grants cover to creatures behind it. A Medium creature has half-cover, while a Medium creature that is prone, or a Small or smaller creature, has total cover."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Alter the Board (3 points)",
+					"entries": [
+						"Your control of the earth allows you to alter the positions of other creatures by shifting the very ground they stand on. As a bonus action, you can spend 3 maneuver points to target a number of Large or smaller creatures that are touching the ground equal to your proficiency bonus within 60 feet. Unwilling creatures must succeed on a Dexterity saving throw to avoid being pushed up to 15 feet along the ground in any direction."
+					]
+				}
+			]
+		},
+		{
+			"name": "Heartseed Ring (Blossoming)",
+			"source": "GHSoS",
+			"page": 239,
+			"type": "RG",
+			"rarity": "very rare",
+			"reqAttune": true,
+			"charges": 6,
+			"recharge": "dawn",
+			"rechargeAmount": "{@dice 1d6}",
+			"entries": [
+				"This band of living ash wood contains knowledge of the Circle of Stoneraisers. This ring grants its wearer the ability to use maneuvers described in chapter 3 of {@i Raider’s Guide to Valika}.",
+				"This ring’s magic power is represented as maneuver points, which you can spend to use maneuvers. When a maneuver calls for a saving throw, use the save DC listed below or your maneuver save DC if your subclass grants you one, whichever is higher.",
+				"In this stage, the bud opens into a fluffy white flower. The ring stores {@b 6 points} and recovers {@dice 1d6} points at dawn. You can use the following maneuvers (save {@dc 15}):",
+				{
+					"type": "list",
+					"items": [
+						"Tremorcraft",
+						"Uplift Ridge",
+						"Alter the Board",
+						"Hold Ground",
+						"Stonespur"
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Tremorcraft (1 point)",
+					"entries": [
+						"With a subtle movement, you shift the ground beneath your opponents. As a bonus action, you can spend 1 maneuver point to target one Large or smaller creature or object touching the ground within 30 feet of you, which must succeed on a Dexterity saving throw or be moved 5 feet horizontally in any direction.",
+						"You can move one additional target per extra maneuver point you spend."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Uplift Ridge (2 points)",
+					"entries": [
+						"As an action, when standing on stone or natural earth, you can spend 2 maneuver points to slam your foot against the ground to create a ridge of stone that emerges from the ground and lasts for 10 minutes. The ridge is 6 inches thick, 10 feet long, and 3 feet high.",
+						"The ridge grants cover to creatures behind it. A Medium creature has half-cover, while a Medium creature that is prone, or a Small or smaller creature, has total cover."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Alter the Board (3 points)",
+					"entries": [
+						"Your control of the earth allows you to alter the positions of other creatures by shifting the very ground they stand on. As a bonus action, you can spend 3 maneuver points to target a number of Large or smaller creatures that are touching the ground equal to your proficiency bonus within 60 feet. Unwilling creatures must succeed on a Dexterity saving throw to avoid being pushed up to 15 feet along the ground in any direction."
+					]
+				}
+			]
+		}
+	],
+	"monster": [
+		{
+			"name": "Keppr Monument, Awakened",
+			"source": "GHSoS",
+			"page": 51,
+			"size": [
+				"L"
+			],
+			"type": "construct",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				{
+					"ac": 17
+				}
+			],
+			"hp": {
+				"average": 142,
+				"formula": "15d10 + 60"
+			},
+			"speed": {
+				"walk": 20
+			},
+			"str": 18,
+			"dex": 8,
+			"con": 18,
+			"int": 7,
+			"wis": 10,
+			"cha": 3,
+			"senses": [
+				"blindsight 10 ft.",
+				"darkvision 60 ft."
+			],
+			"passive": 10,
+			"immune": [
+				"poison"
+			],
+			"conditionImmune": [
+				"charmed",
+				"exhaustion",
+				"frightened",
+				"paralyzed",
+				"poisoned"
+			],
+			"languages": [
+				"understands commands given in any language by keppmir"
+			],
+			"cr": "7",
+			"trait": [
+				{
+					"name": "Protector of the Clutch",
+					"entries": [
+						"As long as the monument is within 60 feet of a keppmir or a keppmir egg, half of any damage the keppmir or keppmir egg takes (rounded up) is transferred to the monument."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The guardian makes two fist attacks."
+					]
+				},
+				{
+					"name": "Fist",
+					"entries": [
+						"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. {@h}11 ({@damage 2d6 + 4}) bludgeoning damage."
+					]
+				},
+				{
+					"name": "Suffocate (Recharge 6)",
+					"entries": [
+						"The monument casts the {@spell Suffocate|ghpg} spell."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Shield",
+					"entries": [
+						"When a creature makes an attack against a keppmir or a keppmir egg, the guardian grants a +2 bonus to the target's AC if the guardian is within 5 feet of the target."
+					]
+				}
+			],
+			"environment": [
+				"urban"
+			],
+			"soundClip": {
+				"type": "internal",
+				"path": "bestiary/shield-guardian.opus"
+			},
+			"traitTags": [
+				"Regeneration"
+			],
+			"senseTags": [
+				"B",
+				"D"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"languageTags": [
+				"CS",
+				"X"
+			],
+			"damageTags": [
+				"B"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"name": "Brainwashed Valikan",
+			"source": "GHSoS",
+			"page": 112,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"A"
+			],
+			"ac": [
+				{
+					"ac": 12,
+					"from": [
+						"{@item leather armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 9,
+				"formula": "2d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 12,
+			"con": 10,
+			"int": 10,
+			"wis": 11,
+			"cha": 10,
+			"skill": {
+				"deception": "+2",
+				"religion": "+2"
+			},
+			"passive": 10,
+			"languages": [
+				"Valiki"
+			],
+			"cr": "1/8",
+			"trait": [
+				{
+					"name": "Dark Devotion",
+					"entries": [
+						"The cultist has {@variantrule Advantage|xphb} on saving throws against being {@condition Charmed|XPHB} or {@condition Frightened|XPHB}."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Scimitar",
+					"entries": [
+						"{@atk mw} {@hit 3} to hit, reach 5 ft., one creature. {@h}4 ({@damage 1d6 + 1}) slashing damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"scimitar|phb"
+			],
+			"damageTags": [
+				"S"
+			]
+		},
+		{
+			"name": "Kobold Fanatic",
+			"source": "GHSoS",
+			"page": 112,
+			"size": [
+				"S"
+			],
+			"type": {
+				"type": "dragon",
+				"tags": [
+					"Kobold"
+				]
+			},
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"{@item leather armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 33,
+				"formula": "6d8 + 6"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 14,
+			"con": 12,
+			"int": 10,
+			"wis": 13,
+			"cha": 14,
+			"skill": {
+				"deception": "+4",
+				"persuasion": "+4",
+				"religion": "+2"
+			},
+			"passive": 11,
+			"languages": [
+				"Draconic",
+				"Valiki"
+			],
+			"cr": "3",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"The kobold is a 4th-level spellcaster. Its spellcasting ability is Wisdom (spell save {@dc 11}, {@hit 3} to hit with spell attacks). The kobold has the following cleric spells prepared:"
+					],
+					"spells": {
+						"0": {
+							"spells": [
+								"{@spell light}",
+								"{@spell sacred flame}",
+								"{@spell thaumaturgy}"
+							]
+						},
+						"1": {
+							"slots": 4,
+							"spells": [
+								"{@spell command}",
+								"{@spell inflict wounds}",
+								"{@spell shield of faith}"
+							]
+						},
+						"2": {
+							"slots": 3,
+							"spells": [
+								"{@spell hold person}",
+								"{@spell spiritual weapon}"
+							]
+						}
+					},
+					"ability": "wis"
+				}
+			],
+			"trait": [
+				{
+					"name": "Dark Devotion",
+					"entries": [
+						"The kobold has advantage on saving throws against being {@condition charmed} or {@condition frightened}."
+					]
+				},
+				{
+					"name": "Sunlight Sensitivity",
+					"entries": [
+						"While in sunlight, the kobold has disadvantage on attack rolls, as well as on Wisdom ({@skill Perception}) checks that rely on sight."
+					]
+				},
+				{
+					"name": "Pack Tactics",
+					"entries": [
+						"The kobold has advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 feet of the creature and the ally isn't {@condition incapacitated}."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The kobold makes two melee attacks."
+					]
+				},
+				{
+					"name": "Dagger",
+					"entries": [
+						"{@atk mw,rw} {@hit 4} to hit, reach 5 ft. or range 20/60 ft., one creature. {@h}4 ({@damage 1d4 + 2}) piercing damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"dagger|phb"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"tokenHref": {
+				"type": "internal",
+				"url": "https://5e.tools/img/bestiary/tokens/MM/Kobold.webp"
+			},
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"name": "Ragvall Villager",
+			"source": "GHSoS",
+			"page": 13,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"G"
+			],
+			"alignmentPrefix": "typically ",
+			"ac": [
+				{
+					"ac": 12,
+					"from": [
+						"{@item shield|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 35,
+				"formula": "10d6"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 13,
+			"dex": 11,
+			"con": 12,
+			"int": 10,
+			"wis": 10,
+			"cha": 10,
+			"skill": {
+				"athletics": "+3"
+			},
+			"passive": 10,
+			"languages": [
+				"Valiki"
+			],
+			"cr": "1",
+			"action": [
+				{
+					"name": "Club",
+					"entries": [
+						"{@atk mw} {@hit 3} to hit, reach 5 ft., one target. {@h}3 ({@damage 1d4 + 1}) bludgeoning damage."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Shield Parry",
+					"entries": [
+						"The villager uses its Reaction to add 2 to its AC against one attack that would hit it. If the attacker is within 5 feet, the attacker must succeed on a DC 13 Strength saving throw or be knocked {@condition Prone|phb}."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"club|phb"
+			],
+			"damageTags": [
+				"B"
+			]
+		},
+		{
+			"name": "Alvíss av Dvergholt",
+			"isNamedCreature": true,
+			"source": "GHSoS",
+			"page": 195,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"dwarf"
+				]
+			},
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 11
+				}
+			],
+			"hp": {
+				"average": 97,
+				"formula": "15d8 + 30"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 12,
+			"dex": 12,
+			"con": 15,
+			"int": 12,
+			"wis": 18,
+			"cha": 11,
+			"skill": {
+				"medicine": "+7",
+				"nature": "+4",
+				"perception": "+7"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 17,
+			"resist": [
+				"poison"
+			],
+			"languages": [
+				"Druidic",
+				"Dwarvish",
+				"Valiki"
+			],
+			"cr": "6",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Alvíss casts one of the following spells; Wisdom is his spellcasting ability (spell save {@dc 15}, {@hit 7} to hit with spell attacks):"
+					],
+					"will": [
+						"{@spell druidcraft}",
+						"{@spell produce flame}"
+					],
+					"daily": {
+						"1": [
+							"{@spell barkskin}",
+							"{@spell heat metal} (at 4th level)"
+						],
+						"2e": [
+							"{@spell cure wounds} (at 3rd level)",
+							"{@spell stone shape}",
+							"{@spell thunderwave} (at 3rd level)"
+						]
+					},
+					"ability": "wis"
+				}
+			],
+			"trait": [
+				{
+					"name": "Dwarven Resilience",
+					"entries": [
+						"Alvíss has advantage on saving throws against being poisoned."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Shillelagh Quarterstaff",
+					"entries": [
+						"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. {@h}11 ({@damage 1d8 + 4}) bludgeoning damage. This damage is magical."
+					]
+				},
+				{
+					"name": "Stonespur (3/Day)",
+					"entries": [
+						"Alvíss causes a blunt spike of stone, roughly 1 foot wide and 15 feet long, to erupt from the ground at a point he chooses within 60 feet. Each creature hit by the spur must make a DC 15 Strength saving throw. On a failed save, a creature takes 21 (6d6) bludgeoning damage and is pushed 20 feet away from the spur in a direction of Alvíss’s choice. On a successful save, a creature takes half as much damage and isn’t pushed. The spur then cracks and falls apart."
+					]
+				}
+			]
+		},
+		{
+			"name": "Ása Lögmaður",
+			"source": "GHSoS",
+			"page": 30,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"Laneshi"
+				]
+			},
+			"alignment": [
+				"LN"
+			],
+			"ac": [
+				{
+					"ac": 14,
+					"from": [
+						"{@item chain shirt|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 38,
+				"formula": "5d8 + 16"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"trait": [
+				{
+					"name": "Amphibious",
+					"entries": [
+						"Ása can breathe air and water."
+					]
+				}
+			],
+			"str": 15,
+			"dex": 11,
+			"con": 13,
+			"int": 13,
+			"wis": 17,
+			"cha": 14,
+			"skill": {
+				"medicine": "+7",
+				"persuasion": "+4",
+				"religion": "+5",
+				"survival": "+5"
+			},
+			"passive": 13,
+			"languages": [
+				"Laneshi",
+				"Valiki"
+			],
+			"cr": "4",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Ása is an 8th-level spellcaster. Her spellcasting ability is Wisdom (spell save {@dc 13}, {@hit 6} to hit with spell attacks). She has the following cleric spells prepared:"
+					],
+					"spells": {
+						"0": {
+							"spells": [
+								"{@spell light}",
+								"{@spell sacred flame}",
+								"{@spell thaumaturgy}"
+							]
+						},
+						"1": {
+							"slots": 4,
+							"spells": [
+								"{@spell cure wounds}",
+								"{@spell grease} (manifests as a slippery sheet of ice)",
+								"{@spell inflict wounds}"
+							]
+						},
+						"2": {
+							"slots": 3,
+							"spells": [
+								"{@spell gust of wind}",
+								"{@spell hold person}",
+								"{@spell lesser restoration}"
+							]
+						},
+						"3": {
+							"slots": 3,
+							"spells": [
+								"{@spell dispel magic}",
+								"{@spell sleet storm}",
+								"{@spell spirit guardians}"
+							]
+						},
+						"4": {
+							"slots": 2,
+							"spells": [
+								"{@spell control water}",
+								"{@spell death ward}"
+							]
+						}
+					},
+					"ability": "wis"
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Ása makes two attacks, using her Mace or Radiant Flame in any combination."
+					]
+				},
+				{
+					"name": "Mace",
+					"entries": [
+						"{@atkr m} {@hit 8}, reach 5 ft. {@h}12 ({@damage 2d6 + 5}) Bludgeoning damage plus 10 ({@damage 4d4}) Radiant damage."
+					]
+				},
+				{
+					"name": "Radiant Flame",
+					"entries": [
+						"{@atkr r} {@hit 6}, range 60 ft. {@h}27 ({@damage 5d10}) Radiant damage."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Divine Aid (3/Day)",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Ása casts {@spell Bless|PHB}, {@spell Dispel Magic|PHB}, {@spell Healing Word|PHB}, or {@spell Lesser Restoration|PHB}, using the same spellcasting ability as Spellcasting."
+					],
+					"daily": {
+						"3": [
+							"{@spell Bless|PHB}",
+							"{@spell Dispel Magic|PHB}",
+							"{@spell Healing Word|PHB}",
+							"{@spell Lesser Restoration|PHB}"
+						]
+					},
+					"ability": "wis",
+					"displayAs": "bonus",
+					"hidden": [
+						"daily"
+					]
+				},
+				{
+					"name": "Divine Eminence",
+					"entries": [
+						"As a bonus action, Ása can expend a spell slot to cause her melee weapon attacks to magically deal an extra 17 ({@damage 5d6}) Radiant damage to a target on a hit. This benefit lasts until the end of her turn. If Ása expends a spell slot of 2nd level or higher, the extra damage increases by {@damage 1d6} for each level above 1st."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"mace|phb"
+			],
+			"damageTags": [
+				"B",
+				"R"
+			]
+		},
+		{
+			"name": "Sýrfari the Sailor",
+			"source": "GHSoS",
+			"page": 31,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				10
+			],
+			"hp": {
+				"average": 4,
+				"formula": "1d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 10,
+			"con": 10,
+			"int": 10,
+			"wis": 10,
+			"cha": 10,
+			"passive": 10,
+			"languages": [
+				"Valiki"
+			],
+			"cr": "0",
+			"action": [
+				{
+					"name": "Club",
+					"entries": [
+						"{@atk mw} {@hit 2} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d4}) bludgeoning damage."
+					]
+				}
+			],
+			"environment": [
+				"Valiki"
+			],
+			"attachedItems": [
+				"club|phb"
+			],
+			"damageTags": [
+				"B"
+			]
+		},
+		{
+			"name": "Ubbi Songweaver",
+			"source": "GHSoS",
+			"page": 31,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-elf"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				10
+			],
+			"hp": {
+				"average": 4,
+				"formula": "1d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 10,
+			"con": 10,
+			"int": 10,
+			"wis": 10,
+			"cha": 10,
+			"passive": 10,
+			"languages": [
+				"Elvish",
+				"Valiki"
+			],
+			"cr": "0",
+			"trait": [
+				{
+					"name": "Fey Ancestry",
+					"entries": [
+						"Ubbi has advantage on saving throws against being {@condition charmed}, and magic can't put him to sleep."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Club",
+					"entries": [
+						"{@atk mw} {@hit 2} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d4}) bludgeoning damage."
+					]
+				}
+			],
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"environment": [
+				"Valiki"
+			],
+			"attachedItems": [
+				"club|phb"
+			],
+			"damageTags": [
+				"B"
+			]
+		},
+		{
+			"name": "Ywain Oriksson",
+			"source": "GHSoS",
+			"page": 31,
+			"size": [
+				"S"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"halfling"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				10
+			],
+			"hp": {
+				"average": 4,
+				"formula": "1d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 10,
+			"con": 10,
+			"int": 10,
+			"wis": 10,
+			"cha": 10,
+			"passive": 10,
+			"languages": [
+				"Halfling",
+				"Valiki"
+			],
+			"trait": [
+				{
+					"name": "Halfling Nimbleness",
+					"entries": [
+						"Ywain can move through a space of a Medium or larger creature."
+					]
+				}
+			],
+			"cr": "0",
+			"action": [
+				{
+					"name": "Club",
+					"entries": [
+						"{@atk mw} {@hit 2} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d4}) bludgeoning damage."
+					]
+				}
+			],
+			"environment": [
+				"Valiki"
+			],
+			"attachedItems": [
+				"club|phb"
+			],
+			"damageTags": [
+				"B"
+			]
+		},
+		{
+			"name": "Bráma av Solheim",
+			"source": "GHSoS",
+			"page": 31,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				10
+			],
+			"hp": {
+				"average": 4,
+				"formula": "1d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 10,
+			"con": 10,
+			"int": 10,
+			"wis": 10,
+			"cha": 10,
+			"passive": 10,
+			"languages": [
+				"Valiki"
+			],
+			"cr": "0",
+			"action": [
+				{
+					"name": "Club",
+					"entries": [
+						"{@atk mw} {@hit 2} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d4}) bludgeoning damage."
+					]
+				}
+			],
+			"environment": [
+				"Valiki"
+			],
+			"attachedItems": [
+				"club|phb"
+			],
+			"damageTags": [
+				"B"
+			]
+		},
+		{
+			"name": "Andsvarr Bennuson",
+			"source": "GHSoS",
+			"page": 31,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-orc"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				10
+			],
+			"hp": {
+				"average": 5,
+				"formula": "1d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 12,
+			"dex": 10,
+			"con": 10,
+			"int": 10,
+			"wis": 10,
+			"cha": 10,
+			"passive": 10,
+			"languages": [
+				"Valiki"
+			],
+			"trait": [
+				{
+					"name": "Relentless Endurance",
+					"entries": [
+						"When reduced to 0 hit points, Andsvarr drops to 1 hit point instead (but can't do this again until he finishes a long rest). When he uses this ability, Andsvarr ignores Instant Death."
+					]
+				}
+			],
+			"cr": "1/8",
+			"action": [
+				{
+					"name": "Club",
+					"entries": [
+						"{@atk mw} {@hit 3} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d4 + 1}) bludgeoning damage."
+					]
+				}
+			],
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"environment": [
+				"Valiki"
+			],
+			"attachedItems": [
+				"club|phb"
+			],
+			"damageTags": [
+				"B"
+			]
+		},
+		{
+			"name": "Skaga Bennasdóttir",
+			"source": "GHSoS",
+			"page": 31,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-elf"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				10
+			],
+			"hp": {
+				"average": 4,
+				"formula": "1d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 10,
+			"con": 10,
+			"int": 10,
+			"wis": 10,
+			"cha": 10,
+			"passive": 10,
+			"languages": [
+				"Elvish",
+				"Valiki"
+			],
+			"trait": [
+				{
+					"name": "Fey Ancestry",
+					"entries": [
+						"Skaga has advantage on saving throws against being {@condition charmed}, and magic can't put her to sleep."
+					]
+				}
+			],
+			"cr": "0",
+			"action": [
+				{
+					"name": "Club",
+					"entries": [
+						"{@atk mw} {@hit 2} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d4}) bludgeoning damage."
+					]
+				}
+			],
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"environment": [
+				"Valiki"
+			],
+			"attachedItems": [
+				"club|phb"
+			],
+			"damageTags": [
+				"B"
+			]
+		},
+		{
+			"name": "Benna Stonebreaker",
+			"source": "GHSoS",
+			"page": 31,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-orc"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"{@item hide armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 67,
+				"formula": "10d8 + 22"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 12,
+			"con": 17,
+			"int": 11,
+			"wis": 11,
+			"cha": 11,
+			"passive": 10,
+			"languages": [
+				"Orc",
+				"Valiki"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"name": "Bloodied Frenzy",
+					"entries": [
+						"While {@status Bloodied|XPHB}, Benna has {@variantrule Advantage|XPHB} on attack rolls and saving throws."
+					]
+				},
+				{
+					"name": "Relentless Endurance",
+					"entries": [
+						"When reduced to 0 hit points, Benna drops to 1 hit point instead (but can't do this again until she finishes a long rest). When she uses this ability, Benna ignores Instant Death."
+					]
+				},
+				{
+					"name": "Pack Tactics",
+					"entries": [
+						"Benna has advantage on an attack roll against a creature if at least one of her family members is within 5 feet of the creature and the family member isn't {@condition incapacitated}."
+					]
+				},
+				{
+					"name": "Reckless",
+					"entries": [
+						"At the start of her turn, Benna can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against her have advantage until the start of her next turn."
+					]
+				},
+				{
+					"name": "Savage Attacks",
+					"entries": [
+						"When she scores a critical hit Benna can roll one of the weapon's damage dice and add it to the extra damage of the critical hit."
+					]
+				}
+			],
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Benna makes two melee attacks."
+					]
+				},
+				{
+					"name": "Greataxe",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}9 ({@damage 1d12 + 3}) slashing damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"greataxe|phb"
+			],
+			"traitTags": [
+				"Reckless"
+			],
+			"damageTags": [
+				"S"
+			]
+		},
+		{
+			"name": "Bragi Bennuson",
+			"isNpc": true,
+			"isNamedCreature": true,
+			"source": "GHSoS",
+			"page": 32,
+			"hasToken": true,
+			"hasFluffImages": true,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-orc"
+				]
+			},
+			"alignment": [
+				"C",
+				"G"
+			],
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 32,
+				"formula": "6d8+6"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 14,
+			"con": 12,
+			"int": 11,
+			"wis": 13,
+			"cha": 13,
+			"skill": {
+				"nature": "+2",
+				"perception": "+3",
+				"performance": "+5",
+				"stealth": "+4",
+				"survival": "+3"
+			},
+			"passive": 13,
+			"languages": [
+				"Orc",
+				"Valiki"
+			],
+			"cr": "2",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Bragi casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 11):"
+					],
+					"will": [
+						"{@spell friends}",
+						"{@spell mage hand}",
+						"{@spell thaumaturgy}",
+						"{@spell vicious mockery}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell charm person}",
+							"{@spell heroism}",
+							"{@spell invisibility}",
+							"{@spell sleep}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Bragi makes two melee attacks or two ranged attacks. He can replace one attack with a use of Spellcasting."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) slashing damage."
+					]
+				},
+				{
+					"name": "Longbow",
+					"entries": [
+						"{@atk rw} {@hit 4} to hit, ranged 150/600 ft., one target. {@h}6 ({@damage 1d8 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Cacophony {@recharge 4}",
+					"entries": [
+						"Each creature in a 15-foot cube originating from Bragi must make a {@dc 11} Constitution saving throw. On a failed save, a creature takes 9 ({@damage 2d8}) thunder damage and is pushed up to 10 feet away from the bard. On a successful save, a creature takes half as much damage and isn't pushed."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Taunt (2/Day)",
+					"entries": [
+						"Bragi targets one creature within 30 feet. If the target can hear Bragi, the target must succeed on a {@dc 11} Charisma saving throw or have disadvantage on ability checks, attack rolls, and saving throws until the start of Bragi's next turn."
+					]
+				}
+			],
+			"attachedItems": [
+				"club|phb"
+			],
+			"trait": [
+				{
+					"name": "Song of Rest",
+					"entries": [
+						"Bragi can perform a song while taking a short rest. Any ally who hears the song regains an extra {@dice 1d6} hit points if it spends any Hit Dice to regain hit points at the end of that rest. Bragi can confer this benefit on himself as well."
+					]
+				},
+				{
+					"name": "Relentless Endurance",
+					"entries": [
+						"When reduced to 0 hit points, Bragi drops to 1 hit point instead (but can't do this again until he finishes a long rest)."
+					]
+				},
+				{
+					"name": "Keen Hearing and Sight",
+					"entries": [
+						"Bragi has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or sight."
+					]
+				}
+			],
+			"senses": [
+				"darkvision 60 ft."
+			]
+		},
+		{
+			"name": "Grindal av Halsfjord",
+			"source": "GHSoS",
+			"page": 33,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"bronze dragonborn"
+				]
+			},
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item breastplate|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 13,
+				"formula": "2d12"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 12,
+			"con": 11,
+			"int": 14,
+			"wis": 14,
+			"cha": 16,
+			"skill": {
+				"deception": "+5",
+				"insight": "+4",
+				"persuasion": "+5"
+			},
+			"passive": 12,
+			"languages": [
+				"Draconic",
+				"Valiki"
+			],
+			"cr": "1/8",
+			"action": [
+				{
+					"name": "Rapier",
+					"entries": [
+						"{@atk mw} {@hit 3} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d8 + 1}) piercing damage."
+					]
+				},
+				{
+					"name": "Breath Weapon",
+					"entries": [
+						"Grindal can use his action to exhale a 5-foot-wide, 30-foot line of lightning (but can't do this again until he finishes a short or long rest); each creature in the line must make a {@dc 11} Dexterity saving throw, taking {@damage 2d6} lightning damage on a failed save, or half as much damage on a successful one."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Parry",
+					"entries": [
+						"Grindal adds 2 to his AC against one melee attack that would hit him. To do so, Grindal must see the attacker and be wielding a melee weapon."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"rapier|phb"
+			],
+			"actionTags": [
+				"Parry"
+			],
+			"damageTags": [
+				"P"
+			]
+		},
+		{
+			"name": "Gunnvarr Grindalsson",
+			"source": "GHSoS",
+			"page": 34,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"bronze dragonborn"
+				]
+			},
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item breastplate|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 13,
+				"formula": "2d12"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 13,
+			"dex": 12,
+			"con": 17,
+			"int": 11,
+			"wis": 13,
+			"cha": 11,
+			"skill": {
+				"intimidation": "+4"
+			},
+			"passive": 12,
+			"languages": [
+				"Draconic",
+				"Valiki"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"name": "Bloodied Frenzy",
+					"entries": [
+						"While {@status Bloodied|XPHB}, Gunnvarr has {@variantrule Advantage|XPHB} on attack rolls and saving throws."
+					]
+				},
+				{
+					"name": "Reckless",
+					"entries": [
+						"At the start of his turn, Gunnvarr can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against him have advantage until the start of his next turn."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Greataxe",
+					"entries": [
+						"{@atk mw} {@hit 3} to hit, reach 5 ft., one target. {@h}8 ({@damage 1d12 + 1}) slashing damage."
+					]
+				},
+				{
+					"name": "Breath Weapon",
+					"entries": [
+						"Gunnvarr can use his action to exhale a 5-foot-wide, 30-foot line of lightning (but can't do this again until he finishes a short or long rest); each creature in the line must make a {@dc 11} Dexterity saving throw, taking {@damage 2d6} lightning damage on a failed save, or half as much damage on a successful one."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"greataxe|phb"
+			]
+		},
+		{
+			"name": "Hlökk Warcrier",
+			"source": "GHSoS",
+			"page": 35,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"high elf"
+				]
+			},
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"{@item splint armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 61,
+				"formula": "10d10 + 6"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 16,
+			"con": 11,
+			"int": 10,
+			"wis": 11,
+			"cha": 10,
+			"skill": {
+				"athletics": "+5",
+				"perception": "+4"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 14,
+			"languages": [
+				"Elvish",
+				"Valiki"
+			],
+			"trait": [
+				{
+					"name": "Fey Ancestry",
+					"entries": [
+						"Hlökk has advantage on saving throws against being {@condition charmed}, and magic can't put her to sleep."
+					]
+				}
+			],
+			"cr": "3",
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Hlökk makes two longsword attacks. If she has a shortsword drawn, she can also make a shortsword attack."
+					]
+				},
+				{
+					"name": "Longsword",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3}) slashing damage, or 8 ({@damage 1d10 + 3}) slashing damage if used with two hands."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atk rw} {@hit 3} to hit, range 100/400 ft., one target. {@h}6 ({@damage 1d10 + 1}) piercing damage."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Parry",
+					"entries": [
+						"Hlökk adds 2 to her AC against one melee attack that would hit her. To do so, Hlökk must see the attacker and be wielding a melee weapon."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"heavy crossbow|phb",
+				"longsword|phb",
+				"shortsword|phb"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			]
+		},
+		{
+			"name": "Mardoll Brightsea",
+			"source": "GHSoS",
+			"page": 35,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-elf"
+				]
+			},
+			"alignment": [
+				"C",
+				"G"
+			],
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 10,
+				"formula": "2d8 + 1"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 12,
+			"dex": 10,
+			"con": 11,
+			"int": 10,
+			"wis": 14,
+			"cha": 11,
+			"skill": {
+				"medicine": "+4",
+				"perception": "+4",
+				"religion": "+2"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 14,
+			"languages": [
+				"Elvish",
+				"Common"
+			],
+			"cr": "1/4",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Mardoll is a 1st-level spellcaster. Her spellcasting ability is Wisdom (spell save {@dc 12}, {@hit 4} to hit with spell attacks). Mardoll has the following cleric spells prepared:"
+					],
+					"spells": {
+						"0": {
+							"spells": [
+								"{@spell light}",
+								"{@spell sacred flame}",
+								"{@spell thaumaturgy}"
+							]
+						},
+						"1": {
+							"slots": 3,
+							"spells": [
+								"{@spell bless}",
+								"{@spell cure wounds}",
+								"{@spell sanctuary}"
+							]
+						}
+					},
+					"ability": "wis"
+				}
+			],
+			"trait": [
+				{
+					"name": "Fey Ancestry",
+					"entries": [
+						"Mardoll has advantage on saving throws against being {@condition charmed}, and magic can't put her to sleep."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Club",
+					"entries": [
+						"{@atk mw} {@hit 2} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d4}) bludgeoning damage."
+					]
+				},
+				{
+					"name": "Radiant Flame",
+					"entries": [
+						"{@atkr r} {@hit 4}, range 60 ft. {@h}7 ({@damage 2d6}) Radiant damage."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Divine Aid (1/Day)",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Mardoll casts {@spell Bless|PHB}, {@spell Dispel Magic|PHB}, {@spell Healing Word|PHB}, or {@spell Lesser Restoration|PHB}, using the same spellcasting ability as Spellcasting."
+					],
+					"daily": {
+						"1": [
+							"{@spell Bless|PHB}",
+							"{@spell Dispel Magic|PHB}",
+							"{@spell Healing Word|PHB}",
+							"{@spell Lesser Restoration|PHB}"
+						]
+					},
+					"ability": "wis",
+					"displayAs": "bonus",
+					"hidden": [
+						"daily"
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"club|phb"
+			]
+		},
+		{
+			"name": "Ófeigur Lightraiser",
+			"source": "GHSoS",
+			"page": 36,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"L",
+				"G"
+			],
+			"ac": [
+				10
+			],
+			"hp": {
+				"average": 4,
+				"formula": "1d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 10,
+			"con": 10,
+			"int": 10,
+			"wis": 10,
+			"cha": 10,
+			"passive": 10,
+			"languages": [
+				"Valiki"
+			],
+			"cr": "0",
+			"action": [
+				{
+					"name": "Club",
+					"entries": [
+						"{@atk mw} {@hit 2} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d4}) bludgeoning damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"club|phb"
+			],
+			"damageTags": [
+				"B"
+			],
+			"hasToken": true,
+			"hasFluff": true
+		},
+		{
+			"name": "Ófeigur Lightraiser, Changing",
+			"source": "GHSoS",
+			"page": 36,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"L",
+				"G"
+			],
+			"ac": [
+				10
+			],
+			"hp": {
+				"average": 11,
+				"formula": "2d10"
+			},
+			"speed": {
+				"walk": 30,
+				"swim": 20
+			},
+			"str": 11,
+			"dex": 11,
+			"con": 11,
+			"int": 10,
+			"wis": 8,
+			"cha": 9,
+			"skill": {
+				"perception": "+1",
+				"stealth": "+2"
+			},
+			"senses": [
+				"darkvision 30 ft."
+			],
+			"passive": 11,
+			"resist": [
+				"cold"
+			],
+			"languages": [
+				"Valiki"
+			],
+			"cr": "1/4",
+			"trait": [
+				{
+					"name": "Do You See?",
+					"entries": [
+						"Ófeigur can hold his breath underwater for 10 minutes."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Club",
+					"entries": [
+						"{@atk mw} {@hit 2} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d4}) bludgeoning damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"club|phb"
+			],
+			"damageTags": [
+				"B"
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://i.imgur.com/olu5ADk.png"
+			},
+			"hasToken": true,
+			"hasFluff": true
+		},
+		{
+			"name": "Ófeigur Lightraiser, Transformed",
+			"source": "GHSoS",
+			"page": 36,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"keppmir hybrid"
+				]
+			},
+			"alignment": [
+				"L",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 11,
+					"from": [
+						"{@item leather armor|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 27,
+				"formula": "5d8 + 5"
+			},
+			"speed": {
+				"walk": 30,
+				"swim": 40
+			},
+			"str": 13,
+			"dex": 11,
+			"con": 12,
+			"int": 10,
+			"wis": 11,
+			"cha": 10,
+			"skill": {
+				"athletics": "+3",
+				"perception": "+2",
+				"stealth": "+2"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 12,
+			"resist": [
+				"cold"
+			],
+			"languages": [
+				"Valiki"
+			],
+			"cr": "1/4",
+			"trait": [
+				{
+					"name": "Amphibious",
+					"entries": [
+						"Ófeigur can breathe air and water."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Gore",
+					"entries": [
+						"{@atk mw} {@hit 3} to hit, reach 5 ft., one target. {@h}3 ({@damage 1d4 + 1}) piercing damage."
+					]
+				},
+				{
+					"name": "Club",
+					"entries": [
+						"{@atk mw} {@hit 3} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d4 + 1}) bludgeoning damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"club|phb"
+			],
+			"damageTags": [
+				"B"
+			]
+		},
+		{
+			"name": "Ófeigur Lightraiser, Reborn",
+			"source": "GHSoS",
+			"page": 36,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"amphibious keppmir"
+				]
+			},
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 11,
+					"from": [
+						"{@item leather armor|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 27,
+				"formula": "5d8 + 5"
+			},
+			"speed": {
+				"walk": 30,
+				"swim": 40
+			},
+			"str": 13,
+			"dex": 11,
+			"con": 12,
+			"int": 10,
+			"wis": 11,
+			"cha": 10,
+			"skill": {
+				"athletics": "+3",
+				"perception": "+2",
+				"stealth": "+2"
+			},
+			"senses": [
+				"darkvision 120 ft."
+			],
+			"passive": 12,
+			"resist": [
+				"cold"
+			],
+			"languages": [
+				"Valiki"
+			],
+			"trait": [
+				{
+					"name": "Heated Body",
+					"entries": [
+						"A creature other than a keppmir that ends its turn {@action grapple|PHB|grappling} or {@condition grappled} by Ófeigur takes 1 fire damage."
+					]
+				},
+				{
+					"name": "Amphibious",
+					"entries": [
+						"Ófeigur can breathe air and water."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Gore",
+					"entries": [
+						"{@atk mw} {@hit 3} to hit, reach 5 ft., one target. {@h}3 ({@damage 1d4 + 1}) piercing damage."
+					]
+				},
+				{
+					"name": "Spear",
+					"entries": [
+						"{@atk mw,rw} {@hit 3} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}4 ({@damage 1d6 + 1}) piercing damage, or 5 ({@damage 1d8 + 1}) piercing damage if used with two hands to make a melee attack."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			]
+		},
+		{
+			"name": "Mildrith Quickshot",
+			"source": "GHSoS",
+			"page": 36,
+			"size": [
+				"S"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"Forest Gnome"
+				]
+			},
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"{@item leather armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 18,
+				"formula": "4d8"
+			},
+			"speed": {
+				"walk": 25
+			},
+			"str": 11,
+			"dex": 14,
+			"con": 12,
+			"int": 11,
+			"wis": 13,
+			"cha": 11,
+			"skill": {
+				"nature": "+4",
+				"perception": "+5",
+				"stealth": "+6",
+				"survival": "+5"
+			},
+			"passive": 15,
+			"languages": [
+				"Gnomish",
+				"Valiki"
+			],
+			"cr": "1/2",
+			"trait": [
+				{
+					"name": "Keen Hearing and Sight",
+					"entries": [
+						"Mildrith has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or sight."
+					]
+				},
+				{
+					"name": "Gnome Cunning",
+					"entries": [
+						"Mildrith has advantage on all Intelligence, Wisdom, and Charisma saving throws against magic."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Mildrith makes two melee attacks or two ranged attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Shortbow",
+					"entries": [
+						"{@atk rw} {@hit 4} to hit, ranged 80/320 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"traitTags": [
+				"Keen Senses"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"P"
+			]
+		},
+		{
+			"name": "Ranulf Skullcrusher",
+			"source": "GHSoS",
+			"page": 37,
+			"size": [
+				"S"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"rock gnome"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 12,
+					"from": [
+						"{@item hide armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 11,
+				"formula": "2d8 + 2"
+			},
+			"speed": {
+				"walk": 25
+			},
+			"str": 12,
+			"dex": 11,
+			"con": 12,
+			"int": 8,
+			"wis": 11,
+			"cha": 8,
+			"passive": 10,
+			"languages": [
+				"Gnomish",
+				"Valiki"
+			],
+			"cr": "1/8",
+			"trait": [
+				{
+					"name": "Pack Tactics",
+					"entries": [
+						"Ranulf has advantage on an attack roll against a creature if at least one of his allies is within 5 feet of the creature and the ally isn't {@condition incapacitated}."
+					]
+				},
+				{
+					"name": "Gnome Cunning",
+					"entries": [
+						"Ranulf has advantage on all Intelligence, Wisdom, and Charisma saving throws against magic."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Spear",
+					"entries": [
+						"{@atk mw,rw} {@hit 3} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}4 ({@damage 1d6 + 1}) piercing damage, or 5 ({@damage 1d8 + 1}) piercing damage if used with two hands to make a melee attack."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"spear|phb"
+			],
+			"traitTags": [
+				"Pack Tactics"
+			],
+			"damageTags": [
+				"P"
+			]
+		},
+		{
+			"name": "Rikarð Jarnskegg",
+			"source": "GHSoS",
+			"page": 38,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"L",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"{@item splint armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 61,
+				"formula": "10d10 + 6"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 16,
+			"con": 11,
+			"int": 10,
+			"wis": 11,
+			"cha": 10,
+			"skill": {
+				"athletics": "+5",
+				"perception": "+2"
+			},
+			"passive": 12,
+			"languages": [
+				"Valiki"
+			],
+			"cr": "3",
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Rikarð makes two longsword attacks. If he has a shortsword drawn, he can also make a shortsword attack."
+					]
+				},
+				{
+					"name": "Longsword",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3}) slashing damage, or 8 ({@damage 1d10 + 3}) slashing damage if used with two hands."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) slashing damage."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atk rw} {@hit 3} to hit, range 100/400 ft., one target. {@h}6 ({@damage 1d10 + 1}) piercing damage."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Parry",
+					"entries": [
+						"Rikarð adds 2 to his AC against one melee attack that would hit him. To do so, Rikarð must see the attacker and be wielding a melee weapon."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"heavy crossbow|phb",
+				"longsword|phb",
+				"shortsword|phb"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"P",
+				"S"
+			]
+		},
+		{
+			"name": "Thegn Arduinna Shinoff",
+			"source": "GHSoS",
+			"page": 39,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"Wood Elf"
+				]
+			},
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item studded leather armor|phb|studded leather}"
+					]
+				}
+			],
+			"hp": {
+				"average": 88,
+				"formula": "12d12 + 10"
+			},
+			"speed": {
+				"walk": 35
+			},
+			"str": 11,
+			"dex": 17,
+			"con": 14,
+			"int": 15,
+			"wis": 11,
+			"cha": 10,
+			"save": {
+				"dex": "+6",
+				"int": "+5"
+			},
+			"skill": {
+				"acrobatics": "+6",
+				"deception": "+3",
+				"perception": "+3",
+				"stealth": "+9"
+			},
+			"passive": 13,
+			"resist": [
+				"poison"
+			],
+			"languages": [
+				"Elvish",
+				"Thieves' Cant",
+				"Valiki"
+			],
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"cr": "8",
+			"trait": [
+				{
+					"name": "Assassinate",
+					"entries": [
+						"During her first turn, Arduinna has advantage on attack rolls against any creature that hasn't taken a turn. Any hit Arduinna scores against a {@status surprised} creature is a critical hit."
+					]
+				},
+				{
+					"name": "Evasion",
+					"entries": [
+						"If Arduinna is subjected to an effect that allows her to make a Dexterity saving throw to take only half damage, she instead takes no damage if she succeeds on the saving throw, and only half damage if she fails."
+					]
+				},
+				{
+					"name": "Sneak Attack (1/Turn)",
+					"entries": [
+						"Arduinna deals an extra 14 ({@damage 4d6}) damage when she hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of Arduinna's that isn't {@condition incapacitated} and Arduinna doesn't have disadvantage on the attack roll."
+					]
+				},
+				{
+					"name": "Keen Hearing and Sight",
+					"entries": [
+						"Arduinna has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or sight."
+					]
+				},
+				{
+					"name": "Fey Ancestry",
+					"entries": [
+						"Arduinna has advantage on saving throws against being {@condition charmed}, and magic can't put her to sleep."
+					]
+				},
+				{
+					"name": "Mask of the Wild",
+					"entries": [
+						"Arduinna can attempt to {@action hide} even when she is only lightly obscured by foliage, heavy rain, falling snow, mist, or other natural phenomena."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Arduinna makes two shortsword attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage, and the target must make a {@dc 15} Constitution saving throw, taking 24 ({@damage 7d6}) poison damage on a failed save, or half as much damage on a successful one."
+					]
+				},
+				{
+					"name": "Longbow",
+					"entries": [
+						"{@atk rw} {@hit 6} to hit, ranged 150/600 ft., one target. {@h}7 ({@damage 1d8 + 3}) piercing damage, and the target must make a {@dc 15} Constitution saving throw, taking 24 ({@damage 7d6}) poison damage on a failed save, or half as much damage on a successful one."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"hasToken": true,
+			"tokenHref": {
+				"type": "external",
+				"url": "https://i.imgur.com/0cx0vPM.png"
+			}
+		},
+		{
+			"name": "Elven Spy",
+			"source": "GHSoS",
+			"page": 42,
+			"alignment": [
+				"N"
+			],
+			"traitTags": [
+				"Fey Ancestry",
+				"Sneak Attack"
+			],
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"Wood Elf"
+				]
+			},
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 27,
+				"formula": "6d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 15,
+			"con": 12,
+			"int": 12,
+			"wis": 14,
+			"cha": 16,
+			"skill": {
+				"deception": "+5",
+				"insight": "+4",
+				"investigation": "+5",
+				"perception": "+6",
+				"persuasion": "+5",
+				"sleight of hand": "+4",
+				"stealth": "+4"
+			},
+			"passive": 16,
+			"languages": [
+				"Elvish",
+				"Valiki"
+			],
+			"cr": "1",
+			"trait": [
+				{
+					"name": "Cunning Action",
+					"entries": [
+						"On each of its turns, the spy can use a bonus action to take the {@action Dash}, {@action Disengage}, or {@action Hide} action."
+					]
+				},
+				{
+					"name": "Sneak Attack (1/Turn)",
+					"entries": [
+						"The spy deals an extra 7 ({@damage 2d6}) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of the spy that isn't {@condition incapacitated} and the spy doesn't have disadvantage on the attack roll."
+					]
+				},
+				{
+					"name": "Fey Ancestry",
+					"entries": [
+						"The drow spy has advantage on saving throws against being {@condition charmed}, and magic can't put the drow spy to sleep."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The spy makes two attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Hand Crossbow",
+					"entries": [
+						"{@atk rw} {@hit 4} to hit, range 30/120 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				}
+			],
+			"attachedItems": [
+				"hand crossbow|phb",
+				"shortsword|phb"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"senses": [
+				"darkvision 60 ft."
+			]
+		},
+		{
+			"name": "Tafi",
+			"source": "GHSoS",
+			"page": 43,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"{@item leather armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 16,
+				"formula": "3d8 + 3"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 14,
+			"con": 12,
+			"int": 11,
+			"wis": 13,
+			"cha": 11,
+			"skill": {
+				"nature": "+4",
+				"perception": "+5",
+				"stealth": "+6",
+				"survival": "+5"
+			},
+			"passive": 15,
+			"languages": [
+				"Valiki"
+			],
+			"cr": "1/2",
+			"trait": [
+				{
+					"name": "Keen Hearing and Sight",
+					"entries": [
+						"Tafi has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or sight."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Tafi makes two melee attacks or two ranged attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Longbow",
+					"entries": [
+						"{@atk rw} {@hit 4} to hit, ranged 150/600 ft., one target. {@h}6 ({@damage 1d8 + 2}) piercing damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"longbow|phb",
+				"shortsword|phb"
+			],
+			"traitTags": [
+				"Keen Senses"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"P"
+			]
+		},
+		{
+			"name": "Amphibious Keppmir Stalker",
+			"source": "GHSoS",
+			"page": 214,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"keppmir"
+				]
+			},
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item breastplate|PHB|bone breastplate}"
+					]
+				}
+			],
+			"hp": {
+				"average": 58,
+				"formula": "9d8 + 18"
+			},
+			"speed": {
+				"walk": 20,
+				"swim": 40
+			},
+			"str": 15,
+			"dex": 13,
+			"con": 14,
+			"int": 10,
+			"wis": 13,
+			"cha": 10,
+			"skill": {
+				"athletics": "+4",
+				"perception": "+3",
+				"stealth": "+3"
+			},
+			"senses": [
+				"darkvision 120 ft."
+			],
+			"passive": 13,
+			"resist": [
+				"cold"
+			],
+			"languages": [
+				"Valiki"
+			],
+			"cr": "1",
+			"trait": [
+				{
+					"name": "Ambusher",
+					"entries": [
+						"The keppmir stalker has advantage on attack rolls against any creature it has {@quickref Surprise|PHB|3|0|surprised}."
+					]
+				},
+				{
+					"name": "Battle Rush",
+					"entries": [
+						"If the keppmir stalker takes the {@action Dash} or {@action Disengage} action, it can use a bonus action to make a gore attack."
+					]
+				},
+				{
+					"name": "Heated Body",
+					"entries": [
+						"A creature other than a keppmir that ends its turn {@action grapple|PHB|grappling} or {@condition grappled} by the keppmir stalker takes 1 fire damage."
+					]
+				},
+				{
+					"name": "Amphibious",
+					"entries": [
+						"The keppmir stalker can breathe air and water."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The keppmir stalker makes two attacks."
+					]
+				},
+				{
+					"name": "Gore",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Spear",
+					"entries": [
+						"{@atk mw,rw} {@hit 4} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage, or 6 ({@damage 1d8 + 2}) piercing damage if used with two hands to make a melee attack."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/GHMG/Tokens/KeppmirStalker.webp"
+			},
+			"attachedItems": [
+				"spear|phb"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"name": "Amphibious Keppmir",
+			"source": "GHSoS",
+			"page": 214,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"keppmir"
+				]
+			},
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 11,
+					"from": [
+						"{@item leather armor|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 27,
+				"formula": "5d8 + 5"
+			},
+			"speed": {
+				"walk": 20,
+				"swim": 40
+			},
+			"str": 13,
+			"dex": 11,
+			"con": 12,
+			"int": 10,
+			"wis": 11,
+			"cha": 10,
+			"skill": {
+				"athletics": "+3",
+				"perception": "+2",
+				"stealth": "+2"
+			},
+			"senses": [
+				"darkvision 120 ft."
+			],
+			"passive": 12,
+			"resist": [
+				"cold"
+			],
+			"languages": [
+				"Valiki"
+			],
+			"cr": "1/4",
+			"trait": [
+				{
+					"name": "Heated Body",
+					"entries": [
+						"A creature other than a keppmir that ends its turn {@action grapple|PHB|grappling} or {@condition grappled} by the keppmir takes 1 fire damage."
+					]
+				},
+				{
+					"name": "Amphibious",
+					"entries": [
+						"The keppmir can breathe air and water."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Gore",
+					"entries": [
+						"{@atk mw} {@hit 3} to hit, reach 5 ft., one target. {@h}3 ({@damage 1d4 + 1}) piercing damage."
+					]
+				},
+				{
+					"name": "Spear",
+					"entries": [
+						"{@atk mw,rw} {@hit 3} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}4 ({@damage 1d6 + 1}) piercing damage, or 5 ({@damage 1d8 + 1}) piercing damage if used with two hands to make a melee attack."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/GHMG/Tokens/Keppmir.webp"
+			},
+			"attachedItems": [
+				"spear|phb"
+			],
+			"traitTags": [
+				"Water Breathing"
+			],
+			"senseTags": [
+				"SD"
+			],
+			"damageTags": [
+				"F",
+				"P"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RW",
+				"THW"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"name": "Dire Wolf Matriarch",
+			"source": "GHSoS",
+			"page": 55,
+			"size": [
+				"L"
+			],
+			"type": "beast",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				{
+					"ac": 14,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 50,
+				"formula": "8d10 + 6"
+			},
+			"speed": {
+				"walk": 50
+			},
+			"str": 17,
+			"dex": 15,
+			"con": 15,
+			"int": 3,
+			"wis": 12,
+			"cha": 7,
+			"skill": {
+				"perception": "+3",
+				"stealth": "+4"
+			},
+			"passive": 13,
+			"cr": "1",
+			"trait": [
+				{
+					"name": "Keen Hearing and Smell",
+					"entries": [
+						"The wolf has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or smell."
+					]
+				},
+				{
+					"name": "Pack Tactics",
+					"entries": [
+						"The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 feet of the creature and the ally isn't {@condition incapacitated}."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}10 ({@damage 2d6 + 3}) piercing damage. If the target is a creature, it must succeed on a {@dc 13} Strength saving throw or be knocked {@condition prone}."
+					]
+				}
+			],
+			"environment": [
+				"forest",
+				"hill"
+			],
+			"traitTags": [
+				"Keen Senses",
+				"Pack Tactics"
+			],
+			"hasToken": true,
+			"hasFluffImages": true
+		},
+		{
+			"name": "Remy Clarque",
+			"source": "GHSoS",
+			"page": 91,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"Half-Elf"
+				]
+			},
+			"alignment": [
+				"L",
+				"N"
+			],
+			"ac": [
+				10
+			],
+			"hp": {
+				"average": 4,
+				"formula": "1d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 10,
+			"con": 10,
+			"int": 10,
+			"wis": 10,
+			"cha": 10,
+			"passive": 10,
+			"languages": [
+				"any one language (usually Common)"
+			],
+			"cr": "0",
+			"action": [
+				{
+					"name": "Dagger",
+					"entries": [
+						"{@atk mw} {@hit 2} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d4}) Slashing damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			]
+		},
+		{
+			"name": "Svend Godrunsson",
+			"source": "GHSoS",
+			"page": 93,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"Half-elf"
+				]
+			},
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item studded leather armor|phb|studded leather}"
+					]
+				}
+			],
+			"hp": {
+				"average": 78,
+				"formula": "12d12"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 17,
+			"con": 14,
+			"int": 15,
+			"wis": 11,
+			"cha": 10,
+			"save": {
+				"dex": "+6",
+				"int": "+5"
+			},
+			"skill": {
+				"acrobatics": "+6",
+				"deception": "+3",
+				"perception": "+3",
+				"stealth": "+9"
+			},
+			"passive": 13,
+			"resist": [
+				"poison"
+			],
+			"languages": [
+				"Elvish",
+				"Thieves' Cant",
+				"Valiki"
+			],
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"cr": "8",
+			"trait": [
+				{
+					"name": "Assassinate",
+					"entries": [
+						"During his first turn, Svend has advantage on attack rolls against any creature that hasn't taken a turn. Any hit Svend scores against a {@status surprised} creature is a critical hit."
+					]
+				},
+				{
+					"name": "Evasion",
+					"entries": [
+						"If Svend is subjected to an effect that allows him to make a Dexterity saving throw to take only half damage, he instead takes no damage if he succeeds on the saving throw, and only half damage if he fails."
+					]
+				},
+				{
+					"name": "Sneak Attack (1/Turn)",
+					"entries": [
+						"Svend deals an extra 14 ({@damage 4d6}) damage when he hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of Svend's that isn't {@condition incapacitated} and Svend doesn't have disadvantage on the attack roll."
+					]
+				},
+				{
+					"name": "Fey Ancestry",
+					"entries": [
+						"Svend has advantage on saving throws against being {@condition charmed}, and magic can't put him to sleep."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Svend makes two shortsword attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage, and the target must make a {@dc 15} Constitution saving throw, taking 24 ({@damage 7d6}) poison damage on a failed save, or half as much damage on a successful one."
+					]
+				},
+				{
+					"name": "Light Crossbow",
+					"entries": [
+						"{@atk rw} {@hit 6} to hit, range 80/320 ft., one target. {@h}7 ({@damage 1d8 + 3}) piercing damage, and the target must make a {@dc 15} Constitution saving throw, taking 24 ({@damage 7d6}) poison damage on a failed save, or half as much damage on a successful one."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			]
+		},
+		{
+			"name": "Serrev the Skulk",
+			"source": "GHSoS",
+			"page": 167,
+			"size": [
+				"S"
+			],
+			"type": {
+				"type": "dragon",
+				"tags": [
+					"Kobold"
+				]
+			},
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 27,
+				"formula": "6d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 15,
+			"con": 10,
+			"int": 12,
+			"wis": 14,
+			"cha": 16,
+			"skill": {
+				"deception": "+5",
+				"insight": "+4",
+				"investigation": "+5",
+				"perception": "+6",
+				"persuasion": "+5",
+				"sleight of hand": "+4",
+				"stealth": "+4"
+			},
+			"passive": 16,
+			"languages": [
+				"Draconic",
+				"Valiki"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"name": "Pack Tactics",
+					"entries": [
+						"Serrev has {@variantrule Advantage|XPHB} on an attack roll against a creature if at least one of Serrev's allies is within 5 feet of the creature and the ally doesn't have the {@condition Incapacitated|XPHB} condition."
+					]
+				},
+				{
+					"name": "Cunning Action",
+					"entries": [
+						"On each of his turns, Serrev can use a bonus action to take the {@action Dash}, {@action Disengage}, or {@action Hide} action."
+					]
+				},
+				{
+					"name": "Sneak Attack (1/Turn)",
+					"entries": [
+						"Serrev deals an extra 7 ({@damage 2d6}) damage when he hits a target with a weapon attack and has Advantage on the attack roll, or when the target is within 5 feet of an ally of Serrev's that isn't {@condition incapacitated} and Serrev doesn't have disadvantage on the attack roll."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Serrev makes two melee attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Hand Crossbow",
+					"entries": [
+						"{@atk rw} {@hit 4} to hit, range 30/120 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			]
+		},
+		{
+			"name": "Serrev the Magnificent",
+			"source": "GHSoS",
+			"page": 112,
+			"size": [
+				"S"
+			],
+			"type": {
+				"type": "dragon",
+				"tags": [
+					"Kobold"
+				]
+			},
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 40,
+				"formula": "6d8+13"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 10,
+			"dex": 15,
+			"con": 11,
+			"int": 16,
+			"wis": 14,
+			"cha": 16,
+			"skill": {
+				"arcana": "+6",
+				"deception": "+6",
+				"history": "+6",
+				"insight": "+5",
+				"investigation": "+5",
+				"perception": "+5",
+				"persuasion": "+6",
+				"sleight of hand": "+5",
+				"stealth": "+5"
+			},
+			"passive": 15,
+			"languages": [
+				"Draconic",
+				"Valiki"
+			],
+			"cr": "6",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Serrev is a 9th-level spellcaster. His spellcasting ability is Intelligence (spell save {@dc 14}, {@hit 6} to hit with spell attacks). Serrev has the following wizard spells prepared:"
+					],
+					"spells": {
+						"0": {
+							"spells": [
+								"{@spell fire bolt}",
+								"{@spell light}",
+								"{@spell mage hand}",
+								"{@spell prestidigitation}"
+							]
+						},
+						"1": {
+							"slots": 4,
+							"spells": [
+								"{@spell detect magic}",
+								"{@spell mage armor}",
+								"{@spell magic missile}",
+								"{@spell shield}"
+							]
+						},
+						"2": {
+							"slots": 3,
+							"spells": [
+								"{@spell misty step}",
+								"{@spell suggestion}"
+							]
+						},
+						"3": {
+							"slots": 3,
+							"spells": [
+								"{@spell fireball}",
+								"{@spell fly}"
+							]
+						},
+						"4": {
+							"slots": 3,
+							"spells": [
+								"{@spell greater invisibility}",
+								"{@spell ice storm}"
+							]
+						},
+						"5": {
+							"slots": 1,
+							"spells": [
+								"{@spell dream}"
+							]
+						}
+					},
+					"ability": "int"
+				}
+			],
+			"trait": [
+				{
+					"name": "Pack Tactics",
+					"entries": [
+						"Serrev has {@variantrule Advantage|XPHB} on an attack roll against a creature if at least one of Serrev's allies is within 5 feet of the creature and the ally doesn't have the {@condition Incapacitated|XPHB} condition."
+					]
+				},
+				{
+					"name": "Cunning Action",
+					"entries": [
+						"On each of his turns, Serrev can use a bonus action to take the {@action Dash}, {@action Disengage}, or {@action Hide} action."
+					]
+				},
+				{
+					"name": "Sneak Attack (1/Turn)",
+					"entries": [
+						"Serrev deals an extra 7 ({@damage 2d6}) damage when he hits a target with a weapon attack and has Advantage on the attack roll, or when the target is within 5 feet of an ally of Serrev's that isn't {@condition incapacitated} and Serrev doesn't have disadvantage on the attack roll."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Serrev makes two attacks, one of which can be replaced with a use of Spellcasting."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Hand Crossbow",
+					"entries": [
+						"{@atk rw} {@hit 4} to hit, range 30/120 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Misty Step (3/Day)",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Serrev casts {@spell Misty Step|XPHB}, using the same spellcasting ability as Spellcasting."
+					],
+					"daily": {
+						"3": [
+							"{@spell Misty Step|XPHB}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "bonus",
+					"hidden": [
+						"daily"
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Protective Magic (3/Day)",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Serrev casts {@spell Counterspell|XPHB} or {@spell Shield|XPHB}, using the same spellcasting ability as Spellcasting."
+					],
+					"daily": {
+						"3": [
+							"{@spell Counterspell|XPHB}",
+							"{@spell Shield|XPHB}"
+						]
+					},
+					"ability": "int",
+					"displayAs": "reaction",
+					"hidden": [
+						"daily"
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			]
+		},
+		{
+			"name": "Sakari",
+			"source": "GHSoS",
+			"page": 124,
+			"size": [
+				"S"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"Forest Gnome"
+				]
+			},
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"{@item leather armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 18,
+				"formula": "4d8"
+			},
+			"speed": {
+				"walk": 25
+			},
+			"str": 11,
+			"dex": 14,
+			"con": 12,
+			"int": 11,
+			"wis": 13,
+			"cha": 11,
+			"skill": {
+				"nature": "+4",
+				"perception": "+5",
+				"stealth": "+6",
+				"survival": "+5"
+			},
+			"passive": 15,
+			"languages": [
+				"Gnomish",
+				"Valiki"
+			],
+			"cr": "1/2",
+			"trait": [
+				{
+					"name": "Keen Hearing and Sight",
+					"entries": [
+						"Sakari has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or sight."
+					]
+				},
+				{
+					"name": "Gnome Cunning",
+					"entries": [
+						"Sakari has advantage on all Intelligence, Wisdom, and Charisma saving throws against magic."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Sakari makes two melee attacks or two ranged attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Shortbow",
+					"entries": [
+						"{@atk rw} {@hit 4} to hit, ranged 80/320 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"traitTags": [
+				"Keen Senses"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"P"
+			]
+		},
+		{
+			"name": "Fernand Harker",
+			"source": "GHSoS",
+			"page": 138,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"L",
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item breastplate|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 9,
+				"formula": "2d8"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 12,
+			"con": 11,
+			"int": 12,
+			"wis": 14,
+			"cha": 18,
+			"skill": {
+				"deception": "+8",
+				"insight": "+4",
+				"persuasion": "+5"
+			},
+			"passive": 12,
+			"languages": [
+				"Common",
+				"Valiki"
+			],
+			"cr": "1/8",
+			"action": [
+				{
+					"name": "Rapier",
+					"entries": [
+						"{@atk mw} {@hit 3} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d8 + 1}) piercing damage."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Parry",
+					"entries": [
+						"Fernand adds 2 to his AC against one melee attack that would hit him. To do so, Fernand must see the attacker and be wielding a melee weapon."
+					]
+				}
+			],
+			"environment": [
+				"urban"
+			],
+			"attachedItems": [
+				"rapier|phb"
+			],
+			"actionTags": [
+				"Parry"
+			],
+			"damageTags": [
+				"P"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"name": "Frost Giant Mage",
+			"source": "GHSoS",
+			"page": 175,
+			"size": [
+				"H"
+			],
+			"type": "giant",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"patchwork armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 92,
+				"formula": "8d12 + 40"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 23,
+			"dex": 10,
+			"con": 20,
+			"int": 17,
+			"wis": 12,
+			"cha": 12,
+			"save": {
+				"con": "+8",
+				"wis": "+3",
+				"cha": "+4"
+			},
+			"skill": {
+				"athletics": "+9",
+				"perception": "+4"
+			},
+			"passive": 13,
+			"immune": [
+				"cold"
+			],
+			"languages": [
+				"Giant"
+			],
+			"cr": "8",
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The giant makes two greataxe attacks."
+					]
+				},
+				{
+					"name": "Frost Axe",
+					"entries": [
+						"{@atkr m} {@hit 9}, reach 10 ft. {@h}19 ({@damage 2d12 + 6}) Slashing damage plus 9 ({@damage 2d8}) Cold damage."
+					]
+				},
+				{
+					"name": "Great Bow",
+					"entries": [
+						"{@atkr r} {@hit 9}, range 150/600 ft. {@h}17 ({@damage 2d10 + 6}) Piercing damage plus 7 ({@damage 2d6}) Cold damage, and the target's {@variantrule Speed|XPHB} decreases by 10 feet until the end of its next turn."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "War Cry {@recharge 5}",
+					"entries": [
+						"The giant or one creature of its choice that can see or hear it gains 16 ({@dice 2d10 + 5}) {@variantrule Temporary Hit Points|XPHB} and has {@variantrule Advantage|XPHB} on attack rolls until the start of the giant's next turn."
+					]
+				}
+			],
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"The giant is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save {@dc 14}, {@hit 6} to hit with spell attacks). The giant has the following wizard spells prepared:"
+					],
+					"spells": {
+						"0": {
+							"spells": [
+								"{@spell fire bolt}",
+								"{@spell light}",
+								"{@spell mage hand}",
+								"{@spell prestidigitation}"
+							]
+						},
+						"1": {
+							"slots": 4,
+							"spells": [
+								"{@spell detect magic}",
+								"{@spell mage armor}",
+								"{@spell magic missile}",
+								"{@spell shield}"
+							]
+						},
+						"2": {
+							"slots": 3,
+							"spells": [
+								"{@spell misty step}",
+								"{@spell suggestion}"
+							]
+						},
+						"3": {
+							"slots": 3,
+							"spells": [
+								"{@spell counterspell}",
+								"{@spell fireball}",
+								"{@spell fly}"
+							]
+						},
+						"4": {
+							"slots": 3,
+							"spells": [
+								"{@spell greater invisibility}",
+								"{@spell ice storm}"
+							]
+						},
+						"5": {
+							"slots": 1,
+							"spells": [
+								"{@spell cone of cold}"
+							]
+						}
+					},
+					"ability": "int"
+				}
+			],
+			"environment": [
+				"mountain",
+				"arctic"
+			]
+		},
+		{
+			"name": "Ruiadhri Shinoff",
+			"source": "GHSoS",
+			"page": 182,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				18
+			],
+			"hp": {
+				"average": 45,
+				"formula": "10d8"
+			},
+			"speed": {
+				"walk": 5,
+				"fly": {
+					"number": 40,
+					"condition": "(hover)"
+				},
+				"canHover": true
+			},
+			"str": 7,
+			"dex": 13,
+			"con": 10,
+			"int": 10,
+			"wis": 12,
+			"cha": 17,
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 11,
+			"resist": [
+				"acid",
+				"bludgeoning",
+				"fire",
+				"lightning",
+				"piercing",
+				"slashing",
+				"thunder"
+			],
+			"immune": [
+				"cold",
+				"necrotic",
+				"poison"
+			],
+			"conditionImmune": [
+				"charmed",
+				"exhaustion",
+				"frightened",
+				"grappled",
+				"paralyzed",
+				"petrified",
+				"poisoned",
+				"prone",
+				"restrained"
+			],
+			"languages": [
+				"Elvish",
+				"Valiki"
+			],
+			"cr": "4",
+			"trait": [
+				{
+					"name": "Ethereal Sight",
+					"entries": [
+						"The ghost can see 60 feet into the Ethereal Plane when it is on the Material Plane, and vice versa."
+					]
+				},
+				{
+					"name": "Incorporeal Movement",
+					"entries": [
+						"The ghost can move through other creatures and objects as if they were {@quickref difficult terrain||3}. It takes 5 ({@damage 1d10}) force damage if it ends its turn inside an object."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The ghost makes two Withering Touch attacks."
+					]
+				},
+				{
+					"name": "Withering Touch",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}17 ({@damage 4d6 + 3}) necrotic damage."
+					]
+				},
+				{
+					"name": "Etherealness",
+					"entries": [
+						"The ghost enters the Ethereal Plane from the Material Plane, or vice versa. It is visible on the Material Plane while it is in the Border Ethereal, and vice versa, yet it can't affect or be affected by anything on the other plane."
+					]
+				},
+				{
+					"name": "Horrifying Visage",
+					"entries": [
+						"Each non-undead creature within 60 feet of the ghost that can see it must succeed on a {@dc 13} Wisdom saving throw or be {@condition frightened} for 1 minute. If the save fails by 5 or more, the target also ages {@dice 1d4 × 10} years. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, ending the {@condition frightened} condition on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to this ghost's Horrifying Visage for the next 24 hours. The aging effect can be reversed with a  {@spell greater restoration} spell, but only within 24 hours of it occurring."
+					]
+				},
+				{
+					"name": "Possession {@recharge}",
+					"entries": [
+						"One humanoid that the ghost can see within 5 feet of it must succeed on a {@dc 13} Charisma saving throw or be possessed by the ghost; the ghost then disappears, and the target is {@condition incapacitated} and loses control of its body. The ghost now controls the body but doesn't deprive the target of awareness. The ghost can't be targeted by any attack, spell, or other effect, except ones that turn undead, and it retains its alignment, Intelligence, Wisdom, Charisma, and immunity to being {@condition charmed} and {@condition frightened}. It otherwise uses the possessed target's statistics, but doesn't gain access to the target's knowledge, class features, or proficiencies.",
+						"The possession lasts until the body drops to 0 hit points, the ghost ends it as a bonus action, or the ghost is turned or forced out by an effect like the {@spell dispel evil and good} spell. When the possession ends, the ghost reappears in an unoccupied space within 5 feet of the body. The target is immune to this ghost's Possession for 24 hours after succeeding on the saving throw or after the possession ends."
+					]
+				}
+			],
+			"environment": [
+				"underdark",
+				"urban"
+			],
+			"soundClip": {
+				"type": "internal",
+				"path": "bestiary/ghost.opus"
+			},
+			"traitTags": [
+				"Ethereal Sight",
+				"Incorporeal Movement"
+			],
+			"senseTags": [
+				"D"
+			],
+			"languageTags": [
+				"LF"
+			],
+			"damageTags": [
+				"N",
+				"O"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"frightened",
+				"incapacitated"
+			],
+			"savingThrowForced": [
+				"charisma",
+				"wisdom"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"name": "Shreve",
+			"source": "GHSoS",
+			"page": 185,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-orc"
+				]
+			},
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"{@item leather armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 16,
+				"formula": "3d8 + 3"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 14,
+			"con": 12,
+			"int": 11,
+			"wis": 13,
+			"cha": 11,
+			"skill": {
+				"nature": "+4",
+				"perception": "+5",
+				"stealth": "+6",
+				"survival": "+5"
+			},
+			"passive": 15,
+			"languages": [
+				"Orc",
+				"Valiki"
+			],
+			"cr": "1/2",
+			"trait": [
+				{
+					"name": "Relentless Endurance",
+					"entries": [
+						"When reduced to 0 hit points, Shreve drops to 1 hit point instead (but can't do this again until he finishes a long rest)."
+					]
+				},
+				{
+					"name": "Keen Hearing and Sight",
+					"entries": [
+						"Shreve has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or sight."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Shreve makes two melee attacks or two ranged attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Longbow",
+					"entries": [
+						"{@atk rw} {@hit 4} to hit, ranged 150/600 ft., one target. {@h}6 ({@damage 1d8 + 2}) piercing damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"longbow|phb",
+				"shortsword|phb"
+			],
+			"traitTags": [
+				"Keen Senses"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"P"
+			]
+		},
+		{
+			"name": "Tulaan",
+			"source": "GHSoS",
+			"page": 185,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-orc"
+				]
+			},
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 13,
+					"from": [
+						"{@item leather armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 16,
+				"formula": "3d8 + 3"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 11,
+			"dex": 14,
+			"con": 12,
+			"int": 11,
+			"wis": 13,
+			"cha": 11,
+			"skill": {
+				"nature": "+4",
+				"perception": "+5",
+				"stealth": "+6",
+				"survival": "+5"
+			},
+			"passive": 15,
+			"languages": [
+				"Orc",
+				"Valiki"
+			],
+			"cr": "1/2",
+			"trait": [
+				{
+					"name": "Relentless Endurance",
+					"entries": [
+						"When reduced to 0 hit points, Tulaan drops to 1 hit point instead (but can't do this again until he finishes a long rest)."
+					]
+				},
+				{
+					"name": "Keen Hearing and Sight",
+					"entries": [
+						"Tulaan has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or sight."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Tulaan makes two melee attacks or two ranged attacks."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Longbow",
+					"entries": [
+						"{@atk rw} {@hit 4} to hit, ranged 150/600 ft., one target. {@h}6 ({@damage 1d8 + 2}) piercing damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"longbow|phb",
+				"shortsword|phb"
+			],
+			"traitTags": [
+				"Keen Senses"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"P"
+			]
+		},
+		{
+			"name": "Kyli",
+			"source": "GHSoS",
+			"page": 186,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-orc"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item leather armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 50,
+				"formula": "8d8 + 14"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 14,
+			"con": 14,
+			"int": 11,
+			"wis": 13,
+			"cha": 11,
+			"skill": {
+				"nature": "+4",
+				"perception": "+5",
+				"stealth": "+6",
+				"survival": "+5"
+			},
+			"passive": 15,
+			"languages": [
+				"Orc",
+				"Valiki"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"name": "Relentless Endurance",
+					"entries": [
+						"When reduced to 0 hit points, Tulaan drops to 1 hit point instead (but can't do this again until she finishes a long rest)."
+					]
+				},
+				{
+					"name": "Keen Hearing and Sight",
+					"entries": [
+						"Tulaan has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or sight."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Tulaan makes two longsword attacks. If she has a shortsword drawn, she can also make a shortsword attack."
+					]
+				},
+				{
+					"name": "Longsword",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3}) slashing damage, or 8 ({@damage 1d10 + 3}) slashing damage if used with two hands."
+					]
+				},
+				{
+					"name": "Shortsword",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atk rw} {@hit 3} to hit, range 100/400 ft., one target. {@h}6 ({@damage 1d10 + 1}) piercing damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"longbow|phb",
+				"shortsword|phb"
+			],
+			"traitTags": [
+				"Keen Senses"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"P"
+			]
+		},
+		{
+			"name": "Kyli (captured)",
+			"source": "GHSoS",
+			"page": 186,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"half-orc"
+				]
+			},
+			"alignment": [
+				"N",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item leather armor|phb}"
+					]
+				}
+			],
+			"hp": {
+				"average": 50,
+				"formula": "8d8 + 14"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 16,
+			"dex": 14,
+			"con": 14,
+			"int": 11,
+			"wis": 13,
+			"cha": 11,
+			"skill": {
+				"nature": "+4",
+				"perception": "+5",
+				"stealth": "+6",
+				"survival": "+5"
+			},
+			"passive": 15,
+			"languages": [
+				"Orc",
+				"Valiki"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"name": "Relentless Endurance",
+					"entries": [
+						"When reduced to 0 hit points, Tulaan drops to 1 hit point instead (but can't do this again until she finishes a long rest)."
+					]
+				},
+				{
+					"name": "Keen Hearing and Sight",
+					"entries": [
+						"Tulaan has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or sight."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Tulaan makes two melee attacks."
+					]
+				},
+				{
+					"name": "Unarmed Attack",
+					"entries": [
+						"{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d6 + 4}) bludgeoning damage."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			],
+			"attachedItems": [
+				"longbow|phb",
+				"shortsword|phb"
+			],
+			"traitTags": [
+				"Keen Senses"
+			],
+			"actionTags": [
+				"Multiattack"
+			],
+			"damageTags": [
+				"P"
+			]
+		},
+		{
+			"name": "Coldfire Elemental",
+			"source": "GHSoS",
+			"page": 187,
+			"size": [
+				"L"
+			],
+			"type": "elemental",
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 102,
+				"formula": "12d10 + 36"
+			},
+			"speed": {
+				"walk": 50
+			},
+			"str": 10,
+			"dex": 17,
+			"con": 16,
+			"int": 6,
+			"wis": 10,
+			"cha": 7,
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 10,
+			"resist": [
+				"bludgeoning",
+				"piercing",
+				"slashing"
+			],
+			"immune": [
+				"cold",
+				"poison"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"grappled",
+				"paralyzed",
+				"petrified",
+				"poisoned",
+				"prone",
+				"restrained",
+				"unconscious"
+			],
+			"languages": [
+				"Primordial"
+			],
+			"cr": "5",
+			"trait": [
+				{
+					"name": "Coldfire",
+					"entries": [
+						"Cold damage dealt by the elemental ignores Resistance to Cold damage."
+					]
+				},
+				{
+					"name": "Coldfire Form",
+					"entries": [
+						"The elemental can move through a space as narrow as 1 inch wide without squeezing. A creature that touches the elemental or hits it with a melee attack while within 5 feet of it takes 5 ({@damage 1d10}) cold damage. In addition, the elemental can enter a hostile creature's space and stop there. The first time it enters a creature's space on a turn, that creature takes 5 ({@damage 1d10}) cold damage and catches on coldfire; until someone takes an action to douse the coldfire, the creature takes 5 ({@damage 1d10}) cold damage at the start of each of its turns."
+					]
+				},
+				{
+					"name": "Illumination",
+					"entries": [
+						"The elemental sheds bright light in a 30-foot radius and dim light in an additional 30 feet."
+					]
+				},
+				{
+					"name": "Coldfire Aura",
+					"entries": [
+						"At the end of each of the elemental's turns, each creature in a 10-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the elemental takes 5 ({@damage 1d10}) Cold damage. Creatures and flammable objects in the {@variantrule Emanation [Area of Effect]|XPHB|Emanation} catch on coldfire; until someone takes an action to douse the coldfire, the creature takes 5 ({@damage 1d10}) cold damage at the start of each of its turns.."
+					]
+				},
+				{
+					"name": "Coldfire Collaboration",
+					"entries": [
+						"If the elemental receives the Help action, "
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The elemental makes two touch attacks."
+					]
+				},
+				{
+					"name": "Touch",
+					"entries": [
+						"{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}10 ({@damage 2d6 + 3}) cold damage. If the target is a creature or a flammable object, it catches on coldfire; until someone takes an action to douse the coldfire, the creature takes 5 ({@damage 1d10}) cold damage at the start of each of its turns."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			]
+		},
+		{
+			"name": "Valikan Torcheater",
+			"source": "GHSoS",
+			"page": 187,
+			"size": [
+				"T"
+			],
+			"type": "monstrosity",
+			"alignment": [
+				"U"
+			],
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 3,
+				"formula": "1d4 + 1"
+			},
+			"speed": {
+				"walk": 5,
+				"fly": 30
+			},
+			"str": 2,
+			"dex": 14,
+			"con": 12,
+			"int": 2,
+			"wis": 11,
+			"cha": 6,
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 10,
+			"immune": [
+				"cold",
+				"fire"
+			],
+			"cr": "0",
+			"trait": [
+				{
+					"name": "Eat Fire",
+					"entries": [
+						"If the torcheater flies through fire (including coldfire), it reduces the fire's area by a 1-foot cube. A fire goes out if its area is reduced to nothing. The torcheater can enter the same space as a Fire Elemental or a Coldfire Elemental. Whenever it does, and whenever it starts its turn in the same space as a Fire Elemental or a Coldfire Elemental, the elemental takes 2d4 Necrotic damage. If the torcheater hits a Fire Elemental or a Coldfire Elemental with an attack, the elemental takes 2d4 Necrotic damage instead of 1 Fire damage."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}1 fire damage."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://i.imgur.com/hozfLjg.png"
+			}
+		},
+		{
+			"name": "Coldfire Wraith",
+			"source": "GHSoS",
+			"page": 189,
+			"size": [
+				"M"
+			],
+			"type": "undead",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				15
+			],
+			"hp": {
+				"average": 67,
+				"formula": "9d8 + 27"
+			},
+			"speed": {
+				"walk": 5,
+				"fly": {
+					"number": 60,
+					"condition": "(hover)"
+				},
+				"canHover": true
+			},
+			"str": 6,
+			"dex": 16,
+			"con": 16,
+			"int": 12,
+			"wis": 14,
+			"cha": 15,
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 12,
+			"vulnerable": [
+				"fire"
+			],
+			"resist": [
+				"acid",
+				"bludgeoning",
+				"cold",
+				"lightning",
+				"piercing",
+				"slashing",
+				"thunder"
+			],
+			"immune": [
+				"necrotic",
+				"poison"
+			],
+			"conditionImmune": [
+				"charmed",
+				"exhaustion",
+				"grappled",
+				"paralyzed",
+				"petrified",
+				"poisoned",
+				"prone",
+				"restrained"
+			],
+			"languages": [
+				"Elvish",
+				"Valikan"
+			],
+			"cr": "5",
+			"trait": [
+				{
+					"name": "Incorporeal Movement",
+					"entries": [
+						"The wraith can move through other creatures and objects as if they were {@quickref difficult terrain||3}. It takes 5 ({@damage 1d10}) force damage if it ends its turn inside an object."
+					]
+				},
+				{
+					"name": "Sunlight Sensitivity",
+					"entries": [
+						"While in sunlight, the wraith has disadvantage on attack rolls, as well as on Wisdom ({@skill Perception}) checks that rely on sight."
+					]
+				},
+				{
+					"name": "Coldfire",
+					"entries": [
+						"Cold damage dealt by the wraith ignores Resistance to Cold damage."
+					]
+				},
+				{
+					"name": "Coldfire Aura",
+					"entries": [
+						"When a creature ends its turn within 10 feet of a wraith, it takes 5 (1d10) cold damage."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Life Drain",
+					"entries": [
+						"{@atk mw} {@hit 6} to hit, reach 5 ft., one creature. {@h}21 ({@damage 4d8 + 3}) cold damage. The target must succeed on a {@dc 14} Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0."
+					]
+				},
+				{
+					"name": "Create Specter",
+					"entries": [
+						"The wraith targets a humanoid within 10 feet of it that has been dead for no longer than 1 minute and died violently. The target's spirit rises as a {@creature specter} in the space of its corpse or in the nearest unoccupied space. The {@creature specter} is under the wraith's control. The wraith can have no more than seven specters under its control at one time."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			]
+		},
+		{
+			"name": "Keppmir Stalker (spellcasting variant)",
+			"source": "GHSoS",
+			"page": 192,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"keppmir"
+				]
+			},
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item breastplate|PHB|bone breastplate}"
+					]
+				}
+			],
+			"hp": {
+				"average": 58,
+				"formula": "9d8 + 18"
+			},
+			"speed": {
+				"walk": 20,
+				"swim": 40
+			},
+			"str": 15,
+			"dex": 13,
+			"con": 14,
+			"int": 10,
+			"wis": 13,
+			"cha": 10,
+			"skill": {
+				"athletics": "+4",
+				"perception": "+3",
+				"stealth": "+3"
+			},
+			"senses": [
+				"darkvision 120 ft."
+			],
+			"passive": 13,
+			"resist": [
+				"cold"
+			],
+			"languages": [
+				"Valikan"
+			],
+			"cr": "3",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"The keppmir casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save {@dc 11}):"
+					],
+					"will": [
+						"{@spell entangle}",
+						"{@spell hellish rebuke}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell gaseous form}",
+							"{@spell suffocate}"
+						]
+					},
+					"ability": "wis",
+					"displayAs": "action"
+				}
+			],
+			"trait": [
+				{
+					"name": "Ambusher",
+					"entries": [
+						"The keppmir stalker has advantage on attack rolls against any creature it has {@quickref Surprise|PHB|3|0|surprised}."
+					]
+				},
+				{
+					"name": "Battle Rush",
+					"entries": [
+						"If the keppmir stalker takes the {@action Dash} or {@action Disengage} action, it can use a bonus action to make a gore attack."
+					]
+				},
+				{
+					"name": "Heated Body",
+					"entries": [
+						"A creature other than a keppmir that ends its turn {@action grapple|PHB|grappling} or {@condition grappled} by the keppmir stalker takes 1 fire damage."
+					]
+				},
+				{
+					"name": "Water Breathing",
+					"entries": [
+						"The keppmir stalker can breathe only underwater. In air, it can hold its breath for 15 minutes."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The keppmir stalker makes two attacks."
+					]
+				},
+				{
+					"name": "Gore",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage."
+					]
+				},
+				{
+					"name": "Spear",
+					"entries": [
+						"{@atk mw,rw} {@hit 4} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}5 ({@damage 1d6 + 2}) piercing damage, or 6 ({@damage 1d8 + 2}) piercing damage if used with two hands to make a melee attack."
+					]
+				}
+			]
+		},
+		{
+			"name": "Armored Sea Drake",
+			"source": "GHSoS",
+			"page": 193,
+			"size": [
+				"G"
+			],
+			"type": "dragon",
+			"alignment": [
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 20,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 341,
+				"formula": "22d20 + 110"
+			},
+			"speed": {
+				"walk": 20,
+				"swim": 40
+			},
+			"str": 25,
+			"dex": 10,
+			"con": 20,
+			"int": 10,
+			"wis": 12,
+			"cha": 12,
+			"save": {
+				"dex": "+6",
+				"con": "+11",
+				"wis": "+7"
+			},
+			"senses": [
+				"darkvision 120 ft."
+			],
+			"passive": 11,
+			"resist": [
+				"fire"
+			],
+			"languages": [
+				"Aquan",
+				"Draconic"
+			],
+			"cr": "17",
+			"trait": [
+				{
+					"name": "Amphibious",
+					"entries": [
+						"The armored sea drake can breathe air and water."
+					]
+				},
+				{
+					"name": "Magic Resistance",
+					"entries": [
+						"The armored sea drake has advantage on saving throws against spells and other magical eﬀects."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The armored sea drake makes three attacks: one with its bite and two with its claws. It can make one tail attack in place of its two claw attacks."
+					]
+				},
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atk mw} {@hit 13} to hit, reach 15 ft., one target. {@h}26 ({@damage 3d12 + 7}) piercing damage."
+					]
+				},
+				{
+					"name": "Claw",
+					"entries": [
+						"{@atk mw} {@hit 13} to hit, reach 10 ft., one target. {@h}16 ({@damage 2d8 + 7}) slashing damage."
+					]
+				},
+				{
+					"name": "Tail",
+					"entries": [
+						"{@atk mw} {@hit 13} to hit, reach 15 ft., one target. {@h}26 ({@damage 3d12 + 7}) bludgeoning damage. If the target is a creature, it must succeed on a {@dc 20} Strength saving throw or be pushed up to 10 feet away from the dragon turtle and knocked {@condition prone}."
+					]
+				},
+				{
+					"name": "Steam Breath {@recharge 5}",
+					"entries": [
+						"The armored sea drake exhales scalding steam in a 60-foot cone. Each creature in that area must make a {@dc 18} Constitution saving throw, taking 52 ({@damage 15d6}) fire damage on a failed save, or half as much damage on a successful one. Being underwater doesn't grant resistance against this damage."
+					]
+				}
+			],
+			"environment": [
+				"underwater",
+				"coastal"
+			],
+			"traitTags": [
+				"Amphibious"
+			],
+			"actionTags": [
+				"Breath Weapon",
+				"Multiattack"
+			]
+		},
+		{
+			"name": "Aspect of Venin",
+			"source": "GHSoS",
+			"page": 198,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "fiend",
+				"tags": [
+					"Daemon"
+				]
+			},
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 20,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 130,
+				"formula": "20d8 + 40"
+			},
+			"speed": {
+				"walk": 40,
+				"fly": 80
+			},
+			"str": 17,
+			"dex": 25,
+			"con": 15,
+			"int": 19,
+			"wis": 23,
+			"cha": 30,
+			"skill": {
+				"arcana": "+9",
+				"deception": "+20",
+				"sleight of hand": "+12",
+				"stealth": "+17"
+			},
+			"senses": [
+				"truesight 120 ft."
+			],
+			"passive": 16,
+			"languages": [
+				"All",
+				"Telepathy 120 ft."
+			],
+			"cr": "14",
+			"trait": [
+				{
+					"name": "Creature of Shadow",
+					"entries": [
+						"Venin can sense all areas of dim light or darkness within 1 mile of her aspect. Additionally, she becomes invisible when she enters an area of darkness. Any creature that can see the area of darkness she’s hiding in can make a DC 25 Wisdom (Perception) check as a reaction. On a success, that creature gains the ability to see her until Venin’s aspect moves to a new area of darkness. A creature can also make this check as an action on each of its turns. Her invisibility ends when she hits a creature with a weapon attack or leaves the area of darkness she is hiding in."
+					]
+				},
+				{
+					"name": "Daemonic Glibness",
+					"entries": [
+						"When Venin makes a Charisma (Deception) check, the result can’t be lower than 35. Additionally, even if she is lying, magic that determines if Venin is telling the truth always indicates that she is being truthful."
+					]
+				},
+				{
+					"name": "Discorporation",
+					"entries": [
+						"When reduced to 0 hit points, Venin’s aspect dissolves into a hissing pool of inky, sulfur-smelling ichor. Venin can also discorporate her aspect as an action. Afer discorporating, Venin can’t send another aspect to the Material Plane for a year and a day."
+					]
+				},
+				{
+					"name": "Shadow Blade (1/Turn)",
+					"entries": [
+						"When Venin hits a creature that can’t see her with a melee weapon attack, she can cause the creature to take an additional 28 (8d6) necrotic damage."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Venin makes three Morphic Blade attacks."
+					]
+				},
+				{
+					"name": "Morphic Blade",
+					"entries": [
+						"{@atk mw,rw} {@hit 12} to hit, reach 10 ft. or range 30/90 ft., one target. {@h}20 ({@damage 3d8 + 7}) piercing damage."
+					]
+				},
+				{
+					"name": "Change Shape",
+					"entries": [
+						"Venin can transform her aspect into a Small, Medium, or Large Humanoid of any description. Her statistics, other than her size, are the same in each form. She can also conjure or dismiss any nonmagical clothing or equipment as part of this transformation. Any items created in this way dissolve into black, sulfur-smelling ichor when removed from her person."
+					]
+				},
+				{
+					"name": "Invoke Banished Desire",
+					"entries": [
+						"Venin enhances the allure of evil thoughts which the mortals around her have chosen not to act upon. Up to 20 Humanoids that aren’t hostile toward Venin within 120 feet of her must make a DC 21 Charisma saving throw. On a failure, a creature is charmed by her for 1 minute, and follows her commands to the best of its ability."
+					]
+				},
+				{
+					"name": "Shadow Pool",
+					"entries": [
+						"Venin creates a 20-foot-radius dome of magical darkness centered on herself. Each other creature in the area when the dome appears must succeed on a DC 23 Constitution saving throw or take 22 (4d10) necrotic damage. Tis area of darkness remains  or 1 minute. Venin can’t have more than three areas of darkness active at once; if she uses this action again, one area of her choice vanishes."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Umbral Strike",
+					"entries": [
+						"While in an area of dim light or darkness, Venin’s aspect can teleport to another area of dim light or darkness she can sense."
+					]
+				}
+			],
+			"legendaryActionsLair": 3,
+			"legendary": [
+				{
+					"name": "Hide",
+					"entries": [
+						"Venin makes a Dexterity (Stealth) check. If she’s in an area of dim light or darkness, she becomes invisible (see her Creature of Shadow trait)."
+					]
+				},
+				{
+					"name": "Shadow Pool (Costs 2 Actions)",
+					"entries": [
+						"Venin uses her Shadow Pool action."
+					]
+				},
+				{
+					"name": "Mirror Form (Costs 3 Actions)",
+					"entries": [
+						"If Venin is not invisible, she creates three illusory copies of her body. These copies occupy three spaces of her choice that she can see within 30 feet of her. She can choose to swap places with any of these copies when they appear, as part of this legendary action. The copies have the same AC as her, and 1 hit point. A copy vanishes if reduced to 0 hit points, or if Venin turns invisible."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://i.imgur.com/Pe1y8BY.png"
+			},
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"name": "Coldfire Premonition",
+			"source": "GHSoS",
+			"page": 203,
+			"size": [
+				"G"
+			],
+			"type": "elemental",
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				17
+			],
+			"hp": {
+				"average": 297,
+				"formula": "18d20 + 108"
+			},
+			"speed": {
+				"walk": 40,
+				"fly": 80
+			},
+			"str": 24,
+			"dex": 12,
+			"con": 22,
+			"int": 1,
+			"wis": 19,
+			"cha": 1,
+			"save": {
+				"str": "+12",
+				"dex": "+6",
+				"con": "+11",
+				"cha": "+0"
+			},
+			"skill": {
+				"perception": "+9"
+			},
+			"senses": [
+				"darkvision 120 ft.",
+				"blindsight 60 ft."
+			],
+			"passive": 19,
+			"vulnerable": [
+				"fire"
+			],
+			"immune": [
+				"cold",
+				"poison"
+			],
+			"conditionImmune": [
+				"charmed",
+				"exhaustion",
+				"frightened",
+				"paralyzed",
+				"poisoned",
+				"unconscious"
+			],
+			"cr": "13",
+			"trait": [
+				{
+					"name": "Legendary Resistance (3/Day)",
+					"entries": [
+						"If the coldfire premonition fails a saving throw, it can choose to succeed instead."
+					]
+				},
+				{
+					"name": "Magic Resistance",
+					"entries": [
+						"The coldfire premonition has advantage on saving throws against spells and other magical eﬀects."
+					]
+				},
+				{
+					"name": "Coldfire",
+					"entries": [
+						"The cold damage the coldfire premonition deals ignores cold resistance. Creatures immune to cold damage treat their immunity as resistance to cold damage instead."
+					]
+				},
+				{
+					"name": "Coldfire Form",
+					"entries": [
+						"The coldfire premonition can move through a space as narrow as 1 inch wide without squeezing. A creature that touches the premonition or hits it with a melee attack while within 5 feet of it takes 11 (2d10) cold damage. In addition, the premonition can enter a hostile creature's space and stop there. The first time it enters a creature's space on a turn, that creature takes 11 (2d10) cold damage."
+					]
+				},
+				{
+					"name": "Frigid Demise",
+					"entries": [
+						"When the coldfire premonition dies, its body is enveloped in a coldﬁre explosion that sends frigid shards in every direction. All creatures within 30 feet of it must make a DC 18 Dexterity saving throw, taking 22 (4d10) cold damage on a failed save, or half as much damage on a successful one."
+					]
+				},
+				{
+					"name": "Ignite",
+					"entries": [
+						"If a creature or a flammable object takes cold damage from the coldfire premonition, the target ignites. Hot fire smothers coldfire; until the target is dealt fire damage, it takes 5 (1d10) cold damage at the start of each of its turns."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"The coldfire premonition makes two attacks: one with its Bite and one with its Tail."
+					]
+				},
+				{
+					"name": "Bite",
+					"entries": [
+						"{@atk mw} {@hit 12} to hit, reach 15 ft., one target. {@h}23 ({@damage 3d10 + 7}) piercing damage plus 10 ({@damage 3d6}) cold damage."
+					]
+				},
+				{
+					"name": "Tail",
+					"entries": [
+						"{@atk mw} {@hit 12} to hit, reach 20 ft., one target. {@h}20 ({@damage 3d8 + 7}) bludgeoning damage, and the target is knocked {@condition prone}."
+					]
+				},
+				{
+					"name": "Rain of Coldfire (Recharges 5-6)",
+					"entries": [
+						"The coldfire premonition roars as icy shards burst from its body and rain coldfire down around it. 1d4 coldfire hailstones strike the ground at points of the premonition’s choice within 120 feet of it. Each hailstone creates a 10-foot radius patch of coldfire. Each creature that starts its turn in this area or enters it for the ﬁrst time on a turn must succeed on a DC 18 Dexterity saving throw or take 16 (3d10) cold damage."
+					]
+				}
+			],
+			"legendaryActionsLair": 3,
+			"legendary": [
+				{
+					"name": "Tail",
+					"entries": [
+						"The premonition makes a tail attack."
+					]
+				},
+				{
+					"name": "Icy Shield (Costs 3 Actions)",
+					"entries": [
+						"The premonition casts {@spell wall of ice} (spell save DC 18)."
+					]
+				},
+				{
+					"name": "Coldfire Wall (Costs 3 Actions)",
+					"entries": [
+						"The premonition casts {@spell wall of fire} (spell save DC 18); the spell deals cold damage instead of fire damage when cast in this way."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			]
+		},
+		{
+			"name": "Gondul Grindalsdóttir",
+			"isNamedCreature": true,
+			"source": "GHSoS",
+			"page": 208,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"dragonborn",
+					"shapechanger"
+				]
+			},
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 11,
+					"condition": "in humanoid form"
+				},
+				{
+					"ac": 13,
+					"condition": "in wolf or hybrid form",
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 58,
+				"formula": "9d8 + 18"
+			},
+			"speed": {
+				"walk": {
+					"number": 30,
+					"condition": "(40 ft. in wolf form)"
+				}
+			},
+			"str": 15,
+			"dex": 13,
+			"con": 14,
+			"int": 12,
+			"wis": 11,
+			"cha": 16,
+			"skill": {
+				"perception": "+6",
+				"performance": "+6",
+				"persuasion": "+6",
+				"stealth": "+4"
+			},
+			"passive": 16,
+			"vulnerable": [
+				"fire"
+			],
+			"resist": [
+				"lightning"
+			],
+			"immune": [
+				{
+					"immune": [
+						"bludgeoning",
+						"piercing",
+						"slashing"
+					],
+					"note": "from nonmagical attacks that aren't silvered",
+					"cond": true
+				}
+			],
+			"languages": [
+				"Castinellan",
+				"Valiki (can't speak in wolf form)"
+			],
+			"cr": "5",
+			"trait": [
+				{
+					"name": "Shapechanger",
+					"entries": [
+						"Gondul can use her action to polymorph into a wolf-humanoid hybrid or into a wolf, or back into her true form, which is humanoid. Her statistics are the same in each form unless otherwise stated. Any equipment she is wearing or carrying isn't transformed. She reverts to her true form if she dies."
+					]
+				},
+				{
+					"name": "Keen Hearing and Smell",
+					"entries": [
+						"Gondul has advantage on Wisdom ({@skill Perception}) checks that rely on hearing or smell."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack (Humanoid or Hybrid Form Only)",
+					"entries": [
+						"Gondul makes two attacks: one with her Bite and one with her Claws or Spear."
+					]
+				},
+				{
+					"name": "Bite (Wolf or Hybrid Form Only)",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d8 + 2}) piercing damage. If the target is a humanoid, it must succeed on a {@dc 13} Constitution saving throw or be cursed with werewolf lycanthropy."
+					]
+				},
+				{
+					"name": "Claws (Hybrid Form Only)",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one creature. {@h}7 ({@damage 2d4 + 2}) slashing damage."
+					]
+				},
+				{
+					"name": "Spear (Humanoid Form Only)",
+					"entries": [
+						"{@atk mw,rw} {@hit 5} to hit, reach 5 ft. or range 20/60 ft., one creature. {@h}5 ({@damage 1d6 + 2}) piercing damage, or 6 ({@damage 1d8 + 2}) piercing damage if used with two hands to make a melee attack."
+					]
+				},
+				{
+					"name": "Lightning Breath (Recharges 5-6)",
+					"entries": [
+						"Gondul exhales lightning in a 30-foot line that is 5 feet wide. Each creature in that line must make a DC 13 Dexterity saving throw, taking 10 (3d6) lightning damage on a failed save, or half as much damage on a successful one."
+					]
+				}
+			],
+			"legendaryActionsLair": 3,
+			"legendary": [
+				{
+					"name": "Move",
+					"entries": [
+						"Gondul moves up to her speed without provoking opportunity attacks."
+					]
+				},
+				{
+					"name": "Lash Out",
+					"entries": [
+						"Gondul makes one attack with her Claws or her Spear."
+					]
+				},
+				{
+					"name": "Recharge (Costs 2 Actions)",
+					"entries": [
+						"Gondul recharges her Lightning Breath."
+					]
+				}
+			],
+			"environment": [
+				"Valika"
+			]
+		},
+		{
+			"name": "Hrafen av Skeir",
+			"isNamedCreature": true,
+			"source": "GHSoS",
+			"page": 209,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"Human"
+				]
+			},
+			"alignment": [
+				"C",
+				"G"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"chain shirt, shield"
+					]
+				}
+			],
+			"hp": {
+				"average": 78,
+				"formula": "12d8 + 24"
+			},
+			"speed": {
+				"walk": 25
+			},
+			"str": 17,
+			"dex": 14,
+			"con": 14,
+			"int": 12,
+			"wis": 11,
+			"cha": 16,
+			"skill": {
+				"athletics": "+6",
+				"intimidation": "+6",
+				"perception": "+3",
+				"persuasion": "+6"
+			},
+			"passive": 13,
+			"languages": [
+				"Dwarvish",
+				"Higher Bürach",
+				"Valiki"
+			],
+			"cr": "5",
+			"trait": [
+				{
+					"name": "Arcing Iron",
+					"entries": [
+						"Hrafen's strikes are wide, hitting multiple targets. When he makes a melee weapon attack against one creature, he can also target up to 2 other creatures within his reach, using the same attack roll for each target."
+					]
+				},
+				{
+					"name": "Bad Leg",
+					"entries": [
+						"Hrafen's old raiding wound doesn't hinder him much in daily life, but it does make quick movement difficult. He has disadvantage on Dexterity saving throws."
+					]
+				},
+				{
+					"name": "Raid Commander",
+					"entries": [
+						"Hrafen and friendly creatures within 30 feet of him have advantage on saving throws against being {@condition frightened}."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Hrafen makes two Warhammer attacks."
+					]
+				},
+				{
+					"name": "+1 Warhammer",
+					"entries": [
+						"{@atk mw} {@hit 7} to hit, reach 5 ft., up to three targets. {@h}8 ({@damage 1d8 + 4}) piercing damage."
+					]
+				},
+				{
+					"name": "Armor-Crushing Blow",
+					"entries": [
+						"{@atk mw} {@hit 7} to hit, reach 5 ft., one target. {@h}8 ({@damage 1d8 + 4}) bludgeoning damage, and the target must make a DC 17 Dexterity or Constitution saving throw (target's choice). On a failed save, the target's armor is damaged and its AC is reduced by 2. If the target's armor is damaged in this way again, the armor is destroyed and grants no bonus to AC. This attack can't damage magical or natural armor."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Shield Parry",
+					"entries": [
+						"While holding a shield, Hrafen adds 4 to his AC against one attack that would hit him. If the attacker is within 5 feet of him, it must succeed on a DC 17 Strength saving throw or be knocked {@condition prone}."
+					]
+				},
+				{
+					"name": "Valkyrie's Pinion",
+					"entries": [
+						"When a creature Hrafen can see within 30 feet of him makes a saving throw, he can choose to give it either advantage or disadvantage on the roll. That creature can't be affected by this reaction again until the next dawn."
+					]
+				}
+			],
+			"legendaryActionsLair": 3,
+			"legendary": [
+				{
+					"name": "Reposition",
+					"entries": [
+						"Hrafen moves up to half his speed without provoking opportunity attacks."
+					]
+				},
+				{
+					"name": "Armor-Crushing Blow",
+					"entries": [
+						"Hrafen makes an Armor-Crushing Blow attack."
+					]
+				},
+				{
+					"name": "Furious Recovery (Costs 2 Actions)",
+					"entries": [
+						"Hrafen gains 17 (1d10+12) temporary hit points. If he has half of his hit points or fewer, he gains 5 (1d10) additional temporary hit points."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://i.imgur.com/SG7UPGB.png"
+			},
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"name": "Jarl Grimskjelle",
+			"source": "GHSoS",
+			"page": 212,
+			"size": [
+				"H"
+			],
+			"type": "giant",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"plate"
+					]
+				}
+			],
+			"hp": {
+				"average": 207,
+				"formula": "18d12 + 90"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 23,
+			"dex": 9,
+			"con": 21,
+			"int": 16,
+			"wis": 14,
+			"cha": 16,
+			"save": {
+				"con": "+9",
+				"wis": "+6",
+				"cha": "+7"
+			},
+			"skill": {
+				"athletics": "+10",
+				"perception": "+6"
+			},
+			"passive": 16,
+			"immune": [
+				"cold"
+			],
+			"languages": [
+				"Giant",
+				"Valiki"
+			],
+			"cr": "11",
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Jarl Grimskjelle makes two Frosts Warhammer attacks."
+					]
+				},
+				{
+					"name": "Frost Warhammer",
+					"entries": [
+						"{@atk mw} {@hit 10} to hit, reach 10 ft., one target. {@h}22 ({@damage 3d10 + 6}) bludgeoning damage plus 13 (2d12) cold damage."
+					]
+				},
+				{
+					"name": "Conjured Ice Shard",
+					"entries": [
+						"{@atk rs} {@hit 9} to hit, range 60/240 ft., one target. {@h}28 ({@damage 4d10 + 6}) bludgeoning damage. {@hom}The ice shard explodes, and the target and creatures within 15 feet of it must succeed on a DC 17 Dexterity saving throw or take 11 (2d10) cold damage."
+					]
+				},
+				{
+					"name": "Frigid Restraints (Recharges after a Shorrt or Long Rest)",
+					"entries": [
+						"Jarl Grimskjelle calls jagged shards of ice from the ground in 10-foot radius centered on a point he can see within 120 feet. Each creature in the area must succeed on a DC 17 Strength or Dexterity saving throw (the creature's choice) or be {@condition restrained} for 1 minute. A creature {@condition restrained} in this way can repeat its save as an action, ending the effect on itself on a success. A 5-foot patch of ice shards has an AC of 20, 25 hit points, vulnerability to fire damage, and immunity to poison and psychic damage. A creature is no longer {@condition restrained} once all spaces restraining it are cleared of ice shards."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Frost Shield (Recharge 6)",
+					"entries": [
+						"When Jarl Grimskjelle is hit by an attack or fails a Dexterity saving throw against a spell or effect that targets him or an area that includes him, he can increase his AC or the result of his saving throw by 5 against the triggering effect. If the attack or effect still deals damage, he has resistance to the damage it deals."
+					]
+				}
+			]
+		},
+		{
+			"name": "Mjork Sootling",
+			"source": "GHSoS",
+			"page": 221,
+			"size": [
+				"T"
+			],
+			"type": "elemental",
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				12
+			],
+			"hp": {
+				"average": 10,
+				"formula": "3d4 + 3"
+			},
+			"speed": {
+				"walk": 25
+			},
+			"str": 4,
+			"dex": 15,
+			"con": 12,
+			"int": 4,
+			"wis": 10,
+			"cha": 3,
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 10,
+			"immune": [
+				"fire",
+				"poison"
+			],
+			"vulnerable": [
+				"thunder"
+			],
+			"conditionImmune": [
+				"exhaustion",
+				"paralyzed",
+				"petrified",
+				"poisoned",
+				"unconscious"
+			],
+			"languages": [
+				"understands Ignan and Terran but can't speak"
+			],
+			"cr": "1/4",
+			"trait": [
+				{
+					"name": "Heated Body",
+					"entries": [
+						"A creature that ends its turn grappling the sootling takes 1 fire damage."
+					]
+				},
+				{
+					"name": "Smoke Sense",
+					"entries": [
+						"A sootling in contact with smoke has blindsight in that smoke's area in a radius of up to 120 feet."
+					]
+				},
+				{
+					"name": "Water Susceptibility",
+					"entries": [
+						"For every 5 feet the sootling moves in water, or for every gallon of water splashed on it, it takes 1 cold damage."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Burn",
+					"entries": [
+						"{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}4 ({@damage 1d4 + 2}) fire damage."
+					]
+				}
+			],
+			"variant": [
+				{
+					"type": "variant",
+					"name": "Sootling Familiar",
+					"entries": [
+						"Sootlings that have become familiars have the following trait.",
+						{
+							"name": "Familiar",
+							"type": "entries",
+							"entries": [
+								"A sootling can partner with another creature as a familiar, forming a telepathic bond with this willing partner. While the two are bonded, the partner can sense what the sootling senses while they are within 1 mile of each other. If the partner harms the sootling, the sootling ends the telepathic bond and ceases being a familiar."
+							]
+						}
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowLairsEtharis/bestiary/tokens/Mjork Sootling.webp"
+			},
+			"senseTags": [
+				"D"
+			],
+			"languageTags": [
+				"CS",
+				"IG",
+				"T"
+			],
+			"damageTags": [
+				"C",
+				"F"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"hasFluff": true
+		},
+		{
+			"name": "Mud Zombie (Variant)",
+			"source": "GHSoS",
+			"page": 222,
+			"size": [
+				"L"
+			],
+			"type": "undead",
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 11,
+					"from": [
+						"natural armor"
+					]
+				}
+			],
+			"hp": {
+				"average": 75,
+				"formula": "10d10 + 20"
+			},
+			"speed": {
+				"walk": 25
+			},
+			"str": 16,
+			"dex": 8,
+			"con": 14,
+			"int": 3,
+			"wis": 8,
+			"cha": 3,
+			"save": {
+				"wis": "+1"
+			},
+			"senses": [
+				"darkvision 60 ft."
+			],
+			"passive": 9,
+			"immune": [
+				"poison"
+			],
+			"conditionImmune": [
+				"poisoned"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"name": "False Appearance",
+					"entries": [
+						"While the mud zombie remains motionless, it is indistinguishable from an oozing pile of corpse parts."
+					]
+				},
+				{
+					"name": "Formless",
+					"entries": [
+						"Without squeezing, the mud zombie can move through an opening a creature up to two sizes smaller can move through."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Slam",
+					"entries": [
+						"{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}8 ({@damage 2d4 + 3}) bludgeoning damage. If the target is a Medium or smaller creature, it is {@condition grappled} (escape {@dc 13}). Until this {@action grapple} ends, the target is {@condition restrained}. A mud zombie can {@action grapple} up to two creatures at a time."
+					]
+				},
+				{
+					"name": "Grasping Hand",
+					"entries": [
+						"{@atk rw} {@hit 5} to hit, {@homebrew ranged 30 ft.}, one target. {@h}6 ({@damage 1d6 + 3}) {@homebrew slashing} damage. A hand continues to claw at the targeted creature for 6 ({@damage 1d6 + 3}) damage each round until the target escapes the claw (escape {@dc 13})."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Split",
+					"entries": [
+						"When a mud zombie that is Medium or larger takes 10 damage or more, it splits into two new zombies if it has at least 10 hit points. Each new zombie has hit points equal to half the original zombie's, rounded down. New zombies are one size smaller than the original zombie."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/GHMG/Tokens/MudZombie.webp"
+			},
+			"traitTags": [
+				"False Appearance"
+			],
+			"senseTags": [
+				"D"
+			],
+			"damageTags": [
+				"B",
+				"S"
+			],
+			"miscTags": [
+				"MW"
+			],
+			"conditionInflict": [
+				"grappled",
+				"restrained"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"name": "Gro Stensdóttir",
+			"source": "GHSoS",
+			"page": 96,
+			"size": [
+				"M"
+			],
+			"type": "monstrosity",
+			"alignment": [
+				"C",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"{@item studded leather armor|PHB|studded leather}",
+						"{@item shield|PHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 66,
+				"formula": "12d8 + 12"
+			},
+			"speed": {
+				"walk": {
+					"number": 30,
+					"condition": "(or 10 ft. if missing a leg)"
+				}
+			},
+			"str": 12,
+			"dex": 15,
+			"con": 13,
+			"int": 15,
+			"wis": 7,
+			"cha": 18,
+			"save": {
+				"con": "+3",
+				"wis": "+0"
+			},
+			"skill": {
+				"deception": "+6",
+				"insight": "+0",
+				"persuasion": "+6"
+			},
+			"passive": 8,
+			"resist": [
+				"necrotic",
+				"radiant"
+			],
+			"vulnerable": [
+				"psychic"
+			],
+			"conditionImmune": [
+				"charmed",
+				"frightened"
+			],
+			"languages": [
+				"Celestial",
+				"Infernal",
+				"Valiki"
+			],
+			"cr": "4",
+			"trait": [
+				{
+					"name": "Bloody Inspiration",
+					"entries": [
+						"As a bonus action, Gro can inspire an ally within 30 feet to an enraged state of bloodlust for one minute. These followers gain 5 temporary hp, resistance to bludgeoning, piercing, and slashing damage, and vulnerability to psychic damage. All attacks made by Gro's followers are reckless, gaining advantage to hit enemies but granting enemies advantage on attacks against them."
+					]
+				},
+				{
+					"name": "Resolute Followers",
+					"entries": [
+						"Allies of Gro within 60 feet of her have advantage on Charisma and Wisdom saving throws."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Mace",
+					"entries": [
+						"{@atk mw} {@hit 3} to hit, reach 5 ft., one target. {@h}4 ({@damage 1d6 + 1}) bludgeoning damage."
+					]
+				},
+				{
+					"name": "Rage Bomb (2/Day)",
+					"entries": [
+						"As a bonus action, Gro can infuse one of her bloodbonded followers who is under the effects of Bloody Inspiration with a fatal fury. This magic causes the follower to foam bloodily at the mouth. If the follower is not slain before the start of the bloodbonded's next turn, the follower dies and explodes in a shower of superheated blood. Creatures within 10 feet must make a {@dc 14} Dexterity saving throw, taking 12 ({@damage 2d8 + 3}) fire damage on a failure and taking half damage on a success."
+					]
+				},
+				{
+					"name": "Blood Boil",
+					"entries": [
+						"Gro targets a creature she can see within 60 feet and utters words of madness. The target must succeed on a {@dc 14} Constitution saving throw or take 9 ({@damage 2d8}) fire damage as its blood superheats. Gro must be able to speak to use this ability."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Loyal Followers",
+					"entries": [
+						"When Gro would take damage from a melee or ranged attack she can see that targets only her, she can use her reaction to call on one of her followers within 5 feet to take the damage instead."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://i.imgur.com/f1WPzog.png"
+			},
+			"attachedItems": [
+				"mace|phb"
+			],
+			"languageTags": [
+				"CE",
+				"I"
+			],
+			"damageTags": [
+				"B",
+				"F"
+			],
+			"miscTags": [
+				"MLW",
+				"MW"
+			],
+			"savingThrowForced": [
+				"constitution",
+				"dexterity"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
+		},
+		{
+			"name": "Archduchess Maelfa Erlekind",
+			"source": "GHSoS",
+			"page": 88,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"human"
+				]
+			},
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				12,
+				{
+					"ac": 15,
+					"condition": "with {@spell mage armor}",
+					"braces": true
+				}
+			],
+			"hp": {
+				"average": 60,
+				"formula": "10d10 + 5"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 9,
+			"dex": 14,
+			"con": 11,
+			"int": 17,
+			"wis": 12,
+			"cha": 11,
+			"save": {
+				"int": "+6",
+				"wis": "+4"
+			},
+			"skill": {
+				"arcana": "+6",
+				"history": "+6"
+			},
+			"passive": 11,
+			"languages": [
+				"any four languages"
+			],
+			"cr": "6",
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"The mage is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save {@dc 14}, {@hit 6} to hit with spell attacks). The mage has the following wizard spells prepared:"
+					],
+					"spells": {
+						"0": {
+							"spells": [
+								"{@spell fire bolt}",
+								"{@spell light}",
+								"{@spell mage hand}",
+								"{@spell prestidigitation}"
+							]
+						},
+						"1": {
+							"slots": 4,
+							"spells": [
+								"{@spell detect magic}",
+								"{@spell mage armor}",
+								"{@spell magic missile}",
+								"{@spell shield}"
+							]
+						},
+						"2": {
+							"slots": 3,
+							"spells": [
+								"{@spell misty step}",
+								"{@spell suggestion}"
+							]
+						},
+						"3": {
+							"slots": 3,
+							"spells": [
+								"{@spell counterspell}",
+								"{@spell fireball}",
+								"{@spell fly}"
+							]
+						},
+						"4": {
+							"slots": 3,
+							"spells": [
+								"{@spell greater invisibility}",
+								"{@spell ice storm}"
+							]
+						},
+						"5": {
+							"slots": 1,
+							"spells": [
+								"{@spell cone of cold}"
+							]
+						}
+					},
+					"ability": "int"
+				}
+			],
+			"action": [
+				{
+					"name": "Dagger",
+					"entries": [
+						"{@atk mw,rw} {@hit 5} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}4 ({@damage 1d4 + 2}) piercing damage."
+					]
+				}
+			],
+			"variant": [
+				{
+					"type": "variant",
+					"name": "Familiars",
+					"entries": [
+						"Any spellcaster that can cast the {@spell find familiar} spell (such as an archmage or mage) is likely to have a familiar. The familiar can be one of the creatures described in the spell (see the Player's Handbook) or some other Tiny monster, such as a {@creature crawling claw}, {@creature imp}, {@creature pseudodragon}, or {@creature quasit}."
+					]
+				}
+			],
+			"environment": [
+				"urban"
+			],
+			"soundClip": {
+				"type": "internal",
+				"path": "bestiary/mage.opus"
+			},
+			"attachedItems": [
+				"dagger|phb"
+			],
+			"languageTags": [
+				"X"
+			],
+			"damageTags": [
+				"P"
+			],
+			"damageTagsSpell": [
+				"B",
+				"C",
+				"F",
+				"O"
+			],
+			"spellcastingTags": [
+				"CW"
+			],
+			"miscTags": [
+				"MLW",
+				"MW",
+				"RW",
+				"THW"
+			],
+			"savingThrowForcedSpell": [
+				"constitution",
+				"dexterity",
+				"wisdom"
+			],
+			"hasToken": true,
+			"hasFluff": true,
+			"_versions": [
+				{
+					"name": "Mage (Familiar)",
+					"source": "MM",
+					"_mod": {
+						"_": {
+							"mode": "addSpells",
+							"spells": {
+								"1": {
+									"spells": [
+										"{@spell find familiar} (one of the creatures described in the spell or some other Tiny monster, such as a {@creature crawling claw}, {@creature imp}, {@creature pseudodragon}, or {@creature quasit})"
+									]
+								}
+							}
+						}
+					},
+					"variant": null
+				}
+			]
+		}
+	],
+	"feat": [],
+	"spell": []
+}

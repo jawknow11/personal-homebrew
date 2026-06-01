@@ -1,0 +1,991 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "JKN02Omni",
+				"abbreviation": "JKN02",
+				"full": "JKN-02 Omniverse DMG",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			},
+			{
+				"json": "JKN05-2",
+				"abbreviation": "JKN05-2",
+				"full": "JKN-05 Omniverse 2",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			},
+			{
+				"json": "JCCDMG1",
+				"abbreviation": "JKN-01",
+				"full": "Jono's Colossal Campaign, DMG 1",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"item": [
+		{
+			"name": "Agate Ring of the Order",
+			"source": "JKN02Omni",
+			"page": 592,
+			"rarity": "legendary",
+			"wondrous": true,
+			"entries": [
+				"You gain one Luck Point each day, as the Lucky feat."
+			]
+		},
+		{
+			"name": "Amber Ring of the Order",
+			"source": "JKN02Omni",
+			"page": 592,
+			"resist": [
+				"lightning"
+			],
+			"rarity": "very rare",
+			"wondrous": true,
+			"entries": [
+				"You can cast the Jolt cantrip while wearing this ring. You are Resistant to Lightning damage."
+			]
+		},
+		{
+			"name": "Amethyst Ring of the Order",
+			"source": "JKN02Omni",
+			"page": 592,
+			"rarity": "legendary",
+			"wondrous": true,
+			"entries": [
+				"At the beginning of each turn while in combat, if you are not {@condition Unconscious|XPHB} you regain {@dice 1d3} HP."
+			]
+		},
+		{
+			"name": "Aquamarine Pendant of the Order",
+			"source": "JKN02Omni",
+			"page": 592,
+			"rarity": "very rare",
+			"wondrous": true,
+			"entries": [
+				"You can breathe underwater."
+			]
+		},
+		{
+			"name": "Catseye Ring of the Order",
+			"source": "JKN02Omni",
+			"page": 592,
+			"rarity": "very rare",
+			"wondrous": true,
+			"entries": [
+				"You have {@sense Darkvision}. Your {@sense Darkvision} is operative as far as your normal vision."
+			]
+		},
+		{
+			"name": "Chromium Ring of the Order",
+			"source": "JKN02Omni",
+			"page": 592,
+			"resist": [
+				"poison"
+			],
+			"rarity": "very rare",
+			"wondrous": true,
+			"entries": [
+				"You are Resistant to Poison damage. You can activate the ring with a command word to cast {@quickref Vision and Light||2||bright light} over a radius of 15 ft., and {@quickref Vision and Light||2||dim light} for an additional 15 ft."
+			]
+		},
+		{
+			"name": "Diamond Ring of the Order",
+			"source": "JKN02Omni",
+			"page": 592,
+			"immune": [
+				"poison"
+			],
+			"rarity": "legendary",
+			"wondrous": true,
+			"entries": [
+				"You can cast {@spell Cure Wounds} at will. You are Immune to Poison damage."
+			],
+			"attachedSpells": [
+				"cure wounds"
+			]
+		},
+		{
+			"name": "Garnet Ring of the Order",
+			"source": "JKN02Omni",
+			"page": 592,
+			"rarity": "very rare",
+			"wondrous": true,
+			"bonusWeapon": "+1",
+			"entries": [
+				"You have a +1 bonus on attack and damage rolls."
+			]
+		},
+		{
+			"name": "Jade Pendant of the Order",
+			"source": "JKN02Omni",
+			"page": 592,
+			"rarity": "legendary",
+			"wondrous": true,
+			"entries": [
+				"Immune to Poison damage and the {@condition Poisoned|XPHB} condition."
+			]
+		},
+		{
+			"name": "Opal Ring of the Order",
+			"source": "JKN02Omni",
+			"page": 592,
+			"rarity": "legendary",
+			"wondrous": true,
+			"bonusSavingThrow": "+1",
+			"entries": [
+				"You have a +1 bonus to spell save DC, spell damage, and saving throws against spells and magical effects."
+			]
+		},
+		{
+			"name": "Ruby Ring of the Order",
+			"source": "JKN02Omni",
+			"page": 592,
+			"rarity": "very rare",
+			"wondrous": true,
+			"entries": [
+				"Once per day you can use the Rogue ability Uncanny Dodge. When you are reduced to 0 HP, roll {@dice 1d3}. On a 3, you are immediately Stabilized."
+			]
+		},
+		{
+			"name": "Sapphire Ring of the Order",
+			"source": "JKN02Omni",
+			"page": 592,
+			"rarity": "very rare",
+			"wondrous": true,
+			"entries": [
+				"You gain a Fly speed of 20. Once per rest, you can use your Reaction to impose Disadvantage on a ranged attack roll against you."
+			]
+		}
+	],
+	"monster": [],
+	"feat": [
+		{
+			"name": "Circle of Danu - Aspirant",
+			"source": "JKN05-2",
+			"page": 18,
+			"entries": [
+				"Affiliation feat. You gain the following benefits.",
+				"You gain a +1 bonus to {@skill Nature}."
+			]
+		},
+		{
+			"name": "Circle of Danu - Watcher",
+			"source": "JKN05-2",
+			"page": 18,
+			"entries": [
+				"Affiliation feat. You gain the following benefits.",
+				"You gain a +1 bonus to Passive Perception, Passive Investigation, and Passive Insight."
+			]
+		},
+		{
+			"name": "Circle of Danu - Druid",
+			"source": "JKN05-2",
+			"page": 18,
+			"entries": [
+				"Affiliation feat. You gain the following benefits.",
+				"Once per day, you can cast any spell from the Druid list, so long as you have the ability to cast at least one spell of that level, without using a spell slot or components."
+			]
+		}
+	],
+	"spell": [
+		{
+			"name": "Blade Brothers",
+			"source": "JCCDMG1",
+			"page": 16,
+			"level": 2,
+			"school": "A",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 2
+					}
+				}
+			],
+			"entries": [
+				"You reach out and touch two creatures, forming a sparkling tether of multicolored light between them, visible only to you and to them. When one target of the spell attempts a saving throw, both targets can roll and apply the more favorable result. If both saving throws fail, both creatures suffer the consequences of a failed save. The effect ends if the creatures move more than 120 ft. away from each other."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Artificer",
+						"source": "TCE"
+					},
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Warlock",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Hexblade",
+							"shortName": "Hexblade",
+							"source": "XGE"
+						}
+					}
+				]
+			},
+			"feats": [
+				{
+					"name": "Adept of the White Robes",
+					"source": "DSotDQ"
+				}
+			]
+		},
+		{
+			"name": "Blowback",
+			"source": "JCCDMG1",
+			"page": 17,
+			"level": 1,
+			"school": "E",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"You compel a creature to attack itself with its highest-damage attack unless it succeeds on a Wisdom saving throw. On a failure, also forfeits its next Action."
+			],
+			"savingThrow": [
+				"wisdom"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "PHB"
+					},
+					{
+						"name": "Druid",
+						"source": "PHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "PHB"
+					},
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					}
+				]
+			},
+			"feats": [
+				{
+					"name": "Aberrant Dragonmark",
+					"source": "EFA"
+				},
+				{
+					"name": "Boon of Siberys",
+					"source": "EFA"
+				},
+				{
+					"name": "Aberrant Dragonmark",
+					"source": "ERLW"
+				},
+				{
+					"name": "Divinely Favored",
+					"source": "DSotDQ"
+				},
+				{
+					"name": "Fey Touched",
+					"source": "TCE"
+				},
+				{
+					"name": "Fey-Touched",
+					"source": "XPHB"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "XPHB"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "PHB"
+				},
+				{
+					"name": "Strixhaven Initiate",
+					"source": "SCC"
+				},
+				{
+					"name": "Vampire Touched",
+					"source": "ABH"
+				}
+			]
+		},
+		{
+			"name": "Dance of the Unicorn",
+			"source": "JCCDMG1",
+			"page": 17,
+			"level": 2,
+			"school": "A",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "radius",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "permanent",
+					"ends": [
+						"dispel"
+					]
+				}
+			],
+			"entries": [
+				"Whirling your pointed finger through a complex gesture, you create a cool and fresh mist that cleanses the air, washing it clean of nonmagical smoke, dust, and poisons. Everything within the mist has a +4 bonus on saving throws against gas effects and spells. The cloud of mist leaves everything within its area damp."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Druid",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					}
+				]
+			},
+			"feats": [
+				{
+					"name": "Adept of the White Robes",
+					"source": "DSotDQ"
+				}
+			]
+		},
+		{
+			"name": "Flameproof",
+			"source": "JCCDMG1",
+			"page": 17,
+			"level": 2,
+			"school": "A",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "a bit of candlewax"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "round",
+						"amount": 9
+					}
+				}
+			],
+			"entries": [
+				"You render a creature or object you can touch (or yourself) immune to Fire damage for the duration."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Druid",
+						"source": "PHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "PHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Abjurer",
+							"shortName": "Abjurer",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					}
+				]
+			},
+			"miscTags": [
+				"OBJ"
+			],
+			"feats": [
+				{
+					"name": "Adept of the White Robes",
+					"source": "DSotDQ"
+				},
+				{
+					"name": "Boon of Siberys",
+					"source": "EFA"
+				}
+			]
+		},
+		{
+			"name": "Magic Circle Against Chaos, Evil, Good, or Law",
+			"source": "JCCDMG1",
+			"page": 17,
+			"level": 2,
+			"school": "A",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 10
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "powdered silver"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 30
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"You create a 10-ft.-radius, 20-ft.-tall cylinder of magic centered on a point on the ground that you can see. All creatures of your choice within the area are protected against creatures of an alignment of your choice.",
+				"Creatures of the chosen alignment have Disadvantage on attack rolls against the target. The target also can't be {@condition Charmed|XPHB}, {@condition Frightened|XPHB}, or Possessed by them. A creature of the chosen alignment cannot enter the area unless it makes a Wisdom save.",
+				"If a target is already {@condition Charmed|XPHB}, {@condition Frightened|XPHB}, or possessed by such a creature, the target has Advantage on any new saving throw against the relevant effect or effects, and immediately makes a saving throw against the relevant effect or effects. You and your allies inside the circle get a +2 bonus to AC and saving throws against creatures of the chosen alignment.",
+				"When you cast this spell, you can elect to cause its magic to operate in the reverse direction, preventing creatures of the chosen alignment from leaving the area and conferring the benefits of the spell on those outside the circle (within 10 ft.)",
+				"If you cast this spell with a higher level spell slot, it lasts an additional 10 minutes for each level above 2nd."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Druid",
+						"source": "PHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Abjurer",
+							"shortName": "Abjurer",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Illrigger",
+							"source": "IllriggerRevised"
+						},
+						"subclass": {
+							"name": "Architect of Ruin",
+							"shortName": "Architect of Ruin",
+							"source": "IllriggerRevised"
+						}
+					},
+					{
+						"class": {
+							"name": "Monster Hunter",
+							"source": "GrimHollowPG24"
+						},
+						"subclass": {
+							"name": "Occultist Guild",
+							"shortName": "Occultist Guild",
+							"source": "GrimHollowPG24"
+						}
+					}
+				]
+			},
+			"conditionInflict": [
+				"charmed",
+				"frightened"
+			],
+			"miscTags": [
+				"ADV",
+				"MAC",
+				"SGT"
+			],
+			"feats": [
+				{
+					"name": "Adept of the White Robes",
+					"source": "DSotDQ"
+				},
+				{
+					"name": "Boon of Siberys",
+					"source": "EFA"
+				}
+			],
+			"meta": {
+				"ritual": true
+			}
+		}
+	]
+}

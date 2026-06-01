@@ -1,0 +1,321 @@
+{
+	"siteVersion": "2.28.0",
+	"background": [
+		{
+			"name": "Pirawa",
+			"source": "JKN05",
+			"page": 1,
+			"feats": [
+				{
+					"drow high magic|XGE": true,
+					"elemental adept|phb": true,
+					"fey teleportation|XGE": true,
+					"magic initiate|phb": true,
+					"martial adept|phb": true,
+					"tough|phb": true,
+					"spellfire spark|frhof": true
+				}
+			],
+			"spells": [
+				{
+					"find familiar|xphb": true,
+					"mage hand|xphb": true,
+					"message|xphb": true,
+					"ray of frost|xphb": true
+				}
+			],
+			"ability": [
+				{
+					"con": 1
+				}
+			],
+			"skillProficiencies": [
+				{
+					"deception": true,
+					"insight": true,
+					"religion": true
+				}
+			],
+			"languageProficiencies": [
+				{
+					"Abyssal": true,
+					"Celestial": true,
+					"Gith": true,
+					"anyStandard": 1
+				}
+			],
+			"toolProficiencies": [
+				{
+					"disguise kit": true,
+					"anyGamingSet": 1
+				}
+			],
+			"startingEquipment": [
+				{
+					"_": [
+						"monster hunter's pack|vrgr",
+						"disguise kit|phb",
+						"orc stone|idrotf",
+						"fine clothes|phb",
+						"signet ring|phb",
+						{
+							"special": "scroll of pedigree"
+						},
+						{
+							"special": "purse",
+							"containsValue": 2500
+						}
+					]
+				}
+			],
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"type": "item",
+							"name": "Ability Score:",
+							"entry": "Constitution"
+						},
+						{
+							"type": "item",
+							"name": "Feats:",
+							"entry": "{@feat Drow High Magic|XGE}, {@feat Elemental Adept|PHB}, {@feat Fey Teleportation|XGE}, {@feat Magic Initiate|PHB}, {@feat Martial Adept|PHB}, {@feat Tough|PHB}, {@feat Spellfire Spark|FRHoF}"
+						},
+						{
+							"type": "item",
+							"name": "Spells:",
+							"entry": "{@spell Find Familiar}, {@spell Mage Hand}, {@spell Message}, {@spell Ray of Frost}"
+						},
+						{
+							"type": "item",
+							"name": "Skill Proficiencies:",
+							"entry": "{@skill Deception}, {@skill Insight}, {@skill Religion}"
+						},
+						{
+							"type": "item",
+							"name": "Tool Proficiencies:",
+							"entry": "{@item Disguise kit|phb}, One type of {@filter gaming set|items|source=phb|miscellaneous=mundane|type=gaming set}"
+						},
+						{
+							"type": "item",
+							"name": "Languages:",
+							"entry": "{@language Abyssal}, {@language Celestial}, {@language Gith}, and one of your choice"
+						},
+						{
+							"type": "item",
+							"name": "Equipment:",
+							"entry": "{@item Monster hunter's pack|VRGR} (containing a {@item chest|PHB}, a {@item crowbar|PHB}, a {@item hammer|PHB}, three wooden stakes, a {@item holy symbol|PHB}, a {@item Holy Water (flask)|PHB|flask of holy water}, a {@item Manacles|PHB|set of manacles}, a {@item steel mirror|PHB}, a {@item Oil (flask)|PHB|flask of oil}, a {@item tinderbox|PHB}, and 3 {@item Torch|PHB|torches}), {@item Disguise kit|phb}, {@item fine clothes|phb}, a {@item signet ring|phb}, a scroll of pedigree, an {@item orc stone|idrotf}, and a purse containing 25 gp"
+						}
+					]
+				},
+				{
+					"name": "Feature: Adept Linguist",
+					"type": "entries",
+					"entries": [
+						"You can communicate with humanoids who don't speak any language you know. You must observe the humanoids interacting with one another for at least 1 day, after which you learn a handful of important words, expressions, and gestures - enough to communicate on a rudimentary level."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Chance Encounter",
+					"type": "entries",
+					"entries": [
+						"You saved a pseudodragon from being eaten by a giant spider in a dark forest. The {@creature pseudodragon} now loyally follows you wherever you go, even if you'd rather it stay hidden. It is controlled by the DM but obeys your commands if treated well."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Dark Dreams",
+					"type": "entries",
+					"entries": [
+						"You were visited by a demon lord in a dream. You awakened knowing the {@spell find familiar} spell and are now able to cast it as a ritual, but your familiar always takes the form of a {@creature quasit}."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Elemental Power",
+					"type": "entries",
+					"entries": [
+						"You were lost in the wilderness when a terrible snowstorm nearly killed you. When you awoke, you were gravely wounded, but felt a strange power within you. You have the ability to cast {@spell Ray of Frost} using Constitution as the spellcasting ability."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Elvish Spirit",
+					"type": "entries",
+					"entries": [
+						"If you meditate for at least 4 hours, you can reduce your {@condition exhaustion} level by 1 and regain all lost hit points. You cannot use this virtue if you've had a long rest within the last 24 hours, or if you have 0 hit points. Once you use this virtue, you cannot use it again until you finish a long rest."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Heart of Darkness",
+					"type": "entries",
+					"entries": [
+						"Those who look into your eyes can see that you have faced unimaginable horror and that you are no stranger to darkness. Though they might fear you, commoners will extend you every courtesy and do their utmost to help you. Unless you have shown yourself to be a danger to them, they will even take up arms to fight alongside you, should you find yourself facing an enemy alone."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Living Shadow",
+					"type": "entries",
+					"entries": [
+						"The shadow you cast is animate and ever-present, even when lighting conditions would otherwise prevent it. Your shadow occasionally moves out of sync with you. Sometimes it appears to be undertaking random but mundane tasks, while at other times it acts out your darker impulses, threatening or even attacking other shadows. Your shadow fiddles with or occasionally breaks Tiny, nonmagical objects. With effort, you can bend this shadow puppetry to your will.",
+						"Your {@spell mage hand} appears as the shadow of a hand."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Living Shadow Strike",
+					"type": "entries",
+					"entries": [
+						"When you make a melee attack roll, you can increase your reach for that attack by 10 feet. Your shadow stretches and delivers the attack as if it were you. You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Living Tattoo",
+					"type": "entries",
+					"entries": [
+						"A symbiotic being resides within your body along with you: a sentient magical tattoo, drawn in ink laced with laethen. It relies on you for survival, offers you knowledge and other assistance. The symbiote has its own personality and agenda: seeks to experience new sensations, the more bizarre the better. If you ignore the symbiote's desires, it might strive to interfere with you.",
+						"There is no way to be rid of the symbiote. Even if you go to drastic lengths, such as severing the part of your body where the symbiote resides, it reappears on your body in another location at the next midnight.",
+						"The tattoo has Intelligence, Wisdom, and Charisma scores. The DM sets the symbiote's abilities or determines them randomly (roll 4d6 for each score, ignoring the lowest roll and totaling the rest). The symbiote can see and hear using your senses."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Living Tattoo Symbiosis",
+					"type": "entries",
+					"entries": [
+						"Your symbiote has a vested interest in your survival and takes steps to ensure it. When you fail a saving throw, you can choose to have your symbiote expend one of your Hit Dice to roll it and add the number rolled to the saving throw, potentially turning the failure into a success. If it uses this feature on a death saving throw, you succeed on the save and regain 1 hit point regardless of the number rolled on the {@dice d20}.",
+						"Once you succeed on a saving throw due to this trait, the symbiote can't use it again until you finish a long rest."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Noble Confidence",
+					"type": "entries",
+					"entries": [
+						"During a short rest you can give an inspiring pep talk to a number of allies equal to your proficiency bonus. Once in the next 8 hours, each of those allies can roll {@dice 1d4} and add it to the result of a single attack roll, ability check, or saving throw."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Ominous Will",
+					"type": "entries",
+					"entries": [
+						"Immediately after you make an attack roll, an ability check, or a saving throw and roll a 1 on the {@dice d20}, your shadow exerts a will of its own and might assist or hinder you or those around you. The next time you or a creature within 30 feet of you that you can see makes an attack roll, an ability check, or a saving throw, roll a {@dice d4}. If the number is odd, reduce the total by the number rolled. If the number is even, increase the total by the number rolled. Once this effect occurs, it can't happen again until you finish a short or long rest."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Owlbear Whisperer",
+					"type": "entries",
+					"entries": [
+						"Owlbears are predisposed to like you. If you are within 10 feet of an owlbear, you can use an action to make a DC 10 Charisma (Animal Handling) check. On a success, you change the owlbear's attitude toward you from hostile to indifferent or from indifferent to friendly."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Retainers",
+					"type": "entries",
+					"entries": [
+						"You have the service of three retainers loyal to your family. These retainers can be attendants or messengers, and one might be a majordomo. Your retainers are commoners who can perform mundane tasks for you, but they do not fight for you, will not follow you into obviously dangerous areas (such as dungeons), and will leave if they are frequently endangered or abused."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Spirit Whispers",
+					"type": "entries",
+					"entries": [
+						"You are haunted by an alien intelligence, the unkillable seed planted within you by your former captors that not even the laethen could extinguish. When you cast the message cantrip, the messages are delivered in a strange, hostile voice rather than yours."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Sudden Cacophony",
+					"type": "entries",
+					"entries": [
+						"When you are hit by an attack roll, you can use your reaction to channel your haunting spirits, letting their voices howl through you. If the attacker isn't {@condition deafened}, add your proficiency bonus to your AC against that attack, potentially causing it to miss. Once this trait causes an attack to miss, you can't use the trait again until you finish a long rest."
+					],
+					"data": {
+						"isFeature": true
+					}
+				},
+				{
+					"name": "Feature: Voices From Beyond",
+					"type": "entries",
+					"entries": [
+						"Immediately after you make an attack roll, an ability check, or a saving throw and roll a 1 on the {@dice d20}, the haunting voices grow too loud to ignore. Roll on the Voices from Beyond table to determine the effect of these voices. Once one of these effects occurs, none of these haunting voices manifest again until you finish a short or long rest.",
+						{
+							"type": "table",
+							"caption": "Voices from Beyond",
+							"colLabels": [
+								"d4",
+								"Effect"
+							],
+							"colStyles": [
+								"col-2 text-center",
+								"col-10"
+							],
+							"rows": [
+								[
+									"1",
+									"You have disadvantage on the next attack roll, ability check, or saving throw you make."
+								],
+								[
+									"2",
+									"You are {@condition deafened} by the voices for 1 minute."
+								],
+								[
+									"3",
+									"You are {@condition frightened} of the creature closest to you, other than yourself, until the end of your next turn. If multiple creatures are closest, the DM chooses which creature you are {@condition frightened} of."
+								],
+								[
+									"4",
+									"Within the next 10 minutes, you can ask your spirits about the results of a specific course of action that you plan to take within the next 30 minutes. You can receive an omen as if you had cast the {@spell augury} spell. The omen manifests as whisperings from your spirits perceptible only to you."
+								]
+							]
+						}
+					],
+					"data": {
+						"isFeature": true
+					}
+				}
+			],
+			"hasFluff": true
+		}
+	]
+}

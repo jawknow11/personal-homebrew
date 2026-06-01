@@ -1,0 +1,463 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "JKN01",
+				"abbreviation": "JKN01",
+				"full": "JKN01",
+				"version": "1",
+				"authors": [
+					"Jono"
+				],
+				"convertedBy": [
+					"Jono"
+				]
+			}
+		]
+	},
+	"feat": [
+		{
+			"name": "Armor of the Watching Master 2pc bonus",
+			"source": "JKN01",
+			"page": 104,
+			"entries": [
+				"Item Set feat.",
+				"While wearing at least two pieces of this set, you gain a +2 bonus to {@variantrule Initiative|XPHB}."
+			]
+		},
+		{
+			"name": "Armor of the Watching Master 4pc bonus",
+			"source": "JKN01",
+			"page": 104,
+			"entries": [
+				"Item Set feat.",
+				"While wearing at least two pieces of this set, you gain a +3 bonus to {@skill Perception|XPHB}. Once per day, you can speak the command word to gain the effect of the {@spell See Invisibility|XPHB} spell for three minutes."
+			]
+		},
+		{
+			"name": "Armor of the Watching Master",
+			"source": "JKN01",
+			"page": 104,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"Those who wear this armor know what it is to command, to see the battlefield with unnatural sight. The first set of this armor belonged to a powerful elf paladin who returned from planar travel wearing it. She founded an organization devoted to guardianship and order, and sets of the armor became standard issue for the highest-ranking members.",
+						"The organization, called the Watchful Eyes, collapsed in internal strife a century ago, as more and more of the paladins turned from their oaths and fell into darkness. Stories persist that the founder of the organization was the first to fall from grace, and that she returned from the planes tainted by evil. The stories don't say how she managed to hide this from other members of the Watchful Eyes or why she founded the group, but supposedly the dark side of the Watchful Eyes persists as a cult of blackguards who wear pieces of the armor as a sign of their devotion to evil.",
+						"When all four pieces of the armor are worn, the staring eyes marking each item appear to come to life, becoming bloodshot, yellow-pupiled orbs that look around of their own accord."
+					]
+				}
+			]
+		},
+		{
+			"name": "Array of the Manticore",
+			"source": "JKN01",
+			"page": 104,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"This striking set of magic items grants you the freedom of the skies and the power to wreak havoc from above. Crafted in honor of its namesake creature, this panoply is tailored for the individual who fights in the air or fights airborne foes, bestowing the ferocity of a manticore and its fearsome sting. A hobgoblin sorcerer crafted this armor for his favorite bugbear bodyguard. This bugbear rode a tamed manticore into battle, and it seemed fitting to the hobgoblin to reward his servant's skill and bravery with a tribute to his ferocity.",
+						"A group of humans and halflings attacked the goblinoid stronghold. The goblins were defeated, but only after many of the invaders died from the javelins and spikes cast down upon them from the air. The few survivors divided up the array of the manticore among themselves, not understanding the power the items held when worn together."
+					]
+				}
+			]
+		},
+		{
+			"name": "Garb of the Hunting Cat",
+			"source": "JKN01",
+			"page": 104,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"Although made of mere steel and skin, this raiment presents a powerful combination of abilities that makes any wearer a deadly predator: the rending claws, incredible stealth, and hunting ability of a tiger. The Garb of the Hunting Cat first came to light due to a number of shocking attacks upon human and elf settlements. The countryside was terrorized by strange, tigerlike people who would slaughter whole villages. The creatures were difficult to track and, when overmatched, vanished into thin air. When at last one was killed, the victors discovered not a monster but a man. The attackers were members of a cult of rakshasa worshipers. Each of the cultists was outfitted with the Garb of the Hunting Cat, and participating in a \"hunt\" against other humanoids was a necessary part of the rite of passage to receive a set. Most of the sets ended up in the hands of those who survived cultist assaults and were later sold.",
+						"The raksasha at the center of the cult was confronted, but it escaped and is believed to still be alive. Many of those who have collected an entire set of this armor have died by the claws of some kind of animal. Stories abound of hunting trips gone wrong, supposedly domesticated beasts going wild, and even of terrible bloody deaths behind locked doors that no animal should be able to penetrate. The common thread through all these stories is that the death occurred when the owner of the garb was not wearing it. If the rakshasa is at fault, as many suspect, its motives remain a mystery because the pieces are always left behind with the body of their owner.",
+						"When wearing the entire Garb of the Hunting Cat, the fur on the various items appears to be that of a living creature, making you appear something like a bestial rakshasa or weretiger. But there are rumors of a fourth piece, given to but a few of the cultists, with a power even more terrible than those granted by the armor."
+					]
+				}
+			]
+		},
+		{
+			"name": "Garb of the Hunting Cat 2pc bonus",
+			"source": "JKN01",
+			"page": 104,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"If you hit a creature with two melee attacks in a single turn while wearing two pieces of this set, the second deals{@damage  + 3d6} bonus damage."
+					]
+				}
+			]
+		},
+		{
+			"name": "Garb of the Hunting Cat 3pc bonus",
+			"source": "JKN01",
+			"page": 104,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"While wearing three pieces of this set, once per day you can cast {@spell Invisibility|XPHB} on yourself as a {@variantrule Bonus Action|XPHB} without using a spell slot."
+					]
+				}
+			]
+		},
+		{
+			"name": "Garb of the Hunting Cat 4pc bonus",
+			"source": "JKN01",
+			"page": 104,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"You have acquired the rare fourth piece of the Garb. A limited and controlled form of weretiger lycanthropy is conferred upon you while you wear the entire set. You gain the shapeshifting abilities of a {@creature Weretiger|srd}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Instruments of the Blood Gift",
+			"source": "JKN01",
+			"page": 10,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"The instruments of the blood gift were created by a sorcerer to free himself from the tyranny of a mysterious group called the Wizards of the Pure. The Pure despised all those who came by their magic from birth, equating such gifts with devilish pacts and demonic corruption. The Pure spoke of the dangers of uncontrolled magical ability.",
+						"The Pure sent out agents to secretly round up sorcerers and other innate casters. Across many lands, sorcerers of power great and small went missing. The captives found themselves within the confines of a dead zone where magic of any kind was suppressed. There they were warehoused, without explanation and without hope of release. The Wizards of the Pure hoped that they could kill a creature's talent for sorcery if the flame was doused long enough-or brutally enough. Fortunately for the captives, one among them possessed particular talent. In his dreams, he discovered salvation in the power of his blood. Even within the dead magic zone, he could use blood magic to blast himself and his fellow prisoners free. Unprepared for this, the Pure saw their power base destroyed and their order broken.",
+						"A scattering of surviving members of the Pure still lurk in cities and villages. Now and then, one or more of them, working alone or in temporary alliance, still murder a passing sorcerer out of rage at the splintering of their cabal. Knowing this, Palamandius crafted a set of item powered by the same sacrifice of blood that aided his escape.",
+						"When you wear two Instruments of the Blood Gift, your eyes take on a reddish tint and your skin becomes faintly ruddy. When wearing all three parts, your eyes smolder with liquid fire and your skin flushes with empowered blood."
+					]
+				}
+			]
+		},
+		{
+			"name": "Raiment of the Four",
+			"source": "JKN01",
+			"page": 10,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"This is raiment powered by the four cornerstones of the world: earth, sky, sea, and sun. The more of it you don, the more you become attuned with reality itself, even gaining a measure of control over it. It was created by a charismatic druid named Alain after he had a vision of how to better protect his village, Ra'anan. He traveled to the four corners of the world to gather the necessary components. Once constructed, the raiment aided Alain in his exploits, which eventually took him far beyond Ra'anan. He traveled the multiverse, never returning home.",
+						"Alain's spirit is said to be drawn to pieces of the raiment. If all four pieces are brought together, Alain's spirit can communicate with the wearer, imparting secrets of the multiverse. The orc shaman Grotarb the Sly once wore the raiment, but only briefly. The orcs of his tribe heard strange cries in the night from the shaman's private cavern. The next day, they found the drowned, burned, and partly dismembered body of their shaman."
+					]
+				}
+			]
+		},
+		{
+			"name": "Raiment of the Four 2pc bonus",
+			"source": "JKN01",
+			"page": 104,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"You gain {@variantrule Resistance|XPHB} to Cold damage."
+					]
+				}
+			]
+		},
+		{
+			"name": "Raiment of the Four 3pc bonus",
+			"source": "JKN01",
+			"page": 11,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"You gain {@variantrule Resistance|XPHB} to Lightning damage."
+					]
+				}
+			]
+		},
+		{
+			"name": "Raiment of the Four 4pc bonus",
+			"source": "JKN01",
+			"page": 11,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"You gain {@variantrule Resistance|XPHB} to Fire damage. Once per day, you can ask four questions of the spirit of Alain, as the {@spell Commune|SRD} spell, but you lose the Resistances granted by the raiment until your next Long Rest."
+					]
+				}
+			]
+		},
+		{
+			"name": "Raiment of the Stormwalker",
+			"source": "JKN01",
+			"page": 11,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"The Stormwalker was a half-orc druid. Unwelcome in the societies of both parents, he learned to live in the wilderness. The seasons were his teachers, and the beasts his family. The half-orc brought the rains to wash away his father's village and a lightning strike to consume his mother's home. Then he took the storm as his symbol and came to be known as the Stormwalker.",
+						"The Stormwalker was killed by his human half-sister to avenge their mother. She in turn was killed in vengeance by the Stormwalker's orc father, who had survived his son's attack and desired the power of his son's creations. As this cycle of revenge killings continued between the Stormwalker's followers and both sides of his family, the secrets of the raiment were lost. An inescapable vortex of vengeance seems to follow those who wear the whole raiment. No curse can be detected on the items, but putting on the whole raiment always seems a harbinger of trouble to come.",
+						"If you Wild Shape while wearing the raiment, all equipment shapeshifts with you and its benefits (both individually and as sets) continue to function as normal."
+					]
+				}
+			]
+		},
+		{
+			"name": "Raiment of the Stormwalker 2pc bonus",
+			"source": "JKN01",
+			"page": 12,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While wearing two pieces of this set, you can cast {@spell Fog Cloud|XPHB} without expending a spell slot once per {@variantrule Short Rest|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Raiment of the Stormwalker 3pc bonus",
+			"source": "JKN01",
+			"page": 12,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While wearing three pieces of this set, you can cast {@spell Call Lightning|XPHB} without expending a spell slot once per {@variantrule Long Rest|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Raiment of the Stormwalker 4pc bonus",
+			"source": "JKN01",
+			"page": 12,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While wearing four pieces of this set, you have {@variantrule Resistance|XPHB} to Lightning damage. If you attempt a save to take half damage from a source that deals Lightning damage, you instead take no damage on a success and half damage only on a failure."
+					]
+				}
+			]
+		},
+		{
+			"name": "Regalia of the Hero 2pc bonus",
+			"source": "JKN01",
+			"page": 11,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While wearing two pieces of this set, once per day you can grant an ally a +3 bonus to a single {@dice d20} test."
+					]
+				}
+			]
+		},
+		{
+			"name": "Regalia of the Hero 3pc bonus",
+			"source": "JKN01",
+			"page": 11,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While wearing three pieces of this set, once per day you can use an {@variantrule Action|XPHB} or a {@variantrule Reaction|XPHB} to grant an ally additional movement equal to their current move speed. They must use this movement immediately or it is wasted."
+					]
+				}
+			]
+		},
+		{
+			"name": "Regalia of the Hero",
+			"source": "JKN01",
+			"page": 11,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"Reynard Ellison was a young soldier whose name entered into legend for his heroism in the defense of his people against a long-ago orc invasion. Reynard was an elite scout for the army of the Coalition of the Bulwark, but his best talents lay elsewhere. His songs were electrifying, his words calmed fears, and his very presence in combat seemed to steady the hands of his allies on their weapons.",
+						"During the war, Reynard conducted a raid into the heart of the orcs' offensive. The raid successfully discovered the orcs' plans and codes, but before the raiders could retreat, the orcs mounted a fierce counterattack. Reynard fought as the rearguard to protect his comrades, his encouraging shouts and skill with his blade allowing his fellow soldiers to escape. Reynard himself, however, never returned through the breach.",
+						"The pilfered plans and codes allowed the Coalition to thwart the invasion. In the aftermath, some of Reynard's belongings were recovered. It is said that his sacrifice, and the intensity of his comrades' grief over his loss, empowered the regalia so that others could similarly inspire future generations."
+					]
+				}
+			]
+		},
+		{
+			"name": "Regalia of the Phoenix",
+			"source": "JKN01",
+			"page": 13,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"Worn by royalty and borne by conquerors, the regalia of the phoenix has no equal. Individually, the pieces that make up the regalia are magic items of stunning beauty and great power, but together they make you a commanding figure of flames, lending you the regal authority of the regalia's namesake and allowing you to stave off death time and again.",
+						"It made its first fiery appearance in the possession of the Phoenix Queen, a sorcerer of tremendous power who took the throne of a long-forgotten elven empire by force. Because the Phoenix Queen possessed all the elements of the regalia, she could not be defeated, and anyone who rose against her was burnt to a cinder. After years of her vicious rule, a lover tricked her into removing her mask, pleading with her to see her face. When she pulled the mask away, revealing a face of cold beauty untouched by remorse or sorrow, assassins rose from the shadows, and she fell beneath their many blades. After the assassins killed the Phoenix Queen, they quarreled over the regalia. Only four survived, each taking a single piece. Fearing attempts by the others to steal their pieces, they fled the kingdom.",
+						"When a creature wears all the pieces of the regalia and wields the scepter, all the items appear to transform into pure fire, and the cloak takes on the shape of fiery wings. Should the creature fall in battle, its body seems to be consumed by that fire and then remade, whole and hale again, in a burst of ruby-colored light."
+					]
+				}
+			]
+		},
+		{
+			"name": "Regalia of the Phoenix 2pc bonus",
+			"source": "JKN01",
+			"page": 13,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While wearing two pieces of this set, you have {@variantrule Resistance|XPHB} to Fire damage and any other damage received as a result of extreme heat."
+					]
+				}
+			]
+		},
+		{
+			"name": "Regalia of the Phoenix 3pc bonus",
+			"source": "JKN01",
+			"page": 13,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While wearing three pieces of this set, you have {@variantrule Immunity|XPHB} to Fire damage and any other adverse effects of extreme heat."
+					]
+				}
+			]
+		},
+		{
+			"name": "Regalia of the Phoenix 4pc bonus",
+			"source": "JKN01",
+			"page": 13,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"The first time each day you are reduced to 0 HP while wearing the full set, the armor automatically casts 9th-level {@spell Heal|XPHB} on you. This property supersedes an instance in which you would immediately die from massive damage."
+					]
+				}
+			]
+		},
+		{
+			"name": "Vestments of Divinity",
+			"source": "JKN01",
+			"page": 13,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"A group of destruction worshipers called the Heralds of Hell has cells in several large cities. The Heralds utilize both devils and undead in their destructive rites. One small village they terrorized was the birthplace of a holy man named Reesh N'Faeren. When he was a child, his village was terrorized by the {@item flail|XPHB}-wielding cultists. The cult was eventually driven off, but not before Reesh's family was taken from him. Reesh grew into an adult with an unflinching hatred of the unrighteous. His purity of purpose was given expression in the temple where he began training as a cleric. One night, while still an acolyte, Reesh received a vision, imparting to him vague knowledge concerning the location of five sacred relics. He was given to understand that if he gathered all the items together, he could use them to destroy the Heralds of Hell. Whether he succeeded or ultimately failed, history does not record.",
+						"What is known is that some time ago, most of the Heralds' cells were eradicated by a vigilante. It isn't known whether this was Reesh himself or some successor to whom he bequeathed his vestments. A few cells escaped destruction and the vigilante disappeared. It is rumored that he was killed fighting the cult, with the surviving cells each taking one of the vestments to ensure that no one could gather them together again.",
+						"When the set is worn together, your body takes on a silvery sheen, and your eyes become a glowing aquamarine."
+					]
+				}
+			]
+		},
+		{
+			"name": "Vestments of Divinity 2pc bonus",
+			"source": "JKN01",
+			"page": 14,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"While you are wearing two pieces of this set, once per {@variantrule Short Rest|XPHB} you can cast {@spell Divine Smite|XPHB} without expending a spell slot. Treat it as if you cast it at your highest available spell slot. If the target is not Evil-aligned, the spell has no effect."
+					]
+				}
+			]
+		},
+		{
+			"name": "Vestments of Divinity 3pc bonus",
+			"source": "JKN01",
+			"page": 14,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While you are wearing three pieces of this set, you have a +1 bonus to saving throws."
+					]
+				}
+			]
+		},
+		{
+			"name": "Vestments of Divinity 5pc bonus",
+			"source": "JKN01",
+			"page": 14,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While you are wearing five pieces of this set, your attacks deal an additional {@damage 1d6} Radiant damage to Evil-aligned creatures."
+					]
+				}
+			]
+		},
+		{
+			"name": "Wraith's Woe",
+			"source": "JKN01",
+			"page": 15,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"The items that make up the Wraith’s Woe live up to the name, making you a deadly enemy both to spirits and the walking dead. The first example of this set was created over a century ago by a human mystic theurge who devoted herself to hunting undead after her family was slain by wraiths. This theurge founded a holy order devoted to battling undead and created these garments for those who joined her quest. Members of this order had to earn items from these sets by slaying a sufficient number of undead while also adhering to the order's ideals of bravery, self-sacrifice, and compassion for innocent mortals. The order, known as the Blades Against Death, still exists. Composed mainly of paladins and clerics, the order sponsors adventurers of every stripe in quests against undead. Adventurers who perform well are often offered membership in the organization and granted pieces of this set. Being a member has other benefits, since the Blades have decades of experience confronting undead, and have learned much that can aid those who share their cause.",
+						"High-ranking members of the Blades Against Death have been heard to speak of the order's founder as though she still lives and speaks to them. If it's true, she must be undead herself, for no human could live so long. Those who openly suggest this possibility are labeled blasphemers by the Blades Against Death and exiled from the order. Such individuals are then never seen again, leading some to think that the Blades Against Death is capturing or killing these ex-members. Of course, to suggest such or question the order about how it handles blasphemers causes a member to be labeled a blasphemer, a fate all members take great pains to avoid.",
+						"A character wearing all of the Wraith’s Woe takes on a haunted and pale appearance. \"You look like you've seen a ghost\" is a phrase commonly heard by those who regularly dress in all three pieces."
+					]
+				}
+			]
+		},
+		{
+			"name": "Wraith's Woe 2pc bonus",
+			"source": "JKN01",
+			"page": 14,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set feat.",
+					"entries": [
+						"While wearing two pieces of this set, you gain the Divine Sense ability if you do not have it. If you have the Divine Sense ability, you have twice as many uses of it per day."
+					]
+				}
+			]
+		},
+		{
+			"name": "Wraith's Woe 3pc bonus",
+			"source": "JKN01",
+			"page": 14,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Item Set.",
+					"entries": [
+						"While wearing three pieces of this set, you have {@variantrule Resistance|XPHB} to Necrotic damage, or {@variantrule Immunity|XPHB} if you have {@spell Resistance|XPHB} from another source."
+					]
+				}
+			]
+		}
+	]
+}

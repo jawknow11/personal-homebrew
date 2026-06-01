@@ -1,0 +1,85 @@
+{
+	"siteVersion": "2.28.0",
+	"table": [
+		{
+			"type": "table",
+			"page": 10,
+			"source": "JKN01",
+			"name": "Glitter Peak encounter table",
+			"colLabels": [
+				"d100",
+				"Encounter"
+			],
+			"colStyles": [
+				"col-1",
+				"col-4"
+			],
+			"rows": [
+				[
+					"1-2",
+					"2d10 Ettins"
+				],
+				[
+					"3-10",
+					"2d12 Galeb Duhrs"
+				],
+				[
+					"11-18",
+					"1 Kruthik Hive Lord, 2d10 Adult Kruthiks"
+				],
+				[
+					"19-26",
+					"1d6 Annis Hags"
+				],
+				[
+					"27-33",
+					"1 Storm Giant Quintessent, 1d10 Stone Giants (not necessarily hostile)"
+				],
+				[
+					"34-45",
+					"1 wounded dwarf Scout (not hostile)"
+				],
+				[
+					"46-57",
+					"1 Half-Ogre (not necessarily hostile)"
+				],
+				[
+					"58-63",
+					"1d8 Bulettes, 1d3 Bulette Pups"
+				],
+				[
+					"64-68",
+					"1 Roc"
+				],
+				[
+					"69-73",
+					"1d12 Basilisks"
+				],
+				[
+					"72-78",
+					"1 Hill Giant Subchief, 1d10 Hill Giants"
+				],
+				[
+					"77-83",
+					"1d10 Earth Elementals"
+				],
+				[
+					"84-89",
+					"1d12 Cyclops"
+				],
+				[
+					"80-92",
+					"1 lost Bulette Pup (not hostile)"
+				],
+				[
+					"93-98",
+					"1d20 + 1d10 Harpies"
+				],
+				[
+					"99-100",
+					"1 Zaratan (not necessarily hostile)"
+				]
+			]
+		}
+	]
+}
